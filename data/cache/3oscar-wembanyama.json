@@ -2,7 +2,7 @@
   "fullName": "#3Oscar Wembanyama",
   "sourceUrl": "https://basketball.eurobasket.com/player/Oscar-Wembanyama/688313",
   "height": "6'7'",
-  "currentTeam": "France",
+  "currentTeam": "Denain-Voltaire",
   "careerHistory": [
     {
       "year": "22-23",
@@ -33,12 +33,17 @@
       "year": "25-26",
       "team": "Strasbourg U21",
       "league": "FRA-6"
+    },
+    {
+      "year": "26-27",
+      "team": "Denain-Voltaire",
+      "league": "FRA-2"
     }
   ],
-  "_lastVerified": "2026-08-09T04:59:45.778Z",
+  "_lastVerified": "2026-12-20T11:25:04.101Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-08-09T04:59:45.778Z"
+  "cachedAt": "2026-12-20T11:25:04.101Z"
 }

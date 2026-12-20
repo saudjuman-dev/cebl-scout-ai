@@ -92,24 +92,34 @@
     },
     {
       "year": "25-26",
-      "team": "Reggio Emilia",
+      "team": "Unahotels RE",
       "league": "BCL-1"
     },
     {
       "year": "25-26",
-      "team": "Reggio Emilia",
+      "team": "Unahotels RE",
       "league": "FEL-1"
     },
     {
       "year": "25-26",
+      "team": "Unahotels RE",
+      "league": "ITA-1"
+    },
+    {
+      "year": "26-27",
       "team": "Reggio Emilia",
       "league": "ITA-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Reggio Emilia",
+      "league": "BCL-1"
     }
   ],
-  "_lastVerified": "2026-07-26T07:03:28.482Z",
+  "_lastVerified": "2026-12-20T09:35:52.186Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T07:03:28.482Z"
+  "cachedAt": "2026-12-20T09:35:52.186Z"
 }

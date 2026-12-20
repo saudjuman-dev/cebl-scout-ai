@@ -1,0 +1,105 @@
+{
+  "fullName": "#3Paul Watson",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Paul-Watson/299716",
+  "height": "6'6'",
+  "college": "University Games European Championships Olympic Games World Cup U17 European Championships U16",
+  "currentTeam": "Roma Basket",
+  "careerHistory": [
+    {
+      "year": "13-14",
+      "team": "Fresno St.",
+      "league": "NCAA1"
+    },
+    {
+      "year": "14-15",
+      "team": "Fresno St.",
+      "league": "NCAA1"
+    },
+    {
+      "year": "15-16",
+      "team": "Fresno St.",
+      "league": "NCAA1"
+    },
+    {
+      "year": "16-17",
+      "team": "Fresno St.",
+      "league": "NCAA1"
+    },
+    {
+      "year": "17-18",
+      "team": "Westchester K.",
+      "league": "G League"
+    },
+    {
+      "year": "17-18",
+      "team": "Goettingen",
+      "league": "GER-1"
+    },
+    {
+      "year": "18-19",
+      "team": "Westchester K.",
+      "league": "G League"
+    },
+    {
+      "year": "19-20",
+      "team": "Atlanta H.",
+      "league": "NBA"
+    },
+    {
+      "year": "19-20",
+      "team": "Raptors 905",
+      "league": "G League"
+    },
+    {
+      "year": "19-20",
+      "team": "Toronto R.",
+      "league": "NBA"
+    },
+    {
+      "year": "20-21",
+      "team": "Toronto R.",
+      "league": "NBA"
+    },
+    {
+      "year": "21-22",
+      "team": "Oklahoma City",
+      "league": "G League"
+    },
+    {
+      "year": "21-22",
+      "team": "Oklahoma City T.",
+      "league": "NBA"
+    },
+    {
+      "year": "23-24",
+      "team": "Austin Spurs",
+      "league": "G League"
+    },
+    {
+      "year": "24-25",
+      "team": "Valley S.",
+      "league": "G League"
+    },
+    {
+      "year": "25-26",
+      "team": "Memphis H.",
+      "league": "G League"
+    },
+    {
+      "year": "26-27",
+      "team": "Roma Basket",
+      "league": "ITA-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Roma Basket",
+      "league": "Eurocup-1"
+    }
+  ],
+  "_lastVerified": "2026-12-20T09:35:41.488Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T09:35:41.488Z"
+}

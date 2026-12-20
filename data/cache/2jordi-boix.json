@@ -1,0 +1,44 @@
+{
+  "fullName": "#2Jordi Boix",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Jordi-Boix/624660",
+  "height": "6'3'",
+  "currentTeam": "Ponferrada",
+  "careerHistory": [
+    {
+      "year": "21-22",
+      "team": "Universitat Vic",
+      "league": "ESP-4"
+    },
+    {
+      "year": "22-23",
+      "team": "Universitat Vic",
+      "league": "ESP-4"
+    },
+    {
+      "year": "23-24",
+      "team": "Universitat Vic",
+      "league": "ESP-4"
+    },
+    {
+      "year": "24-25",
+      "team": "UE Mataro",
+      "league": "ESP-3"
+    },
+    {
+      "year": "25-26",
+      "team": "UE Mataro",
+      "league": "ESP-3"
+    },
+    {
+      "year": "26-27",
+      "team": "Ponferrada",
+      "league": "ESP-3"
+    }
+  ],
+  "_lastVerified": "2026-12-20T11:52:02.857Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T11:52:02.857Z"
+}

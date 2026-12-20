@@ -1,0 +1,95 @@
+{
+  "fullName": "#7Marcus Santos-Silva",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Marcus-Santos-Silva/428918",
+  "height": "6'7'",
+  "college": "University Games European Championships Olympic Games World Cup U17 European Championships U16",
+  "currentTeam": "Forli",
+  "careerHistory": [
+    {
+      "year": "17-18",
+      "team": "VCU",
+      "league": "NCAA1"
+    },
+    {
+      "year": "18-19",
+      "team": "VCU",
+      "league": "NCAA1"
+    },
+    {
+      "year": "19-20",
+      "team": "VCU",
+      "league": "NCAA1"
+    },
+    {
+      "year": "20-21",
+      "team": "Texas Tech",
+      "league": "NCAA1"
+    },
+    {
+      "year": "21-22",
+      "team": "Texas Tech",
+      "league": "NCAA1"
+    },
+    {
+      "year": "2023",
+      "team": "Z*Ram Nation",
+      "league": "TBT"
+    },
+    {
+      "year": "23-24",
+      "team": "Lille Metropole",
+      "league": "FRA-2"
+    },
+    {
+      "year": "2024",
+      "team": "Red Scare",
+      "league": "TBT"
+    },
+    {
+      "year": "24-25",
+      "team": "St Quentin",
+      "league": "BCL-1"
+    },
+    {
+      "year": "24-25",
+      "team": "St Quentin",
+      "league": "FRA-1"
+    },
+    {
+      "year": "24-25",
+      "team": "H.Be'er Sheva",
+      "league": "ISR-1"
+    },
+    {
+      "year": "2025",
+      "team": "Aftershocks",
+      "league": "TBT"
+    },
+    {
+      "year": "25-26",
+      "team": "Nymburk",
+      "league": "BCL-1"
+    },
+    {
+      "year": "25-26",
+      "team": "Nymburk",
+      "league": "CZE-1"
+    },
+    {
+      "year": "2026",
+      "team": "Aftershocks",
+      "league": "TBT"
+    },
+    {
+      "year": "26-27",
+      "team": "Forli",
+      "league": "ITA-2"
+    }
+  ],
+  "_lastVerified": "2026-12-20T11:36:52.222Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T11:36:52.222Z"
+}

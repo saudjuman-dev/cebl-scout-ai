@@ -1,0 +1,69 @@
+{
+  "fullName": "#21Maydden Nnah-Ndong",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Maydden-Nnah-Ndong/663243",
+  "height": "6'4'",
+  "currentTeam": "Fos-sur-Mer",
+  "careerHistory": [
+    {
+      "year": "17-18",
+      "team": "Limoges U21",
+      "league": "FRA-4"
+    },
+    {
+      "year": "18-19",
+      "team": "Limoges U21",
+      "league": "FRA-4"
+    },
+    {
+      "year": "19-20",
+      "team": "Pau-Orthez U21",
+      "league": "FRA-4"
+    },
+    {
+      "year": "20-21",
+      "team": "Pau-Orthez U21",
+      "league": "FRA-4"
+    },
+    {
+      "year": "20-21",
+      "team": "Pau-Orthez",
+      "league": "FRA-1"
+    },
+    {
+      "year": "21-22",
+      "team": "Lourdes-Tarbes",
+      "league": "FRA-3"
+    },
+    {
+      "year": "22-23",
+      "team": "Pont-de-Cheruy",
+      "league": "FRA-3"
+    },
+    {
+      "year": "23-24",
+      "team": "Pont-de-Cheruy",
+      "league": "FRA-3"
+    },
+    {
+      "year": "24-25",
+      "team": "Boulogne",
+      "league": "FRA-3"
+    },
+    {
+      "year": "25-26",
+      "team": "Charleville-M.",
+      "league": "FRA-3"
+    },
+    {
+      "year": "26-27",
+      "team": "Fos-sur-Mer",
+      "league": "FRA-2"
+    }
+  ],
+  "_lastVerified": "2026-12-20T11:31:04.791Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T11:31:04.791Z"
+}

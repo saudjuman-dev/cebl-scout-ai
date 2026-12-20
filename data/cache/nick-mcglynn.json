@@ -3,7 +3,7 @@
   "sourceUrl": "https://basketball.eurobasket.com/player/Nick-McGlynn/369308",
   "height": "6'9'",
   "college": "University Games European Championships Olympic Games World Cup U17 European Championships U16 Nick McGlynnBasketball Player ProfileHeight206cm",
-  "currentTeam": "Sassari",
+  "currentTeam": "Udine",
   "careerHistory": [
     {
       "year": "15-16",
@@ -107,19 +107,29 @@
     },
     {
       "year": "25-26",
-      "team": "Sassari",
+      "team": "Dinamo Sassari",
       "league": "FEL-1"
     },
     {
       "year": "25-26",
-      "team": "Sassari",
+      "team": "Dinamo Sassari",
+      "league": "ITA-1"
+    },
+    {
+      "year": "2026",
+      "team": "Knueppel Crew",
+      "league": "TBT"
+    },
+    {
+      "year": "26-27",
+      "team": "Udine",
       "league": "ITA-1"
     }
   ],
-  "_lastVerified": "2026-07-26T07:04:17.552Z",
+  "_lastVerified": "2026-12-20T09:34:05.355Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T07:04:17.552Z"
+  "cachedAt": "2026-12-20T09:34:05.355Z"
 }

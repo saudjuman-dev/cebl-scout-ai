@@ -3,7 +3,7 @@
   "sourceUrl": "https://basketball.eurobasket.com/player/Max-Amadasun/401845",
   "height": "6'10'",
   "college": "College Augusta",
-  "currentTeam": "La Leonesa",
+  "currentTeam": "Gandia",
   "careerHistory": [
     {
       "year": "20-21",
@@ -44,12 +44,17 @@
       "year": "25-26",
       "team": "CD Leonesa",
       "league": "ESP-3"
+    },
+    {
+      "year": "26-27",
+      "team": "Gandia",
+      "league": "ESP-3"
     }
   ],
-  "_lastVerified": "2026-08-09T05:10:02.233Z",
+  "_lastVerified": "2026-12-20T11:59:28.658Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-08-09T05:10:02.233Z"
+  "cachedAt": "2026-12-20T11:59:28.658Z"
 }

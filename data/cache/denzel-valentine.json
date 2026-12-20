@@ -3,7 +3,7 @@
   "sourceUrl": "https://basketball.eurobasket.com/player/Denzel-Valentine/264533",
   "height": "6'5'",
   "college": "University Games European Championships Olympic Games World Cup U17 European Championships U16 Denzel ValentineBasketball Player ProfileHeight196cm",
-  "currentTeam": "Venezia",
+  "currentTeam": "Udine",
   "careerHistory": [
     {
       "year": "12-13",
@@ -104,12 +104,17 @@
       "year": "25-26",
       "team": "Umana Reyer",
       "league": "ITA-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Udine",
+      "league": "ITA-1"
     }
   ],
-  "_lastVerified": "2026-08-02T06:20:53.630Z",
+  "_lastVerified": "2026-12-20T09:33:54.679Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-08-02T06:20:53.630Z"
+  "cachedAt": "2026-12-20T09:33:54.679Z"
 }

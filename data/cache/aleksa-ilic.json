@@ -2,7 +2,7 @@
   "fullName": "Aleksa Ilic",
   "sourceUrl": "https://basketball.eurobasket.com/player/Aleksa-Ilic/284343",
   "height": "6'9'",
-  "currentTeam": "Montenegro",
+  "currentTeam": "Rio Breogan",
   "careerHistory": [
     {
       "year": "12-13",
@@ -141,24 +141,34 @@
     },
     {
       "year": "25-26",
-      "team": "Derby",
+      "team": "SC Derby Podgorica",
       "league": "BCL-1"
     },
     {
       "year": "25-26",
-      "team": "Derby",
+      "team": "SC Derby Podgorica",
       "league": "ADR-1"
     },
     {
       "year": "25-26",
-      "team": "Derby",
+      "team": "SC Derby Podgorica",
       "league": "MNT-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Rio Breogan",
+      "league": "BCL-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Rio Breogan",
+      "league": "ESP-1"
     }
   ],
-  "_lastVerified": "2026-07-26T07:25:49.772Z",
+  "_lastVerified": "2026-12-20T09:42:36.632Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T07:25:49.772Z"
+  "cachedAt": "2026-12-20T09:42:36.632Z"
 }

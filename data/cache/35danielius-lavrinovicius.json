@@ -2,7 +2,7 @@
   "fullName": "#35Danielius Lavrinovicius",
   "sourceUrl": "https://basketball.eurobasket.com/player/Danielius-Lavrinovicius/368742",
   "height": "6'9'",
-  "currentTeam": "Lietkabelis",
+  "currentTeam": "Nevezis",
   "careerHistory": [
     {
       "year": "16-17",
@@ -67,18 +67,23 @@
     {
       "year": "25-26",
       "team": "Lietkabelis",
-      "league": "LTU-1"
+      "league": "Eurocup-1"
     },
     {
       "year": "25-26",
       "team": "Lietkabelis",
-      "league": "Eurocup-1"
+      "league": "LTU-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Nevezis",
+      "league": "LTU-1"
     }
   ],
-  "_lastVerified": "2026-07-26T08:28:09.111Z",
+  "_lastVerified": "2026-12-20T10:59:06.993Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T08:28:09.111Z"
+  "cachedAt": "2026-12-20T10:59:06.993Z"
 }

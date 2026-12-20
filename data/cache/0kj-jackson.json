@@ -1,0 +1,110 @@
+{
+  "fullName": "#0KJ Jackson",
+  "sourceUrl": "https://basketball.eurobasket.com/player/KJ-Jackson/414511",
+  "height": "6'2'",
+  "college": "College UMBC",
+  "currentTeam": "Karditsa",
+  "careerHistory": [
+    {
+      "year": "16-17",
+      "team": "Temple JC",
+      "league": "JUCO"
+    },
+    {
+      "year": "17-18",
+      "team": "Temple JC",
+      "league": "JUCO"
+    },
+    {
+      "year": "18-19",
+      "team": "UMBC",
+      "league": "NCAA1"
+    },
+    {
+      "year": "19-20",
+      "team": "UMBC",
+      "league": "NCAA1"
+    },
+    {
+      "year": "20-21",
+      "team": "Sibiu",
+      "league": "FEL-1"
+    },
+    {
+      "year": "20-21",
+      "team": "Sibiu",
+      "league": "ROM-1"
+    },
+    {
+      "year": "20-21",
+      "team": "Sibiu",
+      "league": "ROM-20"
+    },
+    {
+      "year": "21-22",
+      "team": "Steaua",
+      "league": "ROM-1"
+    },
+    {
+      "year": "21-22",
+      "team": "Steaua",
+      "league": "ROM-20"
+    },
+    {
+      "year": "22-23",
+      "team": "Kobrat",
+      "league": "FIN-1"
+    },
+    {
+      "year": "22-23",
+      "team": "Aix-Maurienne",
+      "league": "FRA-2"
+    },
+    {
+      "year": "23-24",
+      "team": "Aix-Maurienne",
+      "league": "FRA-2"
+    },
+    {
+      "year": "2024",
+      "team": "Titanes",
+      "league": "DOM-1"
+    },
+    {
+      "year": "24-25",
+      "team": "Sopron KC",
+      "league": "HUN-1"
+    },
+    {
+      "year": "25-26",
+      "team": "PAOK Mateco",
+      "league": "BCL-1"
+    },
+    {
+      "year": "25-26",
+      "team": "PAOK Mateco",
+      "league": "FEL-1"
+    },
+    {
+      "year": "25-26",
+      "team": "PAOK Mateco",
+      "league": "GRE-1"
+    },
+    {
+      "year": "25-26",
+      "team": "Gliwice",
+      "league": "POL-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Karditsa",
+      "league": "GRE-1"
+    }
+  ],
+  "_lastVerified": "2026-12-20T09:58:00.568Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T09:58:00.568Z"
+}

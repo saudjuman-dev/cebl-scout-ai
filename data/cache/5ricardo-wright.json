@@ -1,0 +1,45 @@
+{
+  "fullName": "#5Ricardo Wright",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Ricardo-Wright/570063",
+  "height": "6'4'",
+  "college": "College KSU",
+  "currentTeam": "Castello",
+  "careerHistory": [
+    {
+      "year": "20-21",
+      "team": "Marist",
+      "league": "NCAA1"
+    },
+    {
+      "year": "21-22",
+      "team": "Marist",
+      "league": "NCAA1"
+    },
+    {
+      "year": "22-23",
+      "team": "SMU",
+      "league": "NCAA1"
+    },
+    {
+      "year": "23-24",
+      "team": "SMU",
+      "league": "NCAA1"
+    },
+    {
+      "year": "24-25",
+      "team": "KSU",
+      "league": "NCAA1"
+    },
+    {
+      "year": "26-27",
+      "team": "Castello",
+      "league": "ESP-3"
+    }
+  ],
+  "_lastVerified": "2026-12-20T12:01:49.658Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T12:01:49.658Z"
+}

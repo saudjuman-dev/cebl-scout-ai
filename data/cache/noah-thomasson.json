@@ -3,7 +3,7 @@
   "sourceUrl": "https://basketball.eurobasket.com/player/Noah-Thomasson/525077",
   "height": "6'3'",
   "college": "University Games European Championships Olympic Games European Championships U16 Noah ThomassonBasketball Player ProfileHeight190cm",
-  "currentTeam": "Arriva P.Cukier",
+  "currentTeam": "Hamburg",
   "careerHistory": [
     {
       "year": "19-20",
@@ -44,12 +44,22 @@
       "year": "25-26",
       "team": "Arriva P.Cukier",
       "league": "POL-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Hamburg",
+      "league": "GER-20"
+    },
+    {
+      "year": "26-27",
+      "team": "Hamburg",
+      "league": "GER-1"
     }
   ],
-  "_lastVerified": "2026-08-02T06:13:40.033Z",
+  "_lastVerified": "2026-12-20T09:20:03.363Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-08-02T06:13:40.033Z"
+  "cachedAt": "2026-12-20T09:20:03.363Z"
 }

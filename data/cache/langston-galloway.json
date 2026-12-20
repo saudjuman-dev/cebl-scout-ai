@@ -1,9 +1,9 @@
 {
-  "fullName": "LANGSTON GALLOWAY",
+  "fullName": "Langston Galloway",
   "sourceUrl": "https://basketball.eurobasket.com/player/Langston-Galloway/210489",
   "height": "6'2'",
-  "college": "College Park SkyHawks",
-  "currentTeam": "Erokspor",
+  "college": "University Games European Championships Olympic Games World Cup U17 European Championships U16 Langston GallowayBasketball Player ProfileHeight188cm",
+  "currentTeam": "Trieste",
   "careerHistory": [
     {
       "year": "10-11",
@@ -104,12 +104,17 @@
       "year": "25-26",
       "team": "Erokspor",
       "league": "TUR-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Trieste",
+      "league": "ITA-1"
     }
   ],
-  "_lastVerified": "2026-05-31T07:55:58.461Z",
+  "_lastVerified": "2026-12-20T09:34:57.855Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-05-31T07:55:58.461Z"
+  "cachedAt": "2026-12-20T09:34:57.855Z"
 }

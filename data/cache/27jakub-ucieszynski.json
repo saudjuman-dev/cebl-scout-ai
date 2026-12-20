@@ -1,19 +1,29 @@
 {
   "fullName": "#27Jakub Ucieszynski",
   "sourceUrl": "https://basketball.eurobasket.com/player/Jakub-Ucieszynski/590048",
-  "height": "6'6'",
+  "height": "6'5'",
   "currentTeam": "King",
   "careerHistory": [
     {
       "year": "25-26",
       "team": "King",
       "league": "POL-1"
+    },
+    {
+      "year": "26-27",
+      "team": "King",
+      "league": "FEL-1"
+    },
+    {
+      "year": "26-27",
+      "team": "King",
+      "league": "POL-1"
     }
   ],
-  "_lastVerified": "2026-07-26T08:20:15.153Z",
+  "_lastVerified": "2026-12-20T10:46:32.783Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T08:20:15.153Z"
+  "cachedAt": "2026-12-20T10:46:32.783Z"
 }

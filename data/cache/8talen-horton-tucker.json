@@ -12,7 +12,7 @@
     },
     {
       "year": "19-20",
-      "team": "South Bay L.",
+      "team": "Coachella Valley L.",
       "league": "G League"
     },
     {
@@ -54,12 +54,22 @@
       "year": "25-26",
       "team": "Fenerbahce",
       "league": "TUR-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Fenerbahce",
+      "league": "TUR-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Fenerbahce",
+      "league": "EUROL-1"
     }
   ],
-  "_lastVerified": "2026-08-09T04:41:27.171Z",
+  "_lastVerified": "2026-12-20T10:16:57.670Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-08-09T04:41:27.171Z"
+  "cachedAt": "2026-12-20T10:16:57.670Z"
 }

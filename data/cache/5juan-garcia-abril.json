@@ -1,7 +1,7 @@
 {
   "fullName": "#5Juan Garcia-Abril",
   "sourceUrl": "https://basketball.eurobasket.com/player/Juan-Garcia-Abril/514876",
-  "height": "6'5'",
+  "height": "6'7'",
   "currentTeam": "Valladolid",
   "careerHistory": [
     {
@@ -38,12 +38,17 @@
       "year": "25-26",
       "team": "Real Valladolid",
       "league": "ESP-3"
+    },
+    {
+      "year": "26-27",
+      "team": "Valladolid",
+      "league": "ESP-3"
     }
   ],
-  "_lastVerified": "2026-08-09T05:09:21.517Z",
+  "_lastVerified": "2026-12-20T11:51:15.877Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-08-09T05:09:21.517Z"
+  "cachedAt": "2026-12-20T11:51:15.877Z"
 }

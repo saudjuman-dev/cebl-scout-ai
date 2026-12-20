@@ -2,7 +2,7 @@
   "fullName": "#20Kenny Courset",
   "sourceUrl": "https://basketball.eurobasket.com/player/Kenny-Courset/740508",
   "height": "6'6'",
-  "currentTeam": "Limoges",
+  "currentTeam": "Aix-Maurienne",
   "careerHistory": [
     {
       "year": "23-24",
@@ -16,11 +16,6 @@
     },
     {
       "year": "25-26",
-      "team": "NGT Belgrade",
-      "league": "ANGT-1"
-    },
-    {
-      "year": "25-26",
       "team": "Limoges",
       "league": "FRA-1"
     },
@@ -28,12 +23,22 @@
       "year": "25-26",
       "team": "Limoges U21",
       "league": "FRA-6"
+    },
+    {
+      "year": "25-26",
+      "team": "Next Generation Team",
+      "league": "ANGT-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Aix-Maurienne",
+      "league": "FRA-2"
     }
   ],
-  "_lastVerified": "2026-07-26T06:49:28.038Z",
+  "_lastVerified": "2026-12-20T11:30:00.206Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T06:49:28.038Z"
+  "cachedAt": "2026-12-20T11:30:00.206Z"
 }

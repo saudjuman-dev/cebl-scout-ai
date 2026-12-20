@@ -1,0 +1,64 @@
+{
+  "fullName": "#19Dastinas Morkunas",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Dastinas-Morkunas/537791",
+  "height": "6'3'",
+  "currentTeam": "Stekas",
+  "careerHistory": [
+    {
+      "year": "19-20",
+      "team": "SKM 2",
+      "league": "EYBL U16-1"
+    },
+    {
+      "year": "19-20",
+      "team": "VKM-Tekno",
+      "league": "EYBL U17-1"
+    },
+    {
+      "year": "21-22",
+      "team": "SKM I",
+      "league": "LTU-6"
+    },
+    {
+      "year": "23-24",
+      "team": "Jonava",
+      "league": "FEL-1"
+    },
+    {
+      "year": "23-24",
+      "team": "Vytis",
+      "league": "LTU-2"
+    },
+    {
+      "year": "23-24",
+      "team": "Jonava",
+      "league": "LTU-1"
+    },
+    {
+      "year": "24-25",
+      "team": "Vytis",
+      "league": "LTU-2"
+    },
+    {
+      "year": "25-26",
+      "team": "Stekas",
+      "league": "LTU-2"
+    },
+    {
+      "year": "26-27",
+      "team": "Stekas",
+      "league": "LTU-2"
+    },
+    {
+      "year": "26-27",
+      "team": "Kupiskis",
+      "league": "LTU-3"
+    }
+  ],
+  "_lastVerified": "2026-12-20T11:04:21.859Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T11:04:21.859Z"
+}

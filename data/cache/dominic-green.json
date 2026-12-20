@@ -2,8 +2,8 @@
   "fullName": "Dominic Green",
   "sourceUrl": "https://basketball.eurobasket.com/player/Dominic-Green/366672",
   "height": "6'6'",
-  "college": "College Washington",
-  "currentTeam": "MKS DG",
+  "college": "University Games European Championships European Championships U20 European Championships U16 Dominic GreenBasketball Player ProfileHeight198cm",
+  "currentTeam": "Czarni",
   "careerHistory": [
     {
       "year": "15-16",
@@ -79,12 +79,17 @@
       "year": "25-26",
       "team": "MKS DG",
       "league": "POL-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Czarni",
+      "league": "POL-1"
     }
   ],
-  "_lastVerified": "2026-07-26T08:17:20.887Z",
+  "_lastVerified": "2026-12-20T10:48:56.491Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T08:17:20.887Z"
+  "cachedAt": "2026-12-20T10:48:56.491Z"
 }

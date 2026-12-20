@@ -2,7 +2,7 @@
   "fullName": "#2Aleksander Wisniewski",
   "sourceUrl": "https://basketball.eurobasket.com/player/Aleksander-Wisniewski/470340",
   "height": "6'4'",
-  "currentTeam": "Slask",
+  "currentTeam": "Stal",
   "careerHistory": [
     {
       "year": "17-18",
@@ -97,18 +97,23 @@
     {
       "year": "25-26",
       "team": "Slask",
-      "league": "POL-1"
+      "league": "Eurocup-1"
     },
     {
       "year": "25-26",
       "team": "Slask",
-      "league": "Eurocup-1"
+      "league": "POL-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Stal",
+      "league": "POL-1"
     }
   ],
-  "_lastVerified": "2026-07-26T08:18:48.382Z",
+  "_lastVerified": "2026-12-20T10:42:58.396Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T08:18:48.382Z"
+  "cachedAt": "2026-12-20T10:42:58.396Z"
 }

@@ -1,0 +1,55 @@
+{
+  "fullName": "#5Jay Heath",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Jay-Heath/429982",
+  "height": "6'3'",
+  "college": "College Georgetown",
+  "currentTeam": "Quimper",
+  "careerHistory": [
+    {
+      "year": "19-20",
+      "team": "Boston Coll.",
+      "league": "NCAA1"
+    },
+    {
+      "year": "20-21",
+      "team": "Boston Coll.",
+      "league": "NCAA1"
+    },
+    {
+      "year": "21-22",
+      "team": "ASU",
+      "league": "NCAA1"
+    },
+    {
+      "year": "22-23",
+      "team": "Georgetown",
+      "league": "NCAA1"
+    },
+    {
+      "year": "23-24",
+      "team": "Georgetown",
+      "league": "NCAA1"
+    },
+    {
+      "year": "24-25",
+      "team": "Szeged",
+      "league": "HUN-1"
+    },
+    {
+      "year": "25-26",
+      "team": "Ovarense",
+      "league": "POR-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Quimper",
+      "league": "FRA-2"
+    }
+  ],
+  "_lastVerified": "2026-12-20T11:26:07.882Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T11:26:07.882Z"
+}

@@ -1,0 +1,80 @@
+{
+  "fullName": "#10Dalen Ridgnal",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Dalen-Ridgnal/500046",
+  "height": "6'7'",
+  "college": "College Wichita St",
+  "currentTeam": "Queluz",
+  "careerHistory": [
+    {
+      "year": "19-20",
+      "team": "Cowley County",
+      "league": "JUCO"
+    },
+    {
+      "year": "20-21",
+      "team": "Cowley County",
+      "league": "JUCO"
+    },
+    {
+      "year": "21-22",
+      "team": "Georgia",
+      "league": "NCAA2"
+    },
+    {
+      "year": "21-22",
+      "team": "Georgia",
+      "league": "NCAA1"
+    },
+    {
+      "year": "22-23",
+      "team": "Missouri St.",
+      "league": "NCAA2"
+    },
+    {
+      "year": "22-23",
+      "team": "Missouri St.",
+      "league": "NCAA1"
+    },
+    {
+      "year": "23-24",
+      "team": "Wichita St.",
+      "league": "NCAA1"
+    },
+    {
+      "year": "24-25",
+      "team": "Avanti",
+      "league": "LUX-1"
+    },
+    {
+      "year": "24-25",
+      "team": "Beroe",
+      "league": "BUL-1"
+    },
+    {
+      "year": "2025",
+      "team": "Inner WB",
+      "league": "AUS-2"
+    },
+    {
+      "year": "25-26",
+      "team": "Beselidhja",
+      "league": "ALB-1"
+    },
+    {
+      "year": "25-26",
+      "team": "Beselidhja",
+      "league": "AlKo-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Queluz",
+      "league": "POR-1"
+    }
+  ],
+  "_lastVerified": "2026-12-20T11:08:26.847Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T11:08:26.847Z"
+}

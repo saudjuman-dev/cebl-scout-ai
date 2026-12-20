@@ -1,0 +1,44 @@
+{
+  "fullName": "Berkay Buyukbayrak",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Berkay-Buyukbayrak/447032",
+  "height": "6'5'",
+  "currentTeam": "Balikesir",
+  "careerHistory": [
+    {
+      "year": "17-18",
+      "team": "IBB",
+      "league": "FEL-1"
+    },
+    {
+      "year": "17-18",
+      "team": "IBB",
+      "league": "TUR-1"
+    },
+    {
+      "year": "18-19",
+      "team": "IBB",
+      "league": "FEL-1"
+    },
+    {
+      "year": "18-19",
+      "team": "FMV Isik",
+      "league": "TUR-4"
+    },
+    {
+      "year": "18-19",
+      "team": "IBB",
+      "league": "TUR-1"
+    },
+    {
+      "year": "22-23",
+      "team": "Balikesir BBS",
+      "league": "TUR-2"
+    }
+  ],
+  "_lastVerified": "2026-12-20T10:23:41.295Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T10:23:41.295Z"
+}

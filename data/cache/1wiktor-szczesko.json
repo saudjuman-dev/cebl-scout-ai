@@ -1,0 +1,44 @@
+{
+  "fullName": "#1Wiktor Szczesko",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Wiktor-Szczesko/752158",
+  "height": "6'10'",
+  "currentTeam": "Anwil",
+  "careerHistory": [
+    {
+      "year": "24-25",
+      "team": "ALBA Berlin",
+      "league": "GER-8"
+    },
+    {
+      "year": "24-25",
+      "team": "ALBA Berlin U18 team",
+      "league": "ANGT-1"
+    },
+    {
+      "year": "25-26",
+      "team": "ALBA Berlin",
+      "league": "GER-8"
+    },
+    {
+      "year": "26-27",
+      "team": "Anwil",
+      "league": "POL-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Anwil",
+      "league": "ENBL-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Wloclawek",
+      "league": "POL-3"
+    }
+  ],
+  "_lastVerified": "2026-12-20T10:50:56.559Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T10:50:56.559Z"
+}

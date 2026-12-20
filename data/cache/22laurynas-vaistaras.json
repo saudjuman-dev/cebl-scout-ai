@@ -3,7 +3,7 @@
   "sourceUrl": "https://basketball.eurobasket.com/player/Laurynas-Vaistaras/401957",
   "height": "6'7'",
   "college": "College Mercer",
-  "currentTeam": "Gargzdu",
+  "currentTeam": "Gargzdai",
   "careerHistory": [
     {
       "year": "17-18",
@@ -72,14 +72,19 @@
     },
     {
       "year": "25-26",
-      "team": "Gargzdu",
+      "team": "Gargzdai",
+      "league": "LTU-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Gargzdai",
       "league": "LTU-1"
     }
   ],
-  "_lastVerified": "2026-08-09T04:52:14.440Z",
+  "_lastVerified": "2026-12-20T10:53:42.016Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-08-09T04:52:14.440Z"
+  "cachedAt": "2026-12-20T10:53:42.016Z"
 }

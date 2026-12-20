@@ -2,7 +2,7 @@
   "fullName": "#7Grzegorz Grochowski",
   "sourceUrl": "https://basketball.eurobasket.com/player/Grzegorz-Grochowski/172873",
   "height": "5'11'",
-  "currentTeam": "Dziki",
+  "currentTeam": "Rzeszow",
   "careerHistory": [
     {
       "year": "10-11",
@@ -97,18 +97,23 @@
     {
       "year": "25-26",
       "team": "Dziki",
-      "league": "ENBL-1"
+      "league": "POL-1"
     },
     {
       "year": "25-26",
       "team": "Dziki",
-      "league": "POL-1"
+      "league": "ENBL-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Rzeszow",
+      "league": "POL-2"
     }
   ],
-  "_lastVerified": "2026-07-26T08:22:04.312Z",
+  "_lastVerified": "2026-12-20T10:46:08.166Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T08:22:04.312Z"
+  "cachedAt": "2026-12-20T10:46:08.166Z"
 }

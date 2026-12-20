@@ -1,0 +1,50 @@
+{
+  "fullName": "#21Matthew Van Komen",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Matthew-Van-Komen/428726",
+  "height": "7'4'",
+  "college": "College Marshall",
+  "currentTeam": "Gipuzkoa",
+  "careerHistory": [
+    {
+      "year": "19-20",
+      "team": "Utah",
+      "league": "NCAA1"
+    },
+    {
+      "year": "20-21",
+      "team": "SMC",
+      "league": "NCAA1"
+    },
+    {
+      "year": "23-24",
+      "team": "HPU",
+      "league": "NCAA1"
+    },
+    {
+      "year": "23-24",
+      "team": "HPU",
+      "league": "NCAA2"
+    },
+    {
+      "year": "24-25",
+      "team": "Elon",
+      "league": "NCAA1"
+    },
+    {
+      "year": "25-26",
+      "team": "Marshall",
+      "league": "NCAA1"
+    },
+    {
+      "year": "26-27",
+      "team": "Gipuzkoa",
+      "league": "ESP-2"
+    }
+  ],
+  "_lastVerified": "2026-12-20T11:48:45.761Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T11:48:45.761Z"
+}

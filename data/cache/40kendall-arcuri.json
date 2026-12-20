@@ -1,0 +1,40 @@
+{
+  "fullName": "#40Kendall Arcuri",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Kendall-Arcuri/681658",
+  "height": "6'4'",
+  "college": "College Cortland St",
+  "currentTeam": "Esgueira",
+  "careerHistory": [
+    {
+      "year": "22-23",
+      "team": "Cortland St.",
+      "league": "NCAA3"
+    },
+    {
+      "year": "23-24",
+      "team": "Cortland St.",
+      "league": "NCAA3"
+    },
+    {
+      "year": "24-25",
+      "team": "Cortland St.",
+      "league": "NCAA3"
+    },
+    {
+      "year": "25-26",
+      "team": "Cortland St.",
+      "league": "NCAA3"
+    },
+    {
+      "year": "26-27",
+      "team": "Esgueira",
+      "league": "POR-1"
+    }
+  ],
+  "_lastVerified": "2026-12-20T11:10:41.412Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T11:10:41.412Z"
+}

@@ -1,9 +1,9 @@
 {
-  "fullName": "OSVALDAS OLISEVICIUS",
+  "fullName": "Osvaldas Olisevicius",
   "sourceUrl": "https://basketball.eurobasket.com/player/Osvaldas-Olisevicius/182552",
   "height": "6'7'",
-  "college": "University Games European Championships Olympic Games World Cup U17 European Championships U16 OSVALDAS OLISEVICIUS basketball profile Uniform No",
-  "currentTeam": "Treviso",
+  "college": "University Games European Championships Olympic Games World Cup U17 European Championships U16 Osvaldas OliseviciusBasketball Player ProfileHeight200cm",
+  "currentTeam": "Cantu",
   "careerHistory": [
     {
       "year": "10-11",
@@ -27,7 +27,7 @@
     },
     {
       "year": "13-14",
-      "team": "Trakai",
+      "team": "Trakai-Traku",
       "league": "LTU-2"
     },
     {
@@ -154,12 +154,17 @@
       "year": "25-26",
       "team": "Treviso",
       "league": "ITA-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Cantu",
+      "league": "ITA-1"
     }
   ],
-  "_lastVerified": "2026-05-31T07:34:27.102Z",
+  "_lastVerified": "2026-12-20T09:36:53.205Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-05-31T07:34:27.102Z"
+  "cachedAt": "2026-12-20T09:36:53.205Z"
 }

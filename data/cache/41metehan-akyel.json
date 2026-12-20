@@ -103,12 +103,22 @@
       "year": "25-26",
       "team": "Erokspor",
       "league": "TUR-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Erokspor",
+      "league": "TUR-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Erokspor",
+      "league": "FEL-1"
     }
   ],
-  "_lastVerified": "2026-08-09T04:41:44.367Z",
+  "_lastVerified": "2026-12-20T10:23:51.661Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-08-09T04:41:44.367Z"
+  "cachedAt": "2026-12-20T10:23:51.661Z"
 }

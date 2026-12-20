@@ -3,7 +3,7 @@
   "sourceUrl": "https://basketball.eurobasket.com/player/Jeffrey-Solarin/293579",
   "height": "6'4'",
   "college": "College Idaho St",
-  "currentTeam": "Sant Antoni",
+  "currentTeam": "Molina",
   "careerHistory": [
     {
       "year": "13-14",
@@ -84,12 +84,17 @@
       "year": "25-26",
       "team": "Sant Antoni",
       "league": "ESP-3"
+    },
+    {
+      "year": "26-27",
+      "team": "Molina",
+      "league": "ESP-3"
     }
   ],
-  "_lastVerified": "2026-07-26T09:50:14.182Z",
+  "_lastVerified": "2026-12-20T12:02:51.891Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T09:50:14.182Z"
+  "cachedAt": "2026-12-20T12:02:51.891Z"
 }

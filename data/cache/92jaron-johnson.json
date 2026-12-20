@@ -1,9 +1,9 @@
 {
   "fullName": "#92Jaron Johnson",
   "sourceUrl": "https://basketball.eurobasket.com/player/Jaron-Johnson/263950",
-  "height": "6'5'",
-  "college": "College La Tech",
-  "currentTeam": "Buyukcekmece",
+  "height": "6'6'",
+  "college": "University Games European Championships Olympic Games World Cup U17 European Championships U16",
+  "currentTeam": "Caserta Pap.",
   "careerHistory": [
     {
       "year": "12-13",
@@ -117,7 +117,7 @@
     },
     {
       "year": "24-25",
-      "team": "Varese",
+      "team": "Itelyum Varese",
       "league": "ITA-1"
     },
     {
@@ -134,12 +134,17 @@
       "year": "25-26",
       "team": "Buyukcekmece",
       "league": "TUR-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Caserta Pap.",
+      "league": "ITA-2"
     }
   ],
-  "_lastVerified": "2026-07-26T06:28:57.090Z",
+  "_lastVerified": "2026-12-20T11:39:42.057Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T06:28:57.090Z"
+  "cachedAt": "2026-12-20T11:39:42.057Z"
 }

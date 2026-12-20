@@ -91,7 +91,7 @@
     },
     {
       "year": "16-17",
-      "team": "Parma-Pari",
+      "team": "Parma",
       "league": "VTB-1"
     },
     {
@@ -171,29 +171,29 @@
     },
     {
       "year": "25-26",
-      "team": "Dubai",
+      "team": "BC Dubai",
       "league": "EUROL-1"
     },
     {
       "year": "25-26",
-      "team": "Aris",
+      "team": "Aris Midea",
       "league": "Eurocup-1"
     },
     {
       "year": "25-26",
-      "team": "Dubai",
+      "team": "BC Dubai",
       "league": "ADR-1"
     },
     {
       "year": "25-26",
-      "team": "Aris",
+      "team": "Aris Midea",
       "league": "GRE-1"
     }
   ],
-  "_lastVerified": "2026-07-26T07:42:14.116Z",
+  "_lastVerified": "2026-12-20T09:55:51.402Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T07:42:14.116Z"
+  "cachedAt": "2026-12-20T09:55:51.402Z"
 }

@@ -3,7 +3,7 @@
   "sourceUrl": "https://basketball.eurobasket.com/player/Terrell-Harris/235671",
   "height": "6'3'",
   "college": "University Games European Championships Olympic Games European Championships U16 Terrell HarrisBasketball Player ProfileHeight191cm",
-  "currentTeam": "Ludwigsburg",
+  "currentTeam": "Trier",
   "careerHistory": [
     {
       "year": "11-12",
@@ -87,11 +87,6 @@
     },
     {
       "year": "25-26",
-      "team": "Valcea",
-      "league": "ROM-20"
-    },
-    {
-      "year": "25-26",
       "team": "Ludwigsburg",
       "league": "GER-1"
     },
@@ -99,12 +94,27 @@
       "year": "25-26",
       "team": "Valcea",
       "league": "ROM-1"
+    },
+    {
+      "year": "25-26",
+      "team": "Valcea",
+      "league": "ROM-20"
+    },
+    {
+      "year": "26-27",
+      "team": "Trier",
+      "league": "GER-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Trier",
+      "league": "FEL-1"
     }
   ],
-  "_lastVerified": "2026-07-26T06:24:02.113Z",
+  "_lastVerified": "2026-12-20T09:13:56.458Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T06:24:02.113Z"
+  "cachedAt": "2026-12-20T09:13:56.458Z"
 }

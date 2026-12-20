@@ -1,0 +1,39 @@
+{
+  "fullName": "#0David Damian",
+  "sourceUrl": "https://basketball.eurobasket.com/player/David-Damian/640580",
+  "height": "6'4'",
+  "currentTeam": "Estudiantes B",
+  "careerHistory": [
+    {
+      "year": "21-22",
+      "team": "Dreams Ac.",
+      "league": "EYBL U17-1"
+    },
+    {
+      "year": "23-24",
+      "team": "La Matanza",
+      "league": "ESP-4"
+    },
+    {
+      "year": "24-25",
+      "team": "Fuenlabrada B",
+      "league": "ESP-4"
+    },
+    {
+      "year": "25-26",
+      "team": "El Ventero",
+      "league": "ESP-4"
+    },
+    {
+      "year": "26-27",
+      "team": "Estudiantes B",
+      "league": "ESP-3"
+    }
+  ],
+  "_lastVerified": "2026-12-20T11:55:37.686Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T11:55:37.686Z"
+}

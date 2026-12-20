@@ -1,0 +1,25 @@
+{
+  "fullName": "#11Patrik Taipale",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Patrik-Taipale/671817",
+  "height": "6'4'",
+  "college": "University Games European Championships European Championships U20 European Championships U16",
+  "currentTeam": "PeU-Basket",
+  "careerHistory": [
+    {
+      "year": "22-23",
+      "team": "ToPo",
+      "league": "EYBL U17-1"
+    },
+    {
+      "year": "26-27",
+      "team": "PeU-Basket",
+      "league": "FIN-3"
+    }
+  ],
+  "_lastVerified": "2026-12-20T12:09:29.131Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T12:09:29.131Z"
+}

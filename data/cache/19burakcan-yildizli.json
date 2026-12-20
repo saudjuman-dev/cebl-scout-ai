@@ -6,7 +6,7 @@
   "careerHistory": [
     {
       "year": "12-13",
-      "team": "ITU",
+      "team": "Pertevniyal",
       "league": "TUR-2"
     },
     {
@@ -118,12 +118,17 @@
       "year": "25-26",
       "team": "Anadolu Efes",
       "league": "TUR-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Anadolu Efes",
+      "league": "TUR-1"
     }
   ],
-  "_lastVerified": "2026-07-26T08:00:44.150Z",
+  "_lastVerified": "2026-12-20T10:15:07.867Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T08:00:44.150Z"
+  "cachedAt": "2026-12-20T10:15:07.867Z"
 }

@@ -2,8 +2,8 @@
   "fullName": "#40Shane Hunter",
   "sourceUrl": "https://basketball.eurobasket.com/player/Shane-Hunter/525220",
   "height": "6'10'",
-  "college": "College Nova SE",
-  "currentTeam": "Legia",
+  "college": "University Games European Championships World Championships U21 European Championships U18 European Championships U16 Youth Olympic Games",
+  "currentTeam": "M.Tel-Aviv",
   "careerHistory": [
     {
       "year": "19-20",
@@ -64,12 +64,17 @@
       "year": "25-26",
       "team": "Legia",
       "league": "POL-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Macc. Tel-Aviv",
+      "league": "ISR-1"
     }
   ],
-  "_lastVerified": "2026-07-26T08:22:57.300Z",
+  "_lastVerified": "2026-12-20T10:50:24.645Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T08:22:57.300Z"
+  "cachedAt": "2026-12-20T10:50:24.645Z"
 }

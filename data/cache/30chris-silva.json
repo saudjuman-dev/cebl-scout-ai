@@ -3,7 +3,7 @@
   "sourceUrl": "https://basketball.eurobasket.com/player/Chris-Silva/370541",
   "height": "6'9'",
   "college": "College S",
-  "currentTeam": "AEK",
+  "currentTeam": "Fenerbahce",
   "careerHistory": [
     {
       "year": "15-16",
@@ -122,24 +122,44 @@
     },
     {
       "year": "25-26",
-      "team": "AEK",
+      "team": "AEK Betsson",
       "league": "BCL-1"
     },
     {
       "year": "25-26",
-      "team": "AEK",
+      "team": "AEK Betsson",
       "league": "GRE-1"
     },
     {
       "year": "25-26",
       "team": "Fenerbahce",
       "league": "TUR-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Partizan",
+      "league": "ADR-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Fenerbahce",
+      "league": "TUR-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Fenerbahce",
+      "league": "EUROL-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Partizan",
+      "league": "EUROL-1"
     }
   ],
-  "_lastVerified": "2026-07-26T08:02:15.696Z",
+  "_lastVerified": "2026-12-20T10:17:22.856Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T08:02:15.696Z"
+  "cachedAt": "2026-12-20T10:17:22.856Z"
 }

@@ -1,0 +1,34 @@
+{
+  "fullName": "#44Angel Aparicio",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Angel-Aparicio/712133",
+  "height": "6'9'",
+  "currentTeam": "Tres Cantos",
+  "careerHistory": [
+    {
+      "year": "23-24",
+      "team": "Dist.Olimpico",
+      "league": "ESP-4"
+    },
+    {
+      "year": "24-25",
+      "team": "Dist.Olimpico",
+      "league": "ESP-4"
+    },
+    {
+      "year": "25-26",
+      "team": "Mensajero",
+      "league": "ESP-4"
+    },
+    {
+      "year": "26-27",
+      "team": "Tres Cantos",
+      "league": "ESP-3"
+    }
+  ],
+  "_lastVerified": "2026-12-20T11:54:30.865Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T11:54:30.865Z"
+}

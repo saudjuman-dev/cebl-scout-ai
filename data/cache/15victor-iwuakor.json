@@ -1,0 +1,60 @@
+{
+  "fullName": "#15Victor Iwuakor",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Victor-Iwuakor/502653",
+  "height": "6'7'",
+  "college": "University Games European Championships European Championships U20 European Championships U16",
+  "currentTeam": "Seagulls",
+  "careerHistory": [
+    {
+      "year": "19-20",
+      "team": "Oklahoma",
+      "league": "NCAA1"
+    },
+    {
+      "year": "20-21",
+      "team": "Oklahoma",
+      "league": "NCAA1"
+    },
+    {
+      "year": "21-22",
+      "team": "UNLV",
+      "league": "NCAA1"
+    },
+    {
+      "year": "22-23",
+      "team": "UNLV",
+      "league": "NCAA1"
+    },
+    {
+      "year": "23-24",
+      "team": "Southern Miss",
+      "league": "NCAA1"
+    },
+    {
+      "year": "24-25",
+      "team": "Bisons",
+      "league": "FIN-1"
+    },
+    {
+      "year": "2025",
+      "team": "Panteras",
+      "league": "MEX-2"
+    },
+    {
+      "year": "25-26",
+      "team": "Sparta",
+      "league": "LUX-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Seagulls",
+      "league": "FIN-1"
+    }
+  ],
+  "_lastVerified": "2026-12-20T12:05:31.005Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T12:05:31.005Z"
+}

@@ -89,12 +89,22 @@
       "year": "25-26",
       "team": "Giessen 46ers",
       "league": "GER-2"
+    },
+    {
+      "year": "26-27",
+      "team": "Giessen 46ers",
+      "league": "GER-20"
+    },
+    {
+      "year": "26-27",
+      "team": "Giessen 46ers",
+      "league": "GER-2"
     }
   ],
-  "_lastVerified": "2026-07-26T08:48:43.899Z",
+  "_lastVerified": "2026-12-20T11:16:45.780Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T08:48:43.899Z"
+  "cachedAt": "2026-12-20T11:16:45.780Z"
 }

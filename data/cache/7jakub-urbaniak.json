@@ -2,7 +2,7 @@
   "fullName": "#7Jakub Urbaniak",
   "sourceUrl": "https://basketball.eurobasket.com/player/Jakub-Urbaniak/514766",
   "height": "6'9'",
-  "currentTeam": "Slask",
+  "currentTeam": "Gran Canaria",
   "careerHistory": [
     {
       "year": "19-20",
@@ -82,18 +82,33 @@
     {
       "year": "25-26",
       "team": "Slask",
-      "league": "POL-1"
+      "league": "Eurocup-1"
     },
     {
       "year": "25-26",
       "team": "Slask",
+      "league": "POL-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Slask",
       "league": "Eurocup-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Gran Canaria",
+      "league": "ESP-2"
+    },
+    {
+      "year": "26-27",
+      "team": "Slask",
+      "league": "POL-1"
     }
   ],
-  "_lastVerified": "2026-07-26T08:18:23.131Z",
+  "_lastVerified": "2026-12-20T10:44:49.587Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T08:18:23.131Z"
+  "cachedAt": "2026-12-20T10:44:49.587Z"
 }

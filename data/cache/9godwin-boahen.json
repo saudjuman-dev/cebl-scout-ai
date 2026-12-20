@@ -3,7 +3,7 @@
   "sourceUrl": "https://basketball.eurobasket.com/player/Godwin-Boahen/404145",
   "height": "5'11'",
   "college": "College UIC",
-  "currentTeam": "Jaen CB",
+  "currentTeam": "Huesca",
   "careerHistory": [
     {
       "year": "16-17",
@@ -27,24 +27,29 @@
     },
     {
       "year": "22-23",
-      "team": "Huelva",
+      "team": "CB Huelva",
       "league": "ESP-4"
     },
     {
       "year": "23-24",
-      "team": "Huelva",
+      "team": "CB Huelva",
       "league": "ESP-3"
     },
     {
       "year": "25-26",
       "team": "Jaen CB",
       "league": "ESP-3"
+    },
+    {
+      "year": "26-27",
+      "team": "Huesca",
+      "league": "ESP-3"
     }
   ],
-  "_lastVerified": "2026-07-26T10:07:44.636Z",
+  "_lastVerified": "2026-12-20T11:59:49.513Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T10:07:44.636Z"
+  "cachedAt": "2026-12-20T11:59:49.513Z"
 }

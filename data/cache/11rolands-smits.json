@@ -1,8 +1,8 @@
 {
   "fullName": "#11Rolands Smits",
-  "sourceUrl": "https://basketball.eurobasket.com/player/Rolands-Smits/214255",
+  "sourceUrl": "https://basketball.asia-basket.com/player/Rolands-Smits/214255",
   "height": "6'10'",
-  "currentTeam": "Anadolu Efes",
+  "currentTeam": "Baskonia",
   "careerHistory": [
     {
       "year": "11-12",
@@ -138,12 +138,27 @@
       "year": "25-26",
       "team": "Anadolu Efes",
       "league": "TUR-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Baskonia",
+      "league": "ESP-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Baskonia",
+      "league": "EUROL-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Ningbo R.",
+      "league": "CHN-1"
     }
   ],
-  "_lastVerified": "2026-07-26T08:00:10.685Z",
+  "_lastVerified": "2026-12-20T10:15:32.980Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T08:00:10.685Z"
+  "cachedAt": "2026-12-20T10:15:32.980Z"
 }

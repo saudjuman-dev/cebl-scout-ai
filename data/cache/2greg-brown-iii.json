@@ -74,12 +74,22 @@
       "year": "25-26",
       "team": "AEK Betsson",
       "league": "GRE-1"
+    },
+    {
+      "year": "26-27",
+      "team": "AEK",
+      "league": "GRE-1"
+    },
+    {
+      "year": "26-27",
+      "team": "AEK",
+      "league": "BCL-1"
     }
   ],
-  "_lastVerified": "2026-08-09T04:39:55.897Z",
+  "_lastVerified": "2026-12-20T10:03:55.859Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-08-09T04:39:55.897Z"
+  "cachedAt": "2026-12-20T10:03:55.859Z"
 }

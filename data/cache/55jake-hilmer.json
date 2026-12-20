@@ -39,12 +39,17 @@
       "year": "25-26",
       "team": "Kipina",
       "league": "FIN-2"
+    },
+    {
+      "year": "26-27",
+      "team": "Kipina",
+      "league": "FIN-1"
     }
   ],
-  "_lastVerified": "2026-08-09T05:12:57.375Z",
+  "_lastVerified": "2026-12-20T12:03:30.010Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-08-09T05:12:57.375Z"
+  "cachedAt": "2026-12-20T12:03:30.010Z"
 }

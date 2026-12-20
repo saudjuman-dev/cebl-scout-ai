@@ -3,7 +3,7 @@
   "sourceUrl": "https://basketball.eurobasket.com/player/Patrick-Cartier/491529",
   "height": "6'9'",
   "college": "University Games European Championships Olympic Games European Championships U16 Patrick CartierBasketball Player ProfileHeight204cm",
-  "currentTeam": "Zastal",
+  "currentTeam": "Ludwigsburg",
   "careerHistory": [
     {
       "year": "19-20",
@@ -47,14 +47,24 @@
     },
     {
       "year": "25-26",
-      "team": "Orlen Zastal",
+      "team": "Enea Zastal",
       "league": "POL-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Ludwigsburg",
+      "league": "GER-20"
+    },
+    {
+      "year": "26-27",
+      "team": "Ludwigsburg",
+      "league": "GER-1"
     }
   ],
-  "_lastVerified": "2026-07-26T08:20:30.814Z",
+  "_lastVerified": "2026-12-20T09:14:32.883Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T08:20:30.814Z"
+  "cachedAt": "2026-12-20T09:14:32.883Z"
 }

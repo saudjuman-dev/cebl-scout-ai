@@ -3,7 +3,7 @@
   "sourceUrl": "https://basketball.eurobasket.com/player/Leslie-Nkereuwem/500814",
   "height": "6'8'",
   "college": "College Georgia St",
-  "currentTeam": "Palencia",
+  "currentTeam": "Cordoba CB",
   "careerHistory": [
     {
       "year": "19-20",
@@ -39,12 +39,17 @@
       "year": "24-25",
       "team": "Nevezis",
       "league": "LTU-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Cordoba CB",
+      "league": "ESP-2"
     }
   ],
-  "_lastVerified": "2026-07-26T09:04:05.320Z",
+  "_lastVerified": "2026-12-20T11:48:28.642Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T09:04:05.320Z"
+  "cachedAt": "2026-12-20T11:48:28.642Z"
 }

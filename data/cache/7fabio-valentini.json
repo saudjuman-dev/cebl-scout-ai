@@ -3,7 +3,7 @@
   "sourceUrl": "https://basketball.eurobasket.com/player/Fabio-Valentini/368867",
   "height": "6'1'",
   "college": "University Games European Championships Olympic Games World Cup U17 European Championships U16",
-  "currentTeam": "Livorno Libertas",
+  "currentTeam": "Livorno",
   "careerHistory": [
     {
       "year": "16-17",
@@ -54,12 +54,17 @@
       "year": "25-26",
       "team": "Akern Libertas",
       "league": "ITA-2"
+    },
+    {
+      "year": "26-27",
+      "team": "Livorno",
+      "league": "ITA-2"
     }
   ],
-  "_lastVerified": "2026-08-09T05:02:55.234Z",
+  "_lastVerified": "2026-12-20T11:32:31.961Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-08-09T05:02:55.234Z"
+  "cachedAt": "2026-12-20T11:32:31.961Z"
 }

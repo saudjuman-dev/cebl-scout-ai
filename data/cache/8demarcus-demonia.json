@@ -48,18 +48,28 @@
     {
       "year": "25-26",
       "team": "Bamberg",
-      "league": "GER-20"
+      "league": "GER-1"
     },
     {
       "year": "25-26",
       "team": "Bamberg",
+      "league": "GER-20"
+    },
+    {
+      "year": "26-27",
+      "team": "Bamberg",
+      "league": "BCL-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Bamberg",
       "league": "GER-1"
     }
   ],
-  "_lastVerified": "2026-07-26T08:53:06.259Z",
+  "_lastVerified": "2026-12-20T09:15:42.386Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T08:53:06.259Z"
+  "cachedAt": "2026-12-20T09:15:42.386Z"
 }

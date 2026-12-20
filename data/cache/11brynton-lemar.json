@@ -2,8 +2,8 @@
   "fullName": "#11Brynton Lemar",
   "sourceUrl": "https://basketball.eurobasket.com/player/Brynton-Lemar/301856",
   "height": "6'4'",
-  "college": "College UC Davis",
-  "currentTeam": "Besiktas",
+  "college": "University Games European Championships Olympic Games World Cup U17 European Championships U16",
+  "currentTeam": "Roma Max.",
   "careerHistory": [
     {
       "year": "13-14",
@@ -133,18 +133,28 @@
     {
       "year": "25-26",
       "team": "Besiktas",
-      "league": "TUR-1"
+      "league": "Eurocup-1"
     },
     {
       "year": "25-26",
       "team": "Besiktas",
+      "league": "TUR-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Roma",
+      "league": "ITA-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Roma",
       "league": "Eurocup-1"
     }
   ],
-  "_lastVerified": "2026-07-26T08:01:24.270Z",
+  "_lastVerified": "2026-12-20T10:16:32.167Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T08:01:24.270Z"
+  "cachedAt": "2026-12-20T10:16:32.167Z"
 }

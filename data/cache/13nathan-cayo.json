@@ -1,9 +1,9 @@
 {
   "fullName": "#13Nathan Cayo",
-  "sourceUrl": "https://basketball.usbasket.com/player/Nathan-Cayo/381717",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Nathan-Cayo/381717",
   "height": "6'7'",
   "college": "College Richmond",
-  "currentTeam": "Niagara",
+  "currentTeam": "Quimper",
   "careerHistory": [
     {
       "year": "17-18",
@@ -84,12 +84,17 @@
       "year": "2026",
       "team": "Niagara",
       "league": "CEBL"
+    },
+    {
+      "year": "26-27",
+      "team": "Quimper",
+      "league": "FRA-2"
     }
   ],
-  "_lastVerified": "2026-07-26T06:43:16.449Z",
+  "_lastVerified": "2026-12-20T11:26:02.694Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T06:43:16.449Z"
+  "cachedAt": "2026-12-20T11:26:02.694Z"
 }

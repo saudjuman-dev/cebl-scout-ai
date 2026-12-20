@@ -49,12 +49,22 @@
       "year": "25-26",
       "team": "Nanterre",
       "league": "FRA-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Nanterre",
+      "league": "BCL-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Nanterre",
+      "league": "FRA-1"
     }
   ],
-  "_lastVerified": "2026-07-26T06:38:35.945Z",
+  "_lastVerified": "2026-12-20T09:22:47.876Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T06:38:35.945Z"
+  "cachedAt": "2026-12-20T09:22:47.876Z"
 }

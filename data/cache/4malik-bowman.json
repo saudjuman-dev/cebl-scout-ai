@@ -1,0 +1,54 @@
+{
+  "fullName": "#4Malik Bowman",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Malik-Bowman/628956",
+  "height": "6'8'",
+  "currentTeam": "Sporting",
+  "careerHistory": [
+    {
+      "year": "2023",
+      "team": "Team Overtime",
+      "league": "TBT"
+    },
+    {
+      "year": "23-24",
+      "team": "Kouvot",
+      "league": "FIN-1"
+    },
+    {
+      "year": "23-24",
+      "team": "Lusitania",
+      "league": "POR-1"
+    },
+    {
+      "year": "24-25",
+      "team": "Imortal",
+      "league": "POR-1"
+    },
+    {
+      "year": "25-26",
+      "team": "Sporting CP",
+      "league": "FEL-1"
+    },
+    {
+      "year": "25-26",
+      "team": "Sporting CP",
+      "league": "POR-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Sporting",
+      "league": "FEL-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Sporting",
+      "league": "POR-1"
+    }
+  ],
+  "_lastVerified": "2026-12-20T11:07:41.268Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T11:07:41.268Z"
+}

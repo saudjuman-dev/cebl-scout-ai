@@ -1,9 +1,9 @@
 {
-  "fullName": "KADRE GRAY",
-  "sourceUrl": "https://basketball.eurobasket.com/player/Kadre-Gray/412852",
+  "fullName": "Kadre Gray",
+  "sourceUrl": "https://basketball.asia-basket.com/player/Kadre-Gray/412852",
   "height": "6'1'",
-  "college": "University National Team",
-  "currentTeam": "Slask",
+  "college": "University Games",
+  "currentTeam": "Jiangsu D.",
   "careerHistory": [
     {
       "year": "16-17",
@@ -89,12 +89,17 @@
       "year": "25-26",
       "team": "Slask",
       "league": "POL-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Jiangsu D.",
+      "league": "CHN-1"
     }
   ],
-  "_lastVerified": "2026-05-24T06:59:04.220Z",
+  "_lastVerified": "2026-12-20T10:44:38.915Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-05-24T06:59:04.220Z"
+  "cachedAt": "2026-12-20T10:44:38.915Z"
 }

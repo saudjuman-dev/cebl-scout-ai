@@ -1,9 +1,9 @@
 {
   "fullName": "#25Tamenang Choh",
-  "sourceUrl": "https://basketball.australiabasket.com/player/Tamenang-Choh/421352",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Tamenang-Choh/421352",
   "height": "6'5'",
   "college": "College Brown",
-  "currentTeam": "Rams",
+  "currentTeam": "Alicante",
   "careerHistory": [
     {
       "year": "17-18",
@@ -59,12 +59,17 @@
       "year": "2026",
       "team": "Rams",
       "league": "NZL-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Alicante",
+      "league": "ESP-2"
     }
   ],
-  "_lastVerified": "2026-07-26T10:02:31.303Z",
+  "_lastVerified": "2026-12-20T11:42:46.863Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T10:02:31.303Z"
+  "cachedAt": "2026-12-20T11:42:46.863Z"
 }

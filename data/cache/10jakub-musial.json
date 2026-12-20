@@ -3,7 +3,7 @@
   "sourceUrl": "https://basketball.eurobasket.com/player/Jakub-Musial/332991",
   "height": "6'1'",
   "college": "University National Team",
-  "currentTeam": "Czarni",
+  "currentTeam": "MKS DG",
   "careerHistory": [
     {
       "year": "14-15",
@@ -99,12 +99,17 @@
       "year": "25-26",
       "team": "MKS DG",
       "league": "POL-1"
+    },
+    {
+      "year": "26-27",
+      "team": "MKS DG",
+      "league": "POL-1"
     }
   ],
-  "_lastVerified": "2026-08-09T04:49:50.977Z",
+  "_lastVerified": "2026-12-20T10:48:20.967Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-08-09T04:49:50.977Z"
+  "cachedAt": "2026-12-20T10:48:20.967Z"
 }

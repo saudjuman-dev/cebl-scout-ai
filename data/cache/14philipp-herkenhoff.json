@@ -129,12 +129,27 @@
       "year": "25-26",
       "team": "Vechta",
       "league": "GER-20"
+    },
+    {
+      "year": "26-27",
+      "team": "Vechta",
+      "league": "GER-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Vechta",
+      "league": "BCL-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Vechta",
+      "league": "GER-20"
     }
   ],
-  "_lastVerified": "2026-08-09T04:30:40.458Z",
+  "_lastVerified": "2026-12-20T09:17:28.185Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-08-09T04:30:40.458Z"
+  "cachedAt": "2026-12-20T09:17:28.185Z"
 }

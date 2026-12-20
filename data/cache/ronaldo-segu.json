@@ -2,8 +2,8 @@
   "fullName": "Ronaldo Segu",
   "sourceUrl": "https://basketball.eurobasket.com/player/Ronaldo-Segu/423030",
   "height": "6'0'",
-  "college": "University Games European Championships Olympic Games European Championships U18 European Championships U20 European Championships European Championships U16 Ronaldo SeguBasketball Player ProfileHeight183cm",
-  "currentTeam": "Haiti",
+  "college": "College Buffalo",
+  "currentTeam": "Andorra",
   "careerHistory": [
     {
       "year": "18-19",
@@ -63,23 +63,38 @@
     {
       "year": "25-26",
       "team": "Iraklis KAE",
-      "league": "ENBL-1"
-    },
-    {
-      "year": "25-26",
-      "team": "Iraklis KAE",
       "league": "GRE-1"
     },
     {
       "year": "25-26",
-      "team": "M.Ramat Gan",
+      "team": "Maccabi RG",
       "league": "ISR-1"
+    },
+    {
+      "year": "25-26",
+      "team": "Iraklis KAE",
+      "league": "ENBL-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Slavia",
+      "league": "BCL-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Andorra",
+      "league": "ESP-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Slavia",
+      "league": "CZE-1"
     }
   ],
-  "_lastVerified": "2026-07-26T07:44:45.739Z",
+  "_lastVerified": "2026-12-20T09:46:11.190Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T07:44:45.739Z"
+  "cachedAt": "2026-12-20T09:46:11.190Z"
 }

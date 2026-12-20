@@ -69,12 +69,22 @@
       "year": "25-26",
       "team": "Siauliai",
       "league": "LTU-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Siauliai",
+      "league": "Eurocup-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Siauliai",
+      "league": "LTU-1"
     }
   ],
-  "_lastVerified": "2026-07-26T08:30:01.676Z",
+  "_lastVerified": "2026-12-20T11:00:43.091Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T08:30:01.676Z"
+  "cachedAt": "2026-12-20T11:00:43.091Z"
 }

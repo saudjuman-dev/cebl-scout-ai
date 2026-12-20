@@ -1,0 +1,65 @@
+{
+  "fullName": "#32Jayvon Maughmer",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Jayvon-Maughmer/509579",
+  "height": "6'6'",
+  "college": "College Liberty",
+  "currentTeam": "Pau-Lacq-Orthez",
+  "careerHistory": [
+    {
+      "year": "20-21",
+      "team": "Cedarville",
+      "league": "NCAA1"
+    },
+    {
+      "year": "20-21",
+      "team": "Cedarville",
+      "league": "NCAA2"
+    },
+    {
+      "year": "21-22",
+      "team": "Cedarville",
+      "league": "NCAA2"
+    },
+    {
+      "year": "22-23",
+      "team": "Cedarville",
+      "league": "NAIA"
+    },
+    {
+      "year": "22-23",
+      "team": "Cedarville",
+      "league": "NCAA2"
+    },
+    {
+      "year": "23-24",
+      "team": "Cedarville",
+      "league": "NCAA2"
+    },
+    {
+      "year": "23-24",
+      "team": "Cedarville",
+      "league": "NAIA"
+    },
+    {
+      "year": "24-25",
+      "team": "Liberty",
+      "league": "NCAA1"
+    },
+    {
+      "year": "25-26",
+      "team": "Enea Zastal",
+      "league": "POL-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Pau-Lacq-Orthez",
+      "league": "FRA-1"
+    }
+  ],
+  "_lastVerified": "2026-12-20T10:47:46.942Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T10:47:46.942Z"
+}

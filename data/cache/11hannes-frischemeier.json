@@ -1,0 +1,25 @@
+{
+  "fullName": "#11Hannes Frischemeier",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Hannes-Frischemeier/799707",
+  "height": "6'8'",
+  "college": "University Games European Championships Olympic Games European Championships U16",
+  "currentTeam": "Paderborn",
+  "careerHistory": [
+    {
+      "year": "25-26",
+      "team": "Paderborn",
+      "league": "GER-8"
+    },
+    {
+      "year": "26-27",
+      "team": "Paderborn",
+      "league": "GER-8"
+    }
+  ],
+  "_lastVerified": "2026-12-20T11:17:23.914Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T11:17:23.914Z"
+}

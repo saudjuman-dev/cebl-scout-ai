@@ -52,12 +52,12 @@
     },
     {
       "year": "24-25",
-      "team": "Leicester",
+      "team": "Leicester R.",
       "league": "ENG-1"
     },
     {
       "year": "24-25",
-      "team": "Leicester",
+      "team": "Leicester R.",
       "league": "ENG-20"
     },
     {
@@ -71,10 +71,10 @@
       "league": "GRE-1"
     }
   ],
-  "_lastVerified": "2026-07-26T07:49:44.073Z",
+  "_lastVerified": "2026-12-20T10:05:12.815Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T07:49:44.073Z"
+  "cachedAt": "2026-12-20T10:05:12.815Z"
 }

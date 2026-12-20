@@ -1,0 +1,54 @@
+{
+  "fullName": "#7Simas Sarakauskas",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Simas-Sarakauskas/641461",
+  "height": "6'3'",
+  "currentTeam": "Neptunas",
+  "careerHistory": [
+    {
+      "year": "21-22",
+      "team": "Klaipeda",
+      "league": "EYBL U16-1"
+    },
+    {
+      "year": "23-24",
+      "team": "VKKM",
+      "league": "LTU-6"
+    },
+    {
+      "year": "24-25",
+      "team": "Neptunas-Akv.",
+      "league": "LTU-2"
+    },
+    {
+      "year": "24-25",
+      "team": "VKKM",
+      "league": "LTU-6"
+    },
+    {
+      "year": "25-26",
+      "team": "Neptunas-Akv.",
+      "league": "LTU-2"
+    },
+    {
+      "year": "26-27",
+      "team": "Neptunas",
+      "league": "LTU-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Neptunas",
+      "league": "Eurocup-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Neptunas-Akv.",
+      "league": "LTU-2"
+    }
+  ],
+  "_lastVerified": "2026-12-20T10:59:48.070Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T10:59:48.070Z"
+}

@@ -2,7 +2,7 @@
   "fullName": "#3Sebastien Cape",
   "sourceUrl": "https://basketball.eurobasket.com/player/Sebastien-Cape/242837",
   "height": "6'1'",
-  "currentTeam": "Saint-Chamond",
+  "currentTeam": "SCABB",
   "careerHistory": [
     {
       "year": "14-15",
@@ -68,12 +68,17 @@
       "year": "25-26",
       "team": "St.Chamond",
       "league": "FRA-2"
+    },
+    {
+      "year": "26-27",
+      "team": "SCABB",
+      "league": "FRA-2"
     }
   ],
-  "_lastVerified": "2026-08-09T05:00:50.825Z",
+  "_lastVerified": "2026-12-20T11:29:00.732Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-08-09T05:00:50.825Z"
+  "cachedAt": "2026-12-20T11:29:00.732Z"
 }

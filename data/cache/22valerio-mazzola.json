@@ -132,14 +132,19 @@
     },
     {
       "year": "25-26",
+      "team": "Fort.Flat Serv.",
+      "league": "ITA-2"
+    },
+    {
+      "year": "26-27",
       "team": "Fortitudo BO",
       "league": "ITA-2"
     }
   ],
-  "_lastVerified": "2026-07-26T09:18:50.196Z",
+  "_lastVerified": "2026-12-20T11:32:55.259Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T09:18:50.196Z"
+  "cachedAt": "2026-12-20T11:32:55.259Z"
 }

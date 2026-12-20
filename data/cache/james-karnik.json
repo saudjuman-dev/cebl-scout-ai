@@ -1,8 +1,9 @@
 {
-  "fullName": "JAMES KARNIK",
-  "sourceUrl": "https://basketball.eurobasket.com/player/James-Karnik/410488",
+  "fullName": "James Karnik",
+  "sourceUrl": "https://basketball.usbasket.com/player/James-Karnik/410488",
   "height": "6'9'",
-  "currentTeam": "Girona",
+  "college": "College Boston Coll",
+  "currentTeam": "Rip City R.",
   "careerHistory": [
     {
       "year": "17-18",
@@ -81,19 +82,29 @@
     },
     {
       "year": "25-26",
+      "team": "Girona",
+      "league": "ESP-1"
+    },
+    {
+      "year": "25-26",
       "team": "Neptunas",
       "league": "LTU-1"
     },
     {
-      "year": "25-26",
-      "team": "Girona",
-      "league": "ESP-1"
+      "year": "2026",
+      "team": "Vancouver",
+      "league": "CEBL"
+    },
+    {
+      "year": "26-27",
+      "team": "Rip City R.",
+      "league": "G League"
     }
   ],
-  "_lastVerified": "2026-05-31T08:25:25.103Z",
+  "_lastVerified": "2026-12-20T10:59:57.217Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-05-31T08:25:25.103Z"
+  "cachedAt": "2026-12-20T10:59:57.217Z"
 }

@@ -2,7 +2,7 @@
   "fullName": "#34Patrick Spencer",
   "sourceUrl": "https://basketball.eurobasket.com/player/Patrick-Spencer/658328",
   "height": "6'1'",
-  "currentTeam": "Palma Fibwi",
+  "currentTeam": "Benicarlo",
   "careerHistory": [
     {
       "year": "22-23",
@@ -28,12 +28,17 @@
       "year": "25-26",
       "team": "LBC Cocinas",
       "league": "ESP-3"
+    },
+    {
+      "year": "26-27",
+      "team": "Benicarlo",
+      "league": "ESP-3"
     }
   ],
-  "_lastVerified": "2026-08-09T05:09:32.625Z",
+  "_lastVerified": "2026-12-20T11:56:49.293Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-08-09T05:09:32.625Z"
+  "cachedAt": "2026-12-20T11:56:49.293Z"
 }

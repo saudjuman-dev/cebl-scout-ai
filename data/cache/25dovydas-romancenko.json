@@ -32,7 +32,7 @@
     },
     {
       "year": "21-22",
-      "team": "Gargzdu",
+      "team": "Gargzdai",
       "league": "LTU-2"
     },
     {
@@ -64,12 +64,22 @@
       "year": "25-26",
       "team": "Siauliai",
       "league": "LTU-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Siauliai",
+      "league": "Eurocup-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Siauliai",
+      "league": "LTU-1"
     }
   ],
-  "_lastVerified": "2026-07-26T08:30:06.964Z",
+  "_lastVerified": "2026-12-20T11:00:34.867Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T08:30:06.964Z"
+  "cachedAt": "2026-12-20T11:00:34.867Z"
 }

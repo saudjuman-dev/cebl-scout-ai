@@ -1,0 +1,45 @@
+{
+  "fullName": "#18Matteo Gherardini",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Matteo-Gherardini/624607",
+  "height": "6'9'",
+  "college": "University Games European Championships Olympic Games World Cup U17 European Championships U16",
+  "currentTeam": "Mestre",
+  "careerHistory": [
+    {
+      "year": "21-22",
+      "team": "Sassari",
+      "league": "ITA-5"
+    },
+    {
+      "year": "22-23",
+      "team": "Piacenza UCC",
+      "league": "ITA-2"
+    },
+    {
+      "year": "23-24",
+      "team": "UCC Assigeco",
+      "league": "ITA-2"
+    },
+    {
+      "year": "24-25",
+      "team": "San Severo",
+      "league": "ITA-3"
+    },
+    {
+      "year": "25-26",
+      "team": "San Severo",
+      "league": "ITA-3"
+    },
+    {
+      "year": "26-27",
+      "team": "Mestre",
+      "league": "ITA-2"
+    }
+  ],
+  "_lastVerified": "2026-12-20T11:37:38.765Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T11:37:38.765Z"
+}

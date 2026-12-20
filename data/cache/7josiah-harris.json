@@ -1,0 +1,45 @@
+{
+  "fullName": "#7Josiah Harris",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Josiah-Harris/642000",
+  "height": "6'9'",
+  "college": "University Games European Championships European Championships U20 European Championships U16",
+  "currentTeam": "Kataja",
+  "careerHistory": [
+    {
+      "year": "21-22",
+      "team": "Hutchinson",
+      "league": "JUCO"
+    },
+    {
+      "year": "22-23",
+      "team": "SFC",
+      "league": "NCAA1"
+    },
+    {
+      "year": "23-24",
+      "team": "Radford",
+      "league": "NCAA1"
+    },
+    {
+      "year": "24-25",
+      "team": "Radford",
+      "league": "NCAA1"
+    },
+    {
+      "year": "25-26",
+      "team": "La Salle",
+      "league": "NCAA1"
+    },
+    {
+      "year": "26-27",
+      "team": "Kataja",
+      "league": "FIN-1"
+    }
+  ],
+  "_lastVerified": "2026-12-20T12:04:48.835Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T12:04:48.835Z"
+}

@@ -97,14 +97,19 @@
     },
     {
       "year": "25-26",
-      "team": "Scafati",
+      "team": "Givova Scafati",
       "league": "ITA-2"
+    },
+    {
+      "year": "26-27",
+      "team": "Scafati",
+      "league": "ITA-1"
     }
   ],
-  "_lastVerified": "2026-07-26T09:13:12.582Z",
+  "_lastVerified": "2026-12-20T09:36:18.572Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T09:13:12.582Z"
+  "cachedAt": "2026-12-20T09:36:18.572Z"
 }

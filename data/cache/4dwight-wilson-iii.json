@@ -3,7 +3,7 @@
   "sourceUrl": "https://basketball.eurobasket.com/player/Dwight-Wilson-III/430133",
   "height": "6'9'",
   "college": "College Ohio",
-  "currentTeam": "M.Ashdod",
+  "currentTeam": "Peja",
   "careerHistory": [
     {
       "year": "17-18",
@@ -52,14 +52,24 @@
     },
     {
       "year": "25-26",
-      "team": "Orlen Zastal",
+      "team": "Enea Zastal",
       "league": "POL-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Peja",
+      "league": "FEL-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Peja",
+      "league": "KOS-1"
     }
   ],
-  "_lastVerified": "2026-07-26T08:20:49.272Z",
+  "_lastVerified": "2026-12-20T10:47:52.350Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T08:20:49.272Z"
+  "cachedAt": "2026-12-20T10:47:52.350Z"
 }

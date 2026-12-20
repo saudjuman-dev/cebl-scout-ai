@@ -64,12 +64,17 @@
       "year": "25-26",
       "team": "KTP-Basket",
       "league": "FIN-1"
+    },
+    {
+      "year": "26-27",
+      "team": "KTP-Basket",
+      "league": "FIN-1"
     }
   ],
-  "_lastVerified": "2026-08-09T05:12:45.944Z",
+  "_lastVerified": "2026-12-20T12:03:56.250Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-08-09T05:12:45.944Z"
+  "cachedAt": "2026-12-20T12:03:56.250Z"
 }

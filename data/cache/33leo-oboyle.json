@@ -1,0 +1,70 @@
+{
+  "fullName": "#33Leo O'Boyle",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Leo-OBoyle/523138",
+  "height": "6'7'",
+  "college": "College Penn State",
+  "currentTeam": "Ovarense",
+  "careerHistory": [
+    {
+      "year": "19-20",
+      "team": "Lafayette",
+      "league": "NCAA1"
+    },
+    {
+      "year": "20-21",
+      "team": "Lafayette",
+      "league": "NCAA1"
+    },
+    {
+      "year": "21-22",
+      "team": "Lafayette",
+      "league": "NCAA1"
+    },
+    {
+      "year": "22-23",
+      "team": "Lafayette",
+      "league": "NCAA1"
+    },
+    {
+      "year": "23-24",
+      "team": "Penn State",
+      "league": "NCAA1"
+    },
+    {
+      "year": "2024",
+      "team": "Newcastle H.",
+      "league": "AUS-2"
+    },
+    {
+      "year": "24-25",
+      "team": "Pully",
+      "league": "SUI-1"
+    },
+    {
+      "year": "2025",
+      "team": "Newcastle F.",
+      "league": "AUS-2"
+    },
+    {
+      "year": "25-26",
+      "team": "Leeuwarden",
+      "league": "NED-1"
+    },
+    {
+      "year": "25-26",
+      "team": "Leeuwarden",
+      "league": "BNXT-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Ovarense",
+      "league": "POR-1"
+    }
+  ],
+  "_lastVerified": "2026-12-20T11:06:45.655Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T11:06:45.655Z"
+}

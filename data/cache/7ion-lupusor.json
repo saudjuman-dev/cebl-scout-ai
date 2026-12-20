@@ -3,7 +3,7 @@
   "sourceUrl": "https://basketball.eurobasket.com/player/Ion-Lupusor/304131",
   "height": "6'8'",
   "college": "University Games European Championships Olympic Games World Cup U17 European Championships U16",
-  "currentTeam": "Milano Urania",
+  "currentTeam": "Montecatini",
   "careerHistory": [
     {
       "year": "13-14",
@@ -67,14 +67,19 @@
     },
     {
       "year": "25-26",
-      "team": "Milano Urania",
+      "team": "Urania Basket",
+      "league": "ITA-2"
+    },
+    {
+      "year": "26-27",
+      "team": "Montecatini",
       "league": "ITA-2"
     }
   ],
-  "_lastVerified": "2026-07-26T09:24:03.948Z",
+  "_lastVerified": "2026-12-20T11:40:09.937Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T09:24:03.948Z"
+  "cachedAt": "2026-12-20T11:40:09.937Z"
 }

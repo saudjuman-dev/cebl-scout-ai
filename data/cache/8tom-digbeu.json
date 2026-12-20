@@ -1,0 +1,79 @@
+{
+  "fullName": "#8Tom Digbeu",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Tom-Digbeu/442640",
+  "height": "6'5'",
+  "currentTeam": "Levallois",
+  "careerHistory": [
+    {
+      "year": "17-18",
+      "team": "FC Barcelona",
+      "league": "ANGT-1"
+    },
+    {
+      "year": "17-18",
+      "team": "Barcelona 2",
+      "league": "ESP-2"
+    },
+    {
+      "year": "18-19",
+      "team": "FC Barcelona",
+      "league": "ANGT-1"
+    },
+    {
+      "year": "18-19",
+      "team": "Barcelona 2",
+      "league": "ESP-2"
+    },
+    {
+      "year": "18-19",
+      "team": "Barca",
+      "league": "ESP-5"
+    },
+    {
+      "year": "20-21",
+      "team": "Prienai",
+      "league": "LTU-1"
+    },
+    {
+      "year": "21-22",
+      "team": "Brisbane B.",
+      "league": "AUS-1"
+    },
+    {
+      "year": "22-23",
+      "team": "Motor City C.",
+      "league": "G League"
+    },
+    {
+      "year": "22-23",
+      "team": "ASA",
+      "league": "FRA-2"
+    },
+    {
+      "year": "23-24",
+      "team": "Menorca",
+      "league": "ESP-2"
+    },
+    {
+      "year": "24-25",
+      "team": "La Rochelle",
+      "league": "FRA-1"
+    },
+    {
+      "year": "2026",
+      "team": "Niagara",
+      "league": "CEBL"
+    },
+    {
+      "year": "26-27",
+      "team": "Levallois",
+      "league": "FRA-2"
+    }
+  ],
+  "_lastVerified": "2026-12-20T11:27:24.968Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T11:27:24.968Z"
+}

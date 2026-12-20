@@ -1,7 +1,7 @@
 {
   "fullName": "#12Maodo Lo",
   "sourceUrl": "https://basketball.eurobasket.com/player/Maodo-Lo/184888",
-  "height": "6'3'",
+  "height": "6'4'",
   "college": "College Columbia",
   "currentTeam": "Zalgiris",
   "careerHistory": [
@@ -134,12 +134,22 @@
       "year": "25-26",
       "team": "Zalgiris",
       "league": "LTU-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Zalgiris",
+      "league": "LTU-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Zalgiris",
+      "league": "EUROL-1"
     }
   ],
-  "_lastVerified": "2026-08-09T04:51:05.247Z",
+  "_lastVerified": "2026-12-20T10:57:39.444Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-08-09T04:51:05.247Z"
+  "cachedAt": "2026-12-20T10:57:39.444Z"
 }

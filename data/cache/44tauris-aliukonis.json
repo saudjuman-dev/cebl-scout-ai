@@ -1,0 +1,49 @@
+{
+  "fullName": "#44Tauris Aliukonis",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Tauris-Aliukonis/744326",
+  "height": "6'9'",
+  "currentTeam": "Omega-Tauras",
+  "careerHistory": [
+    {
+      "year": "24-25",
+      "team": "Tornado KM",
+      "league": "LTU-6"
+    },
+    {
+      "year": "24-25",
+      "team": "Next Generation Team",
+      "league": "ANGT-1"
+    },
+    {
+      "year": "25-26",
+      "team": "Jonava",
+      "league": "LTU-1"
+    },
+    {
+      "year": "25-26",
+      "team": "Omega-Tauras",
+      "league": "LTU-2"
+    },
+    {
+      "year": "25-26",
+      "team": "Tornado KM",
+      "league": "LTU-6"
+    },
+    {
+      "year": "25-26",
+      "team": "NGT Abu Dhabi",
+      "league": "ANGT-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Omega-Tauras",
+      "league": "LTU-2"
+    }
+  ],
+  "_lastVerified": "2026-12-20T11:05:24.515Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T11:05:24.515Z"
+}

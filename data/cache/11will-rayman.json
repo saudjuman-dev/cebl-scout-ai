@@ -89,12 +89,22 @@
       "year": "25-26",
       "team": "Macc. Tel-Aviv",
       "league": "ISR-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Macc. Tel-Aviv",
+      "league": "ISR-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Macc. Tel-Aviv",
+      "league": "EUROL-1"
     }
   ],
-  "_lastVerified": "2026-08-09T04:44:41.832Z",
+  "_lastVerified": "2026-12-20T10:30:49.837Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-08-09T04:44:41.832Z"
+  "cachedAt": "2026-12-20T10:30:49.837Z"
 }

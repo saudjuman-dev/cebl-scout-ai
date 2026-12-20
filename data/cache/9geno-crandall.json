@@ -32,22 +32,22 @@
     },
     {
       "year": "2020",
-      "team": "Leicester",
+      "team": "Leicester R.",
       "league": "ENG-20"
     },
     {
       "year": "20-21",
-      "team": "Leicester",
+      "team": "Leicester R.",
       "league": "ENG-1"
     },
     {
       "year": "21-22",
-      "team": "Leicester",
+      "team": "Leicester R.",
       "league": "ENG-20"
     },
     {
       "year": "21-22",
-      "team": "Leicester",
+      "team": "Leicester R.",
       "league": "ENG-1"
     },
     {
@@ -87,19 +87,34 @@
     },
     {
       "year": "25-26",
-      "team": "Benfica",
+      "team": "Benfica Lisboa",
       "league": "BCL-1"
     },
     {
       "year": "25-26",
+      "team": "Benfica Lisboa",
+      "league": "POR-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Benfica",
+      "league": "BCL-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Benfica",
+      "league": "FEL-1"
+    },
+    {
+      "year": "26-27",
       "team": "Benfica",
       "league": "POR-1"
     }
   ],
-  "_lastVerified": "2026-07-26T08:40:36.179Z",
+  "_lastVerified": "2026-12-20T11:11:17.405Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T08:40:36.179Z"
+  "cachedAt": "2026-12-20T11:11:17.405Z"
 }

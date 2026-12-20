@@ -28,12 +28,17 @@
       "year": "25-26",
       "team": "Molina",
       "league": "ESP-3"
+    },
+    {
+      "year": "26-27",
+      "team": "Molina",
+      "league": "ESP-3"
     }
   ],
-  "_lastVerified": "2026-08-09T05:10:56.142Z",
+  "_lastVerified": "2026-12-20T12:02:59.826Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-08-09T05:10:56.142Z"
+  "cachedAt": "2026-12-20T12:02:59.826Z"
 }

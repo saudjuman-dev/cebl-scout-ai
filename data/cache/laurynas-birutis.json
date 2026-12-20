@@ -2,7 +2,7 @@
   "fullName": "Laurynas Birutis",
   "sourceUrl": "https://basketball.eurobasket.com/player/Laurynas-Birutis/298852",
   "height": "7'0'",
-  "currentTeam": "Zalgiris",
+  "currentTeam": "Zaragoza",
   "careerHistory": [
     {
       "year": "14-15",
@@ -98,12 +98,17 @@
       "year": "25-26",
       "team": "Zalgiris",
       "league": "LTU-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Zaragoza",
+      "league": "ESP-1"
     }
   ],
-  "_lastVerified": "2026-08-02T06:24:28.176Z",
+  "_lastVerified": "2026-12-20T09:40:25.357Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-08-02T06:24:28.176Z"
+  "cachedAt": "2026-12-20T09:40:25.357Z"
 }

@@ -2,7 +2,7 @@
   "fullName": "#77Athanasios Bazinas",
   "sourceUrl": "https://basketball.eurobasket.com/player/Athanasios-Bazinas/524588",
   "height": "6'5'",
-  "currentTeam": "Promitheas",
+  "currentTeam": "PAOK",
   "careerHistory": [
     {
       "year": "19-20",
@@ -88,12 +88,22 @@
       "year": "25-26",
       "team": "Promitheas",
       "league": "GRE-1"
+    },
+    {
+      "year": "26-27",
+      "team": "PAOK",
+      "league": "Eurocup-1"
+    },
+    {
+      "year": "26-27",
+      "team": "PAOK",
+      "league": "GRE-1"
     }
   ],
-  "_lastVerified": "2026-07-26T07:51:07.840Z",
+  "_lastVerified": "2026-12-20T09:57:32.995Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T07:51:07.840Z"
+  "cachedAt": "2026-12-20T09:57:32.995Z"
 }

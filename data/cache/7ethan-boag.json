@@ -1,0 +1,45 @@
+{
+  "fullName": "#7Ethan Boag",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Ethan-Boag/597403",
+  "height": "6'9'",
+  "college": "College Victoria",
+  "currentTeam": "Esgueira",
+  "careerHistory": [
+    {
+      "year": "21-22",
+      "team": "Victoria",
+      "league": "USPO"
+    },
+    {
+      "year": "22-23",
+      "team": "Victoria",
+      "league": "USPO"
+    },
+    {
+      "year": "23-24",
+      "team": "Victoria",
+      "league": "USPO"
+    },
+    {
+      "year": "24-25",
+      "team": "Victoria",
+      "league": "USPO"
+    },
+    {
+      "year": "25-26",
+      "team": "Victoria",
+      "league": "USPO"
+    },
+    {
+      "year": "26-27",
+      "team": "Esgueira",
+      "league": "POR-1"
+    }
+  ],
+  "_lastVerified": "2026-12-20T11:10:56.375Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T11:10:56.375Z"
+}

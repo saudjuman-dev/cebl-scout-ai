@@ -1,0 +1,55 @@
+{
+  "fullName": "#4Tyler Stephenson-Moore",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Tyler-Stephenson-Moore/501010",
+  "height": "6'3'",
+  "college": "College Stony Brook",
+  "currentTeam": "Cordoba CB",
+  "careerHistory": [
+    {
+      "year": "19-20",
+      "team": "Stony Brook",
+      "league": "NCAA1"
+    },
+    {
+      "year": "20-21",
+      "team": "Stony Brook",
+      "league": "NCAA1"
+    },
+    {
+      "year": "21-22",
+      "team": "Stony Brook",
+      "league": "NCAA1"
+    },
+    {
+      "year": "22-23",
+      "team": "Stony Brook",
+      "league": "NCAA1"
+    },
+    {
+      "year": "23-24",
+      "team": "Stony Brook",
+      "league": "NCAA1"
+    },
+    {
+      "year": "24-25",
+      "team": "Phoenix",
+      "league": "GER-2"
+    },
+    {
+      "year": "24-25",
+      "team": "Phoenix",
+      "league": "GER-20"
+    },
+    {
+      "year": "26-27",
+      "team": "Cordoba CB",
+      "league": "ESP-2"
+    }
+  ],
+  "_lastVerified": "2026-12-20T11:48:33.448Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T11:48:33.448Z"
+}

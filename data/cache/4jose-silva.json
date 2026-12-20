@@ -2,7 +2,7 @@
   "fullName": "#4Jose Silva",
   "sourceUrl": "https://basketball.eurobasket.com/player/Jose-Silva/108642",
   "height": "6'5'",
-  "currentTeam": "Benfica",
+  "currentTeam": "Queluz",
   "careerHistory": [
     {
       "year": "08-09",
@@ -153,12 +153,17 @@
       "year": "25-26",
       "team": "Benfica Lisboa",
       "league": "POR-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Queluz",
+      "league": "POR-1"
     }
   ],
-  "_lastVerified": "2026-08-02T06:41:14.641Z",
+  "_lastVerified": "2026-12-20T11:11:57.756Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-08-02T06:41:14.641Z"
+  "cachedAt": "2026-12-20T11:11:57.756Z"
 }

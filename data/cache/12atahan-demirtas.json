@@ -1,0 +1,44 @@
+{
+  "fullName": "#12Atahan Demirtas",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Atahan-Demirtas/486879",
+  "height": "6'7'",
+  "currentTeam": "Korfez",
+  "careerHistory": [
+    {
+      "year": "18-19",
+      "team": "Gelisim Koleji",
+      "league": "TUR-4"
+    },
+    {
+      "year": "20-21",
+      "team": "Gaziantep",
+      "league": "TUR-1"
+    },
+    {
+      "year": "21-22",
+      "team": "Gaziantep",
+      "league": "TUR-1"
+    },
+    {
+      "year": "25-26",
+      "team": "Fenerbahce 2",
+      "league": "TUR-2"
+    },
+    {
+      "year": "26-27",
+      "team": "Korfez",
+      "league": "FEL-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Korfez",
+      "league": "TUR-1"
+    }
+  ],
+  "_lastVerified": "2026-12-20T10:24:57.449Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T10:24:57.449Z"
+}

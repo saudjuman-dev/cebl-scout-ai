@@ -38,12 +38,17 @@
       "year": "25-26",
       "team": "Algeciras",
       "league": "ESP-4"
+    },
+    {
+      "year": "26-27",
+      "team": "Algeciras",
+      "league": "ESP-3"
     }
   ],
-  "_lastVerified": "2026-08-09T05:06:58.365Z",
+  "_lastVerified": "2026-12-20T11:53:47.938Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-08-09T05:06:58.365Z"
+  "cachedAt": "2026-12-20T11:53:47.938Z"
 }

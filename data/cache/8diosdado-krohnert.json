@@ -1,0 +1,44 @@
+{
+  "fullName": "#8Diosdado Krohnert",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Diosdado-Krohnert/710969",
+  "height": "6'7'",
+  "currentTeam": "Tres Cantos",
+  "careerHistory": [
+    {
+      "year": "23-24",
+      "team": "Zamora",
+      "league": "ESP-4"
+    },
+    {
+      "year": "23-24",
+      "team": "Tormes",
+      "league": "ESP-4"
+    },
+    {
+      "year": "24-25",
+      "team": "Alcala",
+      "league": "ESP-4"
+    },
+    {
+      "year": "24-25",
+      "team": "Aridane",
+      "league": "ESP-4"
+    },
+    {
+      "year": "25-26",
+      "team": "Real U22",
+      "league": "ESP-5"
+    },
+    {
+      "year": "26-27",
+      "team": "Tres Cantos",
+      "league": "ESP-3"
+    }
+  ],
+  "_lastVerified": "2026-12-20T11:54:18.850Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T11:54:18.850Z"
+}

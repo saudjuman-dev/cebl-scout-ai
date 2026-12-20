@@ -2,7 +2,7 @@
   "fullName": "#6Carlos Taboada",
   "sourceUrl": "https://basketball.eurobasket.com/player/Carlos-Taboada/580029",
   "height": "7'1'",
-  "currentTeam": "Cantabria",
+  "currentTeam": "Lliria",
   "careerHistory": [
     {
       "year": "20-21",
@@ -43,12 +43,17 @@
       "year": "25-26",
       "team": "Cantabria",
       "league": "ESP-2"
+    },
+    {
+      "year": "26-27",
+      "team": "Lliria",
+      "league": "ESP-3"
     }
   ],
-  "_lastVerified": "2026-07-26T07:23:05.520Z",
+  "_lastVerified": "2026-12-20T11:58:23.958Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T07:23:05.520Z"
+  "cachedAt": "2026-12-20T11:58:23.958Z"
 }

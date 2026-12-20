@@ -99,12 +99,17 @@
       "year": "25-26",
       "team": "Lahti",
       "league": "FIN-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Lahti",
+      "league": "FIN-1"
     }
   ],
-  "_lastVerified": "2026-07-26T10:22:14.927Z",
+  "_lastVerified": "2026-12-20T12:07:05.069Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T10:22:14.927Z"
+  "cachedAt": "2026-12-20T12:07:05.069Z"
 }

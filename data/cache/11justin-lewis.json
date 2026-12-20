@@ -1,0 +1,80 @@
+{
+  "fullName": "#11Justin Lewis",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Justin-Lewis/423084",
+  "height": "6'7'",
+  "college": "University Games European Championships World Championships U21 European Championships U18 European Championships U16 Youth Olympic Games",
+  "currentTeam": "M.Ramat Gan",
+  "careerHistory": [
+    {
+      "year": "20-21",
+      "team": "Marquette",
+      "league": "NCAA1"
+    },
+    {
+      "year": "21-22",
+      "team": "Marquette",
+      "league": "NCAA2"
+    },
+    {
+      "year": "21-22",
+      "team": "Marquette",
+      "league": "NCAA1"
+    },
+    {
+      "year": "2022",
+      "team": "Chicago Bulls",
+      "league": "NBA"
+    },
+    {
+      "year": "2023",
+      "team": "Chicago Bulls",
+      "league": "NBA"
+    },
+    {
+      "year": "23-24",
+      "team": "SLC Stars",
+      "league": "G League"
+    },
+    {
+      "year": "23-24",
+      "team": "Windy City B.",
+      "league": "G League"
+    },
+    {
+      "year": "2024",
+      "team": "New York K.",
+      "league": "NBA"
+    },
+    {
+      "year": "2024",
+      "team": "Calgary",
+      "league": "CEBL"
+    },
+    {
+      "year": "24-25",
+      "team": "Delaware Blue",
+      "league": "G League"
+    },
+    {
+      "year": "24-25",
+      "team": "SLC Stars",
+      "league": "G League"
+    },
+    {
+      "year": "25-26",
+      "team": "Limoges",
+      "league": "FRA-1"
+    },
+    {
+      "year": "26-27",
+      "team": "M.Ramat Gan",
+      "league": "ISR-1"
+    }
+  ],
+  "_lastVerified": "2026-12-20T10:33:30.023Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T10:33:30.023Z"
+}

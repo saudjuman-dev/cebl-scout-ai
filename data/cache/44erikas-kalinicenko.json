@@ -73,12 +73,17 @@
       "year": "25-26",
       "team": "CB Caceres",
       "league": "ESP-3"
+    },
+    {
+      "year": "26-27",
+      "team": "Caceres",
+      "league": "ESP-3"
     }
   ],
-  "_lastVerified": "2026-08-09T05:07:23.954Z",
+  "_lastVerified": "2026-12-20T11:50:46.717Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-08-09T05:07:23.954Z"
+  "cachedAt": "2026-12-20T11:50:46.717Z"
 }

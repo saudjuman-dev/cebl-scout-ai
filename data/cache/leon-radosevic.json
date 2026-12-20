@@ -2,8 +2,7 @@
   "fullName": "Leon Radosevic",
   "sourceUrl": "https://basketball.eurobasket.com/player/Leon-Radosevic/98365",
   "height": "6'10'",
-  "college": "University Games European Championships Olympic Games World Cup U17 European Championships U16 Leon RadosevicBasketball Player ProfileHeight208cm",
-  "currentTeam": "Treviso",
+  "currentTeam": "Andorra",
   "careerHistory": [
     {
       "year": "09-10",
@@ -192,7 +191,7 @@
     },
     {
       "year": "25-26",
-      "team": "Split",
+      "team": "KK Split",
       "league": "ADR-1"
     },
     {
@@ -202,14 +201,19 @@
     },
     {
       "year": "25-26",
-      "team": "Split",
+      "team": "KK Split",
       "league": "CRO-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Andorra",
+      "league": "ESP-1"
     }
   ],
-  "_lastVerified": "2026-07-26T07:07:00.046Z",
+  "_lastVerified": "2026-12-20T09:46:05.346Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T07:07:00.046Z"
+  "cachedAt": "2026-12-20T09:46:05.346Z"
 }

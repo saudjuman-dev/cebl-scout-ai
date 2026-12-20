@@ -47,7 +47,7 @@
     },
     {
       "year": "21-22",
-      "team": "Badajoz Acad.",
+      "team": "Badajoz CBA",
       "league": "ESP-4"
     },
     {
@@ -59,12 +59,17 @@
       "year": "25-26",
       "team": "Jaen FS",
       "league": "ESP-4"
+    },
+    {
+      "year": "26-27",
+      "team": "Jaen FS",
+      "league": "ESP-3"
     }
   ],
-  "_lastVerified": "2026-08-09T05:08:07.806Z",
+  "_lastVerified": "2026-12-20T11:53:07.922Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-08-09T05:08:07.806Z"
+  "cachedAt": "2026-12-20T11:53:07.922Z"
 }

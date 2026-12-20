@@ -2,8 +2,8 @@
   "fullName": "#1Markis McDuffie",
   "sourceUrl": "https://basketball.eurobasket.com/player/Markis-McDuffie/366678",
   "height": "6'8'",
-  "college": "College Wichita St",
-  "currentTeam": "Aftershocks",
+  "college": "University Games European Championships World Championships U21 European Championships U18 European Championships U16 Youth Olympic Games",
+  "currentTeam": "M.Ashdod",
   "careerHistory": [
     {
       "year": "15-16",
@@ -112,19 +112,24 @@
     },
     {
       "year": "25-26",
-      "team": "Nancy",
+      "team": "Sluc Nancy",
       "league": "FRA-1"
     },
     {
       "year": "2026",
       "team": "Aftershocks",
       "league": "TBT"
+    },
+    {
+      "year": "26-27",
+      "team": "M.Ashdod",
+      "league": "ISR-1"
     }
   ],
-  "_lastVerified": "2026-07-26T06:48:24.134Z",
+  "_lastVerified": "2026-12-20T10:32:03.858Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T06:48:24.134Z"
+  "cachedAt": "2026-12-20T10:32:03.858Z"
 }

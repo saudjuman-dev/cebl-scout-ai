@@ -16,7 +16,7 @@
     },
     {
       "year": "16-17",
-      "team": "U.Fin. Oviedo",
+      "team": "Oviedo",
       "league": "ESP-2"
     },
     {
@@ -73,12 +73,17 @@
       "year": "25-26",
       "team": "Monbus OB",
       "league": "ESP-2"
+    },
+    {
+      "year": "26-27",
+      "team": "Obradoiro",
+      "league": "ESP-1"
     }
   ],
-  "_lastVerified": "2026-08-09T04:38:47.104Z",
+  "_lastVerified": "2026-12-20T09:43:36.807Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-08-09T04:38:47.104Z"
+  "cachedAt": "2026-12-20T09:43:36.807Z"
 }

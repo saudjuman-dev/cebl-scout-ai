@@ -43,12 +43,17 @@
       "year": "25-26",
       "team": "Caja 87",
       "league": "ESP-3"
+    },
+    {
+      "year": "26-27",
+      "team": "Caja 87",
+      "league": "ESP-2"
     }
   ],
-  "_lastVerified": "2026-08-09T05:04:48.802Z",
+  "_lastVerified": "2026-12-20T11:46:38.707Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-08-09T05:04:48.802Z"
+  "cachedAt": "2026-12-20T11:46:38.707Z"
 }

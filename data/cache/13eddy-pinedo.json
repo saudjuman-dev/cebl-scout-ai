@@ -1,0 +1,29 @@
+{
+  "fullName": "#13Eddy Pinedo",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Eddy-Pinedo/514864",
+  "height": "6'8'",
+  "currentTeam": "Ourense",
+  "careerHistory": [
+    {
+      "year": "20-21",
+      "team": "Gran Canaria",
+      "league": "ANGT-1"
+    },
+    {
+      "year": "20-21",
+      "team": "Torrelodones",
+      "league": "ESP-5"
+    },
+    {
+      "year": "26-27",
+      "team": "Ourense",
+      "league": "ESP-2"
+    }
+  ],
+  "_lastVerified": "2026-12-20T11:44:12.862Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T11:44:12.862Z"
+}

@@ -1,7 +1,8 @@
 {
   "fullName": "#14Thierry Sagna",
   "sourceUrl": "https://basketball.eurobasket.com/player/Thierry-Sagna/706503",
-  "currentTeam": "Iraurgi SB",
+  "height": "6'10'",
+  "currentTeam": "Caceres",
   "careerHistory": [
     {
       "year": "24-25",
@@ -12,12 +13,17 @@
       "year": "25-26",
       "team": "Iraurgi SB",
       "league": "ESP-3"
+    },
+    {
+      "year": "26-27",
+      "team": "Caceres",
+      "league": "ESP-3"
     }
   ],
-  "_lastVerified": "2026-07-26T09:46:35.560Z",
+  "_lastVerified": "2026-12-20T11:50:36.803Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T09:46:35.560Z"
+  "cachedAt": "2026-12-20T11:50:36.803Z"
 }

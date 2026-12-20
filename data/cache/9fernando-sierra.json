@@ -68,12 +68,17 @@
       "year": "25-26",
       "team": "Toledo",
       "league": "ESP-3"
+    },
+    {
+      "year": "26-27",
+      "team": "Toledo",
+      "league": "ESP-3"
     }
   ],
-  "_lastVerified": "2026-07-26T10:05:38.511Z",
+  "_lastVerified": "2026-12-20T11:52:42.890Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T10:05:38.511Z"
+  "cachedAt": "2026-12-20T11:52:42.890Z"
 }

@@ -128,12 +128,27 @@
       "year": "25-26",
       "team": "Rytas",
       "league": "LTU-1"
+    },
+    {
+      "year": "2026",
+      "team": "Rytas",
+      "league": "IntCup-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Rytas",
+      "league": "BCL-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Rytas",
+      "league": "LTU-1"
     }
   ],
-  "_lastVerified": "2026-07-26T08:32:31.325Z",
+  "_lastVerified": "2026-12-20T11:03:01.072Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T08:32:31.325Z"
+  "cachedAt": "2026-12-20T11:03:01.072Z"
 }

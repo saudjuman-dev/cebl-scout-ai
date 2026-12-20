@@ -1,8 +1,8 @@
 {
   "fullName": "#1Ozgur Cengiz",
-  "sourceUrl": "https://basketball.eurobasket.com/player/Ozgur-Cengiz/597559",
+  "sourceUrl": "https://basketball.usbasket.com/player/Ozgur-Cengiz/597559",
   "height": "6'1'",
-  "currentTeam": "Tofas",
+  "currentTeam": "Stony Brook",
   "careerHistory": [
     {
       "year": "20-21",
@@ -58,12 +58,17 @@
       "year": "25-26",
       "team": "Tofas",
       "league": "TUR-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Stony Brook",
+      "league": "NCAA1"
     }
   ],
-  "_lastVerified": "2026-07-26T08:04:13.937Z",
+  "_lastVerified": "2026-12-20T10:20:25.158Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T08:04:13.937Z"
+  "cachedAt": "2026-12-20T10:20:25.158Z"
 }

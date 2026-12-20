@@ -1,7 +1,7 @@
 {
   "fullName": "#9Diogo Ventura",
   "sourceUrl": "https://basketball.eurobasket.com/player/Diogo-Ventura/203666",
-  "height": "6'4'",
+  "height": "6'5'",
   "currentTeam": "Sporting",
   "careerHistory": [
     {
@@ -113,12 +113,22 @@
       "year": "25-26",
       "team": "Sporting CP",
       "league": "POR-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Sporting",
+      "league": "FEL-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Sporting",
+      "league": "POR-1"
     }
   ],
-  "_lastVerified": "2026-08-09T04:53:52.406Z",
+  "_lastVerified": "2026-12-20T11:12:14.213Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-08-09T04:53:52.406Z"
+  "cachedAt": "2026-12-20T11:12:14.213Z"
 }

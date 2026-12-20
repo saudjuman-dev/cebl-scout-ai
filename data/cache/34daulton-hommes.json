@@ -1,7 +1,7 @@
 {
   "fullName": "#34Daulton Hommes",
   "sourceUrl": "https://basketball.eurobasket.com/player/Daulton-Hommes/377420",
-  "height": "6'9'",
+  "height": "6'8'",
   "college": "College PLNU",
   "currentTeam": "Paris",
   "careerHistory": [
@@ -52,7 +52,7 @@
     },
     {
       "year": "21-22",
-      "team": "Birmingham S.",
+      "team": "Laketown S.",
       "league": "G League"
     },
     {
@@ -89,12 +89,22 @@
       "year": "25-26",
       "team": "Paris",
       "league": "FRA-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Paris",
+      "league": "FRA-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Paris",
+      "league": "EUROL-1"
     }
   ],
-  "_lastVerified": "2026-08-09T04:32:06.248Z",
+  "_lastVerified": "2026-12-20T09:22:02.224Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-08-09T04:32:06.248Z"
+  "cachedAt": "2026-12-20T09:22:02.224Z"
 }

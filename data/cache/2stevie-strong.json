@@ -1,0 +1,50 @@
+{
+  "fullName": "#2Stevie Strong",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Stevie-Strong/562840",
+  "height": "6'1'",
+  "college": "University Games European Championships European Championships U20 European Championships U16",
+  "currentTeam": "Kataja",
+  "careerHistory": [
+    {
+      "year": "21-22",
+      "team": "Newman",
+      "league": "NCAA2"
+    },
+    {
+      "year": "22-23",
+      "team": "Newman",
+      "league": "NCAA2"
+    },
+    {
+      "year": "23-24",
+      "team": "Newman",
+      "league": "NCAA2"
+    },
+    {
+      "year": "24-25",
+      "team": "S.Nazarene",
+      "league": "NAIA"
+    },
+    {
+      "year": "24-25",
+      "team": "S.Nazarene",
+      "league": "NCAA2"
+    },
+    {
+      "year": "25-26",
+      "team": "Nassjo",
+      "league": "SWE-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Kataja",
+      "league": "FIN-1"
+    }
+  ],
+  "_lastVerified": "2026-12-20T12:04:56.625Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T12:04:56.625Z"
+}

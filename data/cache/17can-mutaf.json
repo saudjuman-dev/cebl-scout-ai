@@ -173,12 +173,17 @@
       "year": "25-26",
       "team": "Bahcesehir",
       "league": "TUR-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Bahcesehir",
+      "league": "TUR-1"
     }
   ],
-  "_lastVerified": "2026-07-26T08:03:27.596Z",
+  "_lastVerified": "2026-12-20T10:18:52.663Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T08:03:27.596Z"
+  "cachedAt": "2026-12-20T10:18:52.663Z"
 }

@@ -3,7 +3,7 @@
   "sourceUrl": "https://basketball.eurobasket.com/player/Chavaughn-Lewis/233727",
   "height": "6'5'",
   "college": "College Marist",
-  "currentTeam": "Zastal",
+  "currentTeam": "Siroki",
   "careerHistory": [
     {
       "year": "11-12",
@@ -137,14 +137,24 @@
     },
     {
       "year": "25-26",
-      "team": "Orlen Zastal",
+      "team": "Enea Zastal",
       "league": "POL-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Siroki",
+      "league": "BIH-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Siroki",
+      "league": "ADR-1"
     }
   ],
-  "_lastVerified": "2026-07-26T08:20:20.550Z",
+  "_lastVerified": "2026-12-20T10:47:41.606Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T08:20:20.550Z"
+  "cachedAt": "2026-12-20T10:47:41.606Z"
 }

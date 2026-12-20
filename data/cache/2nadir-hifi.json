@@ -1,7 +1,7 @@
 {
   "fullName": "#2Nadir Hifi",
   "sourceUrl": "https://basketball.eurobasket.com/player/Nadir-Hifi/443706",
-  "height": "6'2'",
+  "height": "6'1'",
   "currentTeam": "Paris",
   "careerHistory": [
     {
@@ -63,12 +63,22 @@
       "year": "25-26",
       "team": "Paris",
       "league": "FRA-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Paris",
+      "league": "FRA-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Paris",
+      "league": "EUROL-1"
     }
   ],
-  "_lastVerified": "2026-08-09T04:32:13.944Z",
+  "_lastVerified": "2026-12-20T09:21:56.731Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-08-09T04:32:13.944Z"
+  "cachedAt": "2026-12-20T09:21:56.731Z"
 }

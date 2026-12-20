@@ -1,0 +1,65 @@
+{
+  "fullName": "#10Domenico D'Argenzio",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Domenico-DArgenzio/489662",
+  "height": "5'9'",
+  "college": "University Games European Championships Olympic Games World Cup U17 European Championships U16",
+  "currentTeam": "Caserta Pap.",
+  "careerHistory": [
+    {
+      "year": "18-19",
+      "team": "Deco Caserta",
+      "league": "ITA-3"
+    },
+    {
+      "year": "19-20",
+      "team": "Luiss Roma",
+      "league": "ITA-3"
+    },
+    {
+      "year": "20-21",
+      "team": "Luiss Roma",
+      "league": "ITA-3"
+    },
+    {
+      "year": "21-22",
+      "team": "Luiss Roma",
+      "league": "ITA-3"
+    },
+    {
+      "year": "21-22",
+      "team": "Rivierabanca RIM",
+      "league": "ITA-3"
+    },
+    {
+      "year": "22-23",
+      "team": "Luiss Roma",
+      "league": "ITA-3"
+    },
+    {
+      "year": "23-24",
+      "team": "Luiss Roma",
+      "league": "ITA-2"
+    },
+    {
+      "year": "24-25",
+      "team": "Paperdi CA",
+      "league": "ITA-3"
+    },
+    {
+      "year": "25-26",
+      "team": "Paperdi CA",
+      "league": "ITA-3"
+    },
+    {
+      "year": "26-27",
+      "team": "Caserta Pap.",
+      "league": "ITA-2"
+    }
+  ],
+  "_lastVerified": "2026-12-20T11:39:52.457Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T11:39:52.457Z"
+}

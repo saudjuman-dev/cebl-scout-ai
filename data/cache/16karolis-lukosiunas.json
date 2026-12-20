@@ -2,7 +2,7 @@
   "fullName": "#16Karolis Lukosiunas",
   "sourceUrl": "https://basketball.eurobasket.com/player/Karolis-Lukosiunas/352200",
   "height": "6'5'",
-  "currentTeam": "London L.",
+  "currentTeam": "Siauliai",
   "careerHistory": [
     {
       "year": "17-18",
@@ -91,24 +91,34 @@
     },
     {
       "year": "25-26",
-      "team": "London L.",
-      "league": "ENG-20"
+      "team": "L Lions",
+      "league": "Eurocup-1"
     },
     {
       "year": "25-26",
-      "team": "London L.",
+      "team": "L Lions",
       "league": "ENG-1"
     },
     {
       "year": "25-26",
-      "team": "London L.",
+      "team": "L Lions",
+      "league": "ENG-20"
+    },
+    {
+      "year": "26-27",
+      "team": "Siauliai",
       "league": "Eurocup-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Siauliai",
+      "league": "LTU-1"
     }
   ],
-  "_lastVerified": "2026-07-26T08:32:20.952Z",
+  "_lastVerified": "2026-12-20T11:00:40.229Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T08:32:20.952Z"
+  "cachedAt": "2026-12-20T11:00:40.229Z"
 }

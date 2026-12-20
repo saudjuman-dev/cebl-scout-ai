@@ -1,0 +1,49 @@
+{
+  "fullName": "#2Darius Karutasu",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Darius-Karutasu/755863",
+  "height": "6'7'",
+  "currentTeam": "Anadolu Efes",
+  "careerHistory": [
+    {
+      "year": "24-25",
+      "team": "Anadolu Efes",
+      "league": "TUR-4"
+    },
+    {
+      "year": "24-25",
+      "team": "Anadolu Efes Istanbu",
+      "league": "ANGT-1"
+    },
+    {
+      "year": "25-26",
+      "team": "Anadolu Efes",
+      "league": "TUR-4"
+    },
+    {
+      "year": "25-26",
+      "team": "Anadolu Efes Istanbu",
+      "league": "ANGT-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Anadolu Efes",
+      "league": "TUR-4"
+    },
+    {
+      "year": "26-27",
+      "team": "Anadolu Efes",
+      "league": "TUR-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Anadolu Efes",
+      "league": "EUROL-1"
+    }
+  ],
+  "_lastVerified": "2026-12-20T10:15:10.271Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T10:15:10.271Z"
+}

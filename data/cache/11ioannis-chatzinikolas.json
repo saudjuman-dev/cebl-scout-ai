@@ -41,7 +41,7 @@
     },
     {
       "year": "18-19",
-      "team": "Ippokratis",
+      "team": "Hippokratis",
       "league": "GRE-2"
     },
     {
@@ -98,12 +98,17 @@
       "year": "25-26",
       "team": "Lefkadas",
       "league": "GRE-2"
+    },
+    {
+      "year": "26-27",
+      "team": "Lefkadas",
+      "league": "GRE-1"
     }
   ],
-  "_lastVerified": "2026-07-26T07:49:17.715Z",
+  "_lastVerified": "2026-12-20T09:50:43.757Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T07:49:17.715Z"
+  "cachedAt": "2026-12-20T09:50:43.757Z"
 }

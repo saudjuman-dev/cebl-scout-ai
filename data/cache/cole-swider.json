@@ -1,8 +1,9 @@
 {
-  "fullName": "COLE SWIDER",
-  "sourceUrl": "https://basketball.eurobasket.com/player/Cole-Swider/420679",
-  "height": "6'9'",
-  "currentTeam": "Anadolu Efes",
+  "fullName": "Cole Swider",
+  "sourceUrl": "https://basketball.usbasket.com/player/Cole-Swider/420679",
+  "height": "6'8'",
+  "college": "College Syracuse",
+  "currentTeam": "USA",
   "careerHistory": [
     {
       "year": "18-19",
@@ -41,7 +42,7 @@
     },
     {
       "year": "22-23",
-      "team": "South Bay L.",
+      "team": "Coachella Valley L.",
       "league": "G League"
     },
     {
@@ -113,12 +114,22 @@
       "year": "25-26",
       "team": "Anadolu Efes",
       "league": "TUR-1"
+    },
+    {
+      "year": "2026",
+      "team": "Boeheim's Army",
+      "league": "TBT"
+    },
+    {
+      "year": "26-27",
+      "team": "Coachella Valley L.",
+      "league": "G League"
     }
   ],
-  "_lastVerified": "2026-05-31T08:03:33.699Z",
+  "_lastVerified": "2026-12-20T10:15:29.777Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-05-31T08:03:33.699Z"
+  "cachedAt": "2026-12-20T10:15:29.777Z"
 }

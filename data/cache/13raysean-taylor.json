@@ -1,0 +1,65 @@
+{
+  "fullName": "#13Ray'Sean Taylor",
+  "sourceUrl": "https://basketball.eurobasket.com/player/RaySean-Taylor/563444",
+  "height": "6'1'",
+  "college": "College SIUE",
+  "currentTeam": "Vichy",
+  "careerHistory": [
+    {
+      "year": "21-22",
+      "team": "SIUE",
+      "league": "NCAA2"
+    },
+    {
+      "year": "21-22",
+      "team": "SIUE",
+      "league": "NCAA1"
+    },
+    {
+      "year": "22-23",
+      "team": "SIUE",
+      "league": "NAIA"
+    },
+    {
+      "year": "22-23",
+      "team": "SIUE",
+      "league": "NCAA1"
+    },
+    {
+      "year": "23-24",
+      "team": "SIUE",
+      "league": "NCAA1"
+    },
+    {
+      "year": "24-25",
+      "team": "SIUE",
+      "league": "NCAA1"
+    },
+    {
+      "year": "25-26",
+      "team": "Newcastle",
+      "league": "ENG-1"
+    },
+    {
+      "year": "25-26",
+      "team": "Newcastle",
+      "league": "ENG-20"
+    },
+    {
+      "year": "25-26",
+      "team": "Newcastle",
+      "league": "ENBL-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Vichy",
+      "league": "FRA-2"
+    }
+  ],
+  "_lastVerified": "2026-12-20T11:27:06.743Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T11:27:06.743Z"
+}

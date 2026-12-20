@@ -3,7 +3,7 @@
   "sourceUrl": "https://basketball.eurobasket.com/player/Steven-Enoch/366518",
   "height": "6'10'",
   "college": "College Louisville",
-  "currentTeam": "Aris",
+  "currentTeam": "Karsiyaka",
   "careerHistory": [
     {
       "year": "15-16",
@@ -82,24 +82,29 @@
     },
     {
       "year": "25-26",
-      "team": "Mersin Spor",
-      "league": "TUR-1"
+      "team": "Aris Midea",
+      "league": "Eurocup-1"
     },
     {
       "year": "25-26",
-      "team": "Aris",
+      "team": "Aris Midea",
       "league": "GRE-1"
     },
     {
       "year": "25-26",
-      "team": "Aris",
-      "league": "Eurocup-1"
+      "team": "Mersin",
+      "league": "TUR-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Karsiyaka",
+      "league": "TUR-1"
     }
   ],
-  "_lastVerified": "2026-07-26T08:33:09.004Z",
+  "_lastVerified": "2026-12-20T10:10:25.519Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T08:33:09.004Z"
+  "cachedAt": "2026-12-20T10:10:25.519Z"
 }

@@ -1,0 +1,130 @@
+{
+  "fullName": "#30Damian Jones",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Damian-Jones/300556",
+  "height": "6'10'",
+  "college": "College Vanderbilt",
+  "currentTeam": "Real Madrid",
+  "careerHistory": [
+    {
+      "year": "13-14",
+      "team": "Vanderbilt",
+      "league": "NCAA1"
+    },
+    {
+      "year": "14-15",
+      "team": "Vanderbilt",
+      "league": "NCAA1"
+    },
+    {
+      "year": "15-16",
+      "team": "Vanderbilt",
+      "league": "NCAA1"
+    },
+    {
+      "year": "16-17",
+      "team": "Santa Cruz W.",
+      "league": "G League"
+    },
+    {
+      "year": "16-17",
+      "team": "GS Warriors",
+      "league": "NBA"
+    },
+    {
+      "year": "17-18",
+      "team": "Santa Cruz W.",
+      "league": "G League"
+    },
+    {
+      "year": "17-18",
+      "team": "GS Warriors",
+      "league": "NBA"
+    },
+    {
+      "year": "18-19",
+      "team": "GS Warriors",
+      "league": "NBA"
+    },
+    {
+      "year": "2019",
+      "team": "Golden SW",
+      "league": "NBA"
+    },
+    {
+      "year": "19-20",
+      "team": "Atlanta H.",
+      "league": "NBA"
+    },
+    {
+      "year": "19-20",
+      "team": "Golden SW",
+      "league": "NBA"
+    },
+    {
+      "year": "20-21",
+      "team": "Sacramento K.",
+      "league": "NBA"
+    },
+    {
+      "year": "20-21",
+      "team": "LA Lakers",
+      "league": "NBA"
+    },
+    {
+      "year": "20-21",
+      "team": "Phoenix Suns",
+      "league": "NBA"
+    },
+    {
+      "year": "21-22",
+      "team": "Sacramento K.",
+      "league": "NBA"
+    },
+    {
+      "year": "22-23",
+      "team": "Utah Jazz",
+      "league": "NBA"
+    },
+    {
+      "year": "22-23",
+      "team": "LA Lakers",
+      "league": "NBA"
+    },
+    {
+      "year": "23-24",
+      "team": "Cleveland C.",
+      "league": "NBA"
+    },
+    {
+      "year": "24-25",
+      "team": "Zhejiang",
+      "league": "CHN-1"
+    },
+    {
+      "year": "25-26",
+      "team": "Zhejiang",
+      "league": "CHN-1"
+    },
+    {
+      "year": "2026",
+      "team": "Bayamon",
+      "league": "PUR-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Real Madrid",
+      "league": "ESP-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Real Madrid",
+      "league": "EUROL-1"
+    }
+  ],
+  "_lastVerified": "2026-12-20T09:37:34.335Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T09:37:34.335Z"
+}

@@ -63,12 +63,22 @@
       "year": "25-26",
       "team": "Anwil",
       "league": "POL-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Anwil",
+      "league": "POL-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Anwil",
+      "league": "ENBL-1"
     }
   ],
-  "_lastVerified": "2026-08-09T04:47:39.174Z",
+  "_lastVerified": "2026-12-20T10:51:15.578Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-08-09T04:47:39.174Z"
+  "cachedAt": "2026-12-20T10:51:15.578Z"
 }

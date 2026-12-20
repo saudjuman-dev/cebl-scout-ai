@@ -3,7 +3,7 @@
   "sourceUrl": "https://basketball.eurobasket.com/player/Vitalijus-Kozys/350628",
   "height": "6'7'",
   "college": "University National Team",
-  "currentTeam": "Neptunas",
+  "currentTeam": "Taurages",
   "careerHistory": [
     {
       "year": "15-16",
@@ -83,18 +83,23 @@
     {
       "year": "25-26",
       "team": "Neptunas",
-      "league": "LTU-1"
+      "league": "Eurocup-1"
     },
     {
       "year": "25-26",
       "team": "Neptunas",
-      "league": "Eurocup-1"
+      "league": "LTU-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Taurages",
+      "league": "LTU-1"
     }
   ],
-  "_lastVerified": "2026-07-26T08:29:13.510Z",
+  "_lastVerified": "2026-12-20T11:00:19.670Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T08:29:13.510Z"
+  "cachedAt": "2026-12-20T11:00:19.670Z"
 }

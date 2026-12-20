@@ -1,0 +1,24 @@
+{
+  "fullName": "#17Jayden Gomes",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Jayden-Gomes/844462",
+  "height": "6'4'",
+  "currentTeam": "Sporting",
+  "careerHistory": [
+    {
+      "year": "26-27",
+      "team": "Sporting",
+      "league": "FEL-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Sporting",
+      "league": "POR-1"
+    }
+  ],
+  "_lastVerified": "2026-12-20T11:12:31.852Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T11:12:31.852Z"
+}

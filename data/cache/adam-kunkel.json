@@ -1,8 +1,9 @@
 {
-  "fullName": "ADAM KUNKEL",
+  "fullName": "Adam Kunkel",
   "sourceUrl": "https://basketball.eurobasket.com/player/Adam-Kunkel/476984",
   "height": "6'4'",
-  "currentTeam": "Palencia",
+  "college": "University Games European Championships Olympic Games European Championships U16 Adam KunkelBasketball Player ProfileHeight193cm",
+  "currentTeam": "Hagen",
   "careerHistory": [
     {
       "year": "18-19",
@@ -73,12 +74,22 @@
       "year": "25-26",
       "team": "Palencia",
       "league": "ESP-2"
+    },
+    {
+      "year": "26-27",
+      "team": "Hagen",
+      "league": "GER-20"
+    },
+    {
+      "year": "26-27",
+      "team": "Hagen",
+      "league": "GER-1"
     }
   ],
-  "_lastVerified": "2026-05-31T08:51:15.746Z",
+  "_lastVerified": "2026-12-20T09:20:39.533Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-05-31T08:51:15.746Z"
+  "cachedAt": "2026-12-20T09:20:39.533Z"
 }

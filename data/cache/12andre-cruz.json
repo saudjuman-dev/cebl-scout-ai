@@ -52,19 +52,29 @@
     },
     {
       "year": "25-26",
-      "team": "Sporting",
+      "team": "Sporting CP",
       "league": "FEL-1"
     },
     {
       "year": "25-26",
+      "team": "Sporting CP",
+      "league": "POR-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Sporting",
+      "league": "FEL-1"
+    },
+    {
+      "year": "26-27",
       "team": "Sporting",
       "league": "POR-1"
     }
   ],
-  "_lastVerified": "2026-07-26T08:39:31.579Z",
+  "_lastVerified": "2026-12-20T11:12:41.772Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T08:39:31.579Z"
+  "cachedAt": "2026-12-20T11:12:41.772Z"
 }

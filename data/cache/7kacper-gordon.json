@@ -89,12 +89,17 @@
       "year": "25-26",
       "team": "Gliwice",
       "league": "POL-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Gliwice",
+      "league": "POL-1"
     }
   ],
-  "_lastVerified": "2026-08-09T04:48:59.392Z",
+  "_lastVerified": "2026-12-20T10:42:14.944Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-08-09T04:48:59.392Z"
+  "cachedAt": "2026-12-20T10:42:14.944Z"
 }

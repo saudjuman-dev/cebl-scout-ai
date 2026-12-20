@@ -1,0 +1,54 @@
+{
+  "fullName": "#22Ioannis Fytros",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Ioannis-Fytros/615718",
+  "height": "6'7'",
+  "currentTeam": "Lefkadas",
+  "careerHistory": [
+    {
+      "year": "21-22",
+      "team": "Peristeri",
+      "league": "GRE-5"
+    },
+    {
+      "year": "21-22",
+      "team": "Peristeri",
+      "league": "GRE-1"
+    },
+    {
+      "year": "22-23",
+      "team": "Peristeri",
+      "league": "BCL-1"
+    },
+    {
+      "year": "22-23",
+      "team": "Peristeri",
+      "league": "GRE-1"
+    },
+    {
+      "year": "23-24",
+      "team": "Esperos L.",
+      "league": "GRE-2"
+    },
+    {
+      "year": "24-25",
+      "team": "Panerythraikos",
+      "league": "GRE-2"
+    },
+    {
+      "year": "25-26",
+      "team": "Lefkadas",
+      "league": "GRE-2"
+    },
+    {
+      "year": "26-27",
+      "team": "Lefkadas",
+      "league": "GRE-1"
+    }
+  ],
+  "_lastVerified": "2026-12-20T09:50:56.614Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T09:50:56.614Z"
+}

@@ -1,0 +1,44 @@
+{
+  "fullName": "#2Stanislaw Musialek",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Stanislaw-Musialek/713638",
+  "height": "6'2'",
+  "currentTeam": "MKS DG",
+  "careerHistory": [
+    {
+      "year": "23-24",
+      "team": "Wladyslawowo",
+      "league": "POL-3"
+    },
+    {
+      "year": "24-25",
+      "team": "Oknoplast",
+      "league": "POL-5"
+    },
+    {
+      "year": "24-25",
+      "team": "Wladyslawowo",
+      "league": "POL-3"
+    },
+    {
+      "year": "25-26",
+      "team": "Wladyslawowo",
+      "league": "POL-3"
+    },
+    {
+      "year": "26-27",
+      "team": "MKS DG",
+      "league": "POL-1"
+    },
+    {
+      "year": "26-27",
+      "team": "MKS DG 2",
+      "league": "POL-3"
+    }
+  ],
+  "_lastVerified": "2026-12-20T10:48:33.699Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T10:48:33.699Z"
+}

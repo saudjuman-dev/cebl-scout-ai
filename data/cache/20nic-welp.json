@@ -1,0 +1,50 @@
+{
+  "fullName": "#20Nic Welp",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Nic-Welp/564517",
+  "height": "6'9'",
+  "college": "University Games European Championships Olympic Games European Championships U16",
+  "currentTeam": "Nuernberg",
+  "careerHistory": [
+    {
+      "year": "21-22",
+      "team": "WWU",
+      "league": "NCAA2"
+    },
+    {
+      "year": "22-23",
+      "team": "WWU",
+      "league": "NCAA2"
+    },
+    {
+      "year": "23-24",
+      "team": "WWU",
+      "league": "NCAA2"
+    },
+    {
+      "year": "24-25",
+      "team": "CSUSB",
+      "league": "NCAA2"
+    },
+    {
+      "year": "25-26",
+      "team": "Crailsheim",
+      "league": "GER-2"
+    },
+    {
+      "year": "25-26",
+      "team": "Crailsheim",
+      "league": "GER-20"
+    },
+    {
+      "year": "26-27",
+      "team": "Nuernberg",
+      "league": "GER-2"
+    }
+  ],
+  "_lastVerified": "2026-12-20T11:18:33.559Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T11:18:33.559Z"
+}

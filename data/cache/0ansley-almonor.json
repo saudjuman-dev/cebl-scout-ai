@@ -2,8 +2,8 @@
   "fullName": "#0Ansley Almonor",
   "sourceUrl": "https://basketball.eurobasket.com/player/Ansley-Almonor/560681",
   "height": "6'7'",
-  "college": "University Games European Championships European Championships U20 European Championships U16",
-  "currentTeam": "Vilpas",
+  "college": "College Kentucky",
+  "currentTeam": "Vikos I.",
   "careerHistory": [
     {
       "year": "21-22",
@@ -44,12 +44,22 @@
       "year": "25-26",
       "team": "Vilpas",
       "league": "FIN-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Vikos I.",
+      "league": "GRE-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Valcea",
+      "league": "ROM-1"
     }
   ],
-  "_lastVerified": "2026-07-26T10:21:42.800Z",
+  "_lastVerified": "2026-12-20T12:09:47.517Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T10:21:42.800Z"
+  "cachedAt": "2026-12-20T12:09:47.517Z"
 }

@@ -1,0 +1,40 @@
+{
+  "fullName": "#8Matteo Lenci",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Matteo-Lenci/693189",
+  "height": "6'9'",
+  "college": "University Games European Championships Olympic Games World Cup U17 European Championships U16",
+  "currentTeam": "Rimini",
+  "careerHistory": [
+    {
+      "year": "23-24",
+      "team": "Virtus Segafredo Bol",
+      "league": "ANGT-1"
+    },
+    {
+      "year": "24-25",
+      "team": "Virtus BO",
+      "league": "ITA-7"
+    },
+    {
+      "year": "24-25",
+      "team": "Virtus Segafredo Bol",
+      "league": "ANGT-1"
+    },
+    {
+      "year": "25-26",
+      "team": "Virtus BO",
+      "league": "ITA-7"
+    },
+    {
+      "year": "26-27",
+      "team": "Rimini",
+      "league": "ITA-2"
+    }
+  ],
+  "_lastVerified": "2026-12-20T11:33:53.158Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T11:33:53.158Z"
+}

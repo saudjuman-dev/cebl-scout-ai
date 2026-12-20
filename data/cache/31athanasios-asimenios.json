@@ -1,24 +1,24 @@
 {
   "fullName": "#31Athanasios Asimenios",
   "sourceUrl": "https://basketball.eurobasket.com/player/Athanasios-Asimenios/744304",
-  "height": "6'7'",
+  "height": "6'9'",
   "currentTeam": "Greece",
   "careerHistory": [
     {
       "year": "25-26",
       "team": "Peristeri",
-      "league": "GRE-5"
+      "league": "GRE-1"
     },
     {
       "year": "25-26",
       "team": "Peristeri",
-      "league": "GRE-1"
+      "league": "GRE-5"
     }
   ],
-  "_lastVerified": "2026-07-26T07:38:51.243Z",
+  "_lastVerified": "2026-12-20T10:05:17.423Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T07:38:51.243Z"
+  "cachedAt": "2026-12-20T10:05:17.423Z"
 }

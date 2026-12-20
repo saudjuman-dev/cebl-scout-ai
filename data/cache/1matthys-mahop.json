@@ -1,0 +1,39 @@
+{
+  "fullName": "#1Matthys Mahop",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Matthys-Mahop/727345",
+  "height": "6'5'",
+  "currentTeam": "Poitiers",
+  "careerHistory": [
+    {
+      "year": "24-25",
+      "team": "Pole France",
+      "league": "FRA-3"
+    },
+    {
+      "year": "24-25",
+      "team": "PFYM INSEP Paris U18",
+      "league": "ANGT-1"
+    },
+    {
+      "year": "25-26",
+      "team": "Pole France",
+      "league": "FRA-3"
+    },
+    {
+      "year": "25-26",
+      "team": "PFYM INSEP Paris U18",
+      "league": "ANGT-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Poitiers",
+      "league": "FRA-2"
+    }
+  ],
+  "_lastVerified": "2026-12-20T11:26:41.169Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T11:26:41.169Z"
+}

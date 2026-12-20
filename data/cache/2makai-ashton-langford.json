@@ -1,0 +1,85 @@
+{
+  "fullName": "#2Makai Ashton-Langford",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Makai-Ashton-Langford/421961",
+  "height": "6'3'",
+  "college": "College Boston Coll",
+  "currentTeam": "Dziki",
+  "careerHistory": [
+    {
+      "year": "17-18",
+      "team": "Providence",
+      "league": "NCAA1"
+    },
+    {
+      "year": "18-19",
+      "team": "Providence",
+      "league": "NCAA1"
+    },
+    {
+      "year": "20-21",
+      "team": "Boston Coll.",
+      "league": "NCAA1"
+    },
+    {
+      "year": "21-22",
+      "team": "Boston Coll.",
+      "league": "NCAA1"
+    },
+    {
+      "year": "22-23",
+      "team": "Boston Coll.",
+      "league": "NCAA1"
+    },
+    {
+      "year": "23-24",
+      "team": "Osijek",
+      "league": "CRO-2"
+    },
+    {
+      "year": "23-24",
+      "team": "Osijek",
+      "league": "CRO-1"
+    },
+    {
+      "year": "24-25",
+      "team": "Manchester",
+      "league": "ENG-1"
+    },
+    {
+      "year": "24-25",
+      "team": "Manchester",
+      "league": "ENG-20"
+    },
+    {
+      "year": "25-26",
+      "team": "Jonava",
+      "league": "LTU-1"
+    },
+    {
+      "year": "2026",
+      "team": "Edmonton",
+      "league": "CEBL"
+    },
+    {
+      "year": "26-27",
+      "team": "Dziki",
+      "league": "BCL-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Dziki",
+      "league": "POL-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Dziki",
+      "league": "FEL-1"
+    }
+  ],
+  "_lastVerified": "2026-12-20T11:04:40.121Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T11:04:40.121Z"
+}

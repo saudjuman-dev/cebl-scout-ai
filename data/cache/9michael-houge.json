@@ -1,0 +1,55 @@
+{
+  "fullName": "#9Michael Houge",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Michael-Houge/579454",
+  "height": "6'7'",
+  "college": "College Oakland",
+  "currentTeam": "Vitoria",
+  "careerHistory": [
+    {
+      "year": "20-21",
+      "team": "Mars Hill",
+      "league": "NCAA2"
+    },
+    {
+      "year": "21-22",
+      "team": "Mars Hill",
+      "league": "NCAA2"
+    },
+    {
+      "year": "22-23",
+      "team": "Walters St. CC",
+      "league": "JUCO"
+    },
+    {
+      "year": "23-24",
+      "team": "St.Peter's",
+      "league": "NCAA1"
+    },
+    {
+      "year": "24-25",
+      "team": "Jax State",
+      "league": "NCAA1"
+    },
+    {
+      "year": "24-25",
+      "team": "Jax State",
+      "league": "NCAA2"
+    },
+    {
+      "year": "25-26",
+      "team": "Oakland",
+      "league": "NCAA1"
+    },
+    {
+      "year": "26-27",
+      "team": "Vitoria",
+      "league": "POR-1"
+    }
+  ],
+  "_lastVerified": "2026-12-20T11:09:22.565Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T11:09:22.565Z"
+}

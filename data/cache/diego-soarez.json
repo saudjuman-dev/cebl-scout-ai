@@ -1,0 +1,104 @@
+{
+  "fullName": "Diego Soarez",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Diego-Soarez/57954",
+  "height": "6'9'",
+  "currentTeam": "Stockolmo",
+  "careerHistory": [
+    {
+      "year": "10-11",
+      "team": "Montevideo",
+      "league": "URU-1"
+    },
+    {
+      "year": "10-11",
+      "team": "Welcome",
+      "league": "URU-1"
+    },
+    {
+      "year": "11-12",
+      "team": "Defensor",
+      "league": "URU-1"
+    },
+    {
+      "year": "12-13",
+      "team": "Welcome",
+      "league": "URU-1"
+    },
+    {
+      "year": "13-14",
+      "team": "Trouville",
+      "league": "URU-1"
+    },
+    {
+      "year": "14-15",
+      "team": "Trouville",
+      "league": "URU-1"
+    },
+    {
+      "year": "15-16",
+      "team": "Urunday",
+      "league": "URU-1"
+    },
+    {
+      "year": "16-17",
+      "team": "Urunday",
+      "league": "URU-1"
+    },
+    {
+      "year": "17-18",
+      "team": "Urunday",
+      "league": "URU-1"
+    },
+    {
+      "year": "18-19",
+      "team": "Hebraica",
+      "league": "URU-1"
+    },
+    {
+      "year": "18-19",
+      "team": "GELP",
+      "league": "ARG-2"
+    },
+    {
+      "year": "19-20",
+      "team": "Ponferrada",
+      "league": "ESP-3"
+    },
+    {
+      "year": "20-21",
+      "team": "Ponferrada",
+      "league": "ESP-3"
+    },
+    {
+      "year": "2021",
+      "team": "Aguada",
+      "league": "URU-1"
+    },
+    {
+      "year": "21-22",
+      "team": "Penarol",
+      "league": "URU-1"
+    },
+    {
+      "year": "2022",
+      "team": "East Perth E.",
+      "league": "AUS-2"
+    },
+    {
+      "year": "22-23",
+      "team": "CB Marbella",
+      "league": "ESP-4"
+    },
+    {
+      "year": "2024",
+      "team": "Stockholmo",
+      "league": "URU-2"
+    }
+  ],
+  "_lastVerified": "2026-12-20T11:52:10.650Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T11:52:10.650Z"
+}

@@ -1,8 +1,8 @@
 {
   "fullName": "#14Joaquin Rodriguez",
-  "sourceUrl": "https://basketball.latinbasket.com/player/Joaquin-Rodriguez/440944",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Joaquin-Rodriguez/440944",
   "height": "6'5'",
-  "currentTeam": "Zaragoza",
+  "currentTeam": "Gran Canaria",
   "careerHistory": [
     {
       "year": "2017",
@@ -103,12 +103,17 @@
       "year": "25-26",
       "team": "Penarol",
       "league": "URU-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Gran Canaria",
+      "league": "ESP-2"
     }
   ],
-  "_lastVerified": "2026-07-26T07:29:05.464Z",
+  "_lastVerified": "2026-12-20T11:42:04.283Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T07:29:05.464Z"
+  "cachedAt": "2026-12-20T11:42:04.283Z"
 }

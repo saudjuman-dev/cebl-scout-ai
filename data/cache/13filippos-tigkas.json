@@ -2,7 +2,7 @@
   "fullName": "#13Filippos Tigkas",
   "sourceUrl": "https://basketball.eurobasket.com/player/Filippos-Tigkas/445393",
   "height": "6'1'",
-  "currentTeam": "Keravnos",
+  "currentTeam": "Mykonos",
   "careerHistory": [
     {
       "year": "20-21",
@@ -68,12 +68,22 @@
       "year": "25-26",
       "team": "Keravnos Nicosia",
       "league": "CYP-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Mykonos",
+      "league": "FEL-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Mykonos",
+      "league": "GRE-1"
     }
   ],
-  "_lastVerified": "2026-08-09T04:40:43.358Z",
+  "_lastVerified": "2026-12-20T10:01:29.261Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-08-09T04:40:43.358Z"
+  "cachedAt": "2026-12-20T10:01:29.261Z"
 }

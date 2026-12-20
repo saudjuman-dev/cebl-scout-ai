@@ -3,7 +3,7 @@
   "sourceUrl": "https://basketball.eurobasket.com/player/Alessandro-Sperduto/432160",
   "height": "6'4'",
   "college": "University Games European Championships Olympic Games World Cup U17 European Championships U16",
-  "currentTeam": "Roseto",
+  "currentTeam": "Caserta Pap.",
   "careerHistory": [
     {
       "year": "17-18",
@@ -57,19 +57,24 @@
     },
     {
       "year": "25-26",
-      "team": "Roseto",
+      "team": "Liofilchem ROS",
       "league": "ITA-2"
     },
     {
       "year": "25-26",
-      "team": "Caserta Pap.",
+      "team": "Paperdi CA",
       "league": "ITA-3"
+    },
+    {
+      "year": "26-27",
+      "team": "Caserta Pap.",
+      "league": "ITA-2"
     }
   ],
-  "_lastVerified": "2026-07-26T09:31:25.479Z",
+  "_lastVerified": "2026-12-20T11:40:02.840Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T09:31:25.479Z"
+  "cachedAt": "2026-12-20T11:40:02.840Z"
 }

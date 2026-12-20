@@ -1,0 +1,30 @@
+{
+  "fullName": "#11Massimiliano Moretti",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Massimiliano-Moretti/425438",
+  "height": "6'8'",
+  "college": "University Games European Championships Olympic Games World Cup U17 European Championships U16",
+  "currentTeam": "Fortitudo BO",
+  "careerHistory": [
+    {
+      "year": "24-25",
+      "team": "Tramec Cento",
+      "league": "ITA-2"
+    },
+    {
+      "year": "25-26",
+      "team": "Tramec Cento",
+      "league": "ITA-2"
+    },
+    {
+      "year": "26-27",
+      "team": "Fortitudo BO",
+      "league": "ITA-2"
+    }
+  ],
+  "_lastVerified": "2026-12-20T11:32:49.879Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T11:32:49.879Z"
+}

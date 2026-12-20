@@ -1,0 +1,54 @@
+{
+  "fullName": "#9Kornelijus Snitka",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Kornelijus-Snitka/749859",
+  "height": "6'5'",
+  "currentTeam": "Rytas",
+  "careerHistory": [
+    {
+      "year": "24-25",
+      "team": "VKM",
+      "league": "LTU-6"
+    },
+    {
+      "year": "24-25",
+      "team": "VKM",
+      "league": "EYBL U17-1"
+    },
+    {
+      "year": "24-25",
+      "team": "Rytas",
+      "league": "BCLJ-1"
+    },
+    {
+      "year": "25-26",
+      "team": "Rytas 2",
+      "league": "LTU-2"
+    },
+    {
+      "year": "25-26",
+      "team": "VKM",
+      "league": "LTU-6"
+    },
+    {
+      "year": "25-26",
+      "team": "Rytas",
+      "league": "BCLJ-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Rytas 2",
+      "league": "LTU-2"
+    },
+    {
+      "year": "26-27",
+      "team": "Rytas",
+      "league": "LTU-1"
+    }
+  ],
+  "_lastVerified": "2026-12-20T11:03:21.648Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T11:03:21.648Z"
+}

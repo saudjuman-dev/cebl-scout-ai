@@ -2,7 +2,7 @@
   "fullName": "#26Mike Mukendi",
   "sourceUrl": "https://basketball.eurobasket.com/player/Mike-Mukendi/610873",
   "height": "6'10'",
-  "currentTeam": "Castello",
+  "currentTeam": "Sol Girones",
   "careerHistory": [
     {
       "year": "20-21",
@@ -36,14 +36,19 @@
     },
     {
       "year": "25-26",
-      "team": "Castello",
+      "team": "Castellon",
+      "league": "ESP-3"
+    },
+    {
+      "year": "26-27",
+      "team": "Sol Girones",
       "league": "ESP-3"
     }
   ],
-  "_lastVerified": "2026-07-26T10:01:28.985Z",
+  "_lastVerified": "2026-12-20T12:02:12.308Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T10:01:28.985Z"
+  "cachedAt": "2026-12-20T12:02:12.308Z"
 }

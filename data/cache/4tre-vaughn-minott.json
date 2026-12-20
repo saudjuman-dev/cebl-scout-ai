@@ -3,7 +3,7 @@
   "sourceUrl": "https://basketball.eurobasket.com/player/Tre-Vaughn-Minott/476777",
   "height": "6'9'",
   "college": "College Portland St",
-  "currentTeam": "Siauliai",
+  "currentTeam": "Koping Stars",
   "careerHistory": [
     {
       "year": "20-21",
@@ -48,18 +48,23 @@
     {
       "year": "25-26",
       "team": "Portland St.",
-      "league": "NAIA"
+      "league": "NCAA1"
     },
     {
       "year": "25-26",
       "team": "Portland St.",
-      "league": "NCAA1"
+      "league": "NAIA"
+    },
+    {
+      "year": "26-27",
+      "team": "Koping Stars",
+      "league": "SWE-1"
     }
   ],
-  "_lastVerified": "2026-07-26T08:30:22.770Z",
+  "_lastVerified": "2026-12-20T11:01:24.008Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T08:30:22.770Z"
+  "cachedAt": "2026-12-20T11:01:24.008Z"
 }

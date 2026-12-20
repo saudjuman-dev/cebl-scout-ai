@@ -1,7 +1,7 @@
 {
   "fullName": "#21Anthony Brown",
   "sourceUrl": "https://basketball.eurobasket.com/player/Anthony-Brown/89368",
-  "height": "6'7'",
+  "height": "6'6'",
   "college": "College Stanford",
   "currentTeam": "Besiktas",
   "careerHistory": [
@@ -27,7 +27,7 @@
     },
     {
       "year": "15-16",
-      "team": "South Bay L.",
+      "team": "Coachella Valley L.",
       "league": "G League"
     },
     {
@@ -159,12 +159,22 @@
       "year": "25-26",
       "team": "Besiktas",
       "league": "TUR-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Besiktas",
+      "league": "TUR-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Besiktas",
+      "league": "EUROL-1"
     }
   ],
-  "_lastVerified": "2026-08-09T04:42:26.277Z",
+  "_lastVerified": "2026-12-20T10:15:42.169Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-08-09T04:42:26.277Z"
+  "cachedAt": "2026-12-20T10:15:42.169Z"
 }

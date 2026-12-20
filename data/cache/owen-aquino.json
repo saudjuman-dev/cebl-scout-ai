@@ -3,7 +3,7 @@
   "sourceUrl": "https://basketball.eurobasket.com/player/Owen-Aquino/514744",
   "height": "6'8'",
   "college": "College High Point",
-  "currentTeam": "High Point",
+  "currentTeam": "Andorra",
   "careerHistory": [
     {
       "year": "19-20",
@@ -44,12 +44,17 @@
       "year": "25-26",
       "team": "High Point",
       "league": "NCAA1"
+    },
+    {
+      "year": "26-27",
+      "team": "Andorra",
+      "league": "ESP-1"
     }
   ],
-  "_lastVerified": "2026-07-26T07:31:01.523Z",
+  "_lastVerified": "2026-12-20T09:46:02.493Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T07:31:01.523Z"
+  "cachedAt": "2026-12-20T09:46:02.493Z"
 }

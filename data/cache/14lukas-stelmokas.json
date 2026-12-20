@@ -1,7 +1,7 @@
 {
   "fullName": "#14Lukas Stelmokas",
   "sourceUrl": "https://basketball.eurobasket.com/player/Lukas-Stelmokas/800214",
-  "height": "6'7'",
+  "height": "6'9'",
   "college": "University Games European Championships Olympic Games European Championships U16",
   "currentTeam": "Bremerhaven",
   "careerHistory": [
@@ -12,19 +12,34 @@
     },
     {
       "year": "25-26",
-      "team": "Bremerhaven",
+      "team": "Bremerhaven 2",
       "league": "GER-4"
     },
     {
       "year": "25-26",
       "team": "Bremerhaven",
       "league": "GER-8"
+    },
+    {
+      "year": "26-27",
+      "team": "Bremerhaven",
+      "league": "GER-20"
+    },
+    {
+      "year": "26-27",
+      "team": "Bremerhaven",
+      "league": "GER-4"
+    },
+    {
+      "year": "26-27",
+      "team": "Bremerhaven",
+      "league": "GER-2"
     }
   ],
-  "_lastVerified": "2026-08-09T04:55:53.546Z",
+  "_lastVerified": "2026-12-20T11:19:16.668Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-08-09T04:55:53.546Z"
+  "cachedAt": "2026-12-20T11:19:16.668Z"
 }

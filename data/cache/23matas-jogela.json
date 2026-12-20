@@ -2,7 +2,7 @@
   "fullName": "#23Matas Jogela",
   "sourceUrl": "https://basketball.eurobasket.com/player/Matas-Jogela/385190",
   "height": "6'7'",
-  "currentTeam": "Trento",
+  "currentTeam": "Rytas",
   "careerHistory": [
     {
       "year": "16-17",
@@ -88,12 +88,27 @@
       "year": "25-26",
       "team": "Trento",
       "league": "ITA-20"
+    },
+    {
+      "year": "2026",
+      "team": "Rytas",
+      "league": "IntCup-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Rytas",
+      "league": "BCL-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Rytas",
+      "league": "LTU-1"
     }
   ],
-  "_lastVerified": "2026-08-09T04:52:10.096Z",
+  "_lastVerified": "2026-12-20T11:03:08.742Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-08-09T04:52:10.096Z"
+  "cachedAt": "2026-12-20T11:03:08.742Z"
 }

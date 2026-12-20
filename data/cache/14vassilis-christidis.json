@@ -1,8 +1,8 @@
 {
   "fullName": "#14Vassilis Christidis",
   "sourceUrl": "https://basketball.eurobasket.com/player/Vassilis-Christidis/251509",
-  "height": "6'7'",
-  "currentTeam": "Iraklis",
+  "height": "6'10'",
+  "currentTeam": "Kolossos",
   "careerHistory": [
     {
       "year": "16-17",
@@ -71,12 +71,17 @@
     },
     {
       "year": "23-24",
-      "team": "Karditsas",
+      "team": "Karditsa",
       "league": "GRE-1"
     },
     {
       "year": "24-25",
-      "team": "Karditsas",
+      "team": "Karditsa",
+      "league": "GRE-1"
+    },
+    {
+      "year": "25-26",
+      "team": "Iraklis KAE",
       "league": "GRE-1"
     },
     {
@@ -85,15 +90,20 @@
       "league": "ENBL-1"
     },
     {
-      "year": "25-26",
-      "team": "Iraklis KAE",
+      "year": "26-27",
+      "team": "Kolossos",
+      "league": "FEL-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Kolossos",
       "league": "GRE-1"
     }
   ],
-  "_lastVerified": "2026-07-26T07:44:50.723Z",
+  "_lastVerified": "2026-12-20T10:00:22.149Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T07:44:50.723Z"
+  "cachedAt": "2026-12-20T10:00:22.149Z"
 }

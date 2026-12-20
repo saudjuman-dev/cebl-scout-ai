@@ -1,0 +1,40 @@
+{
+  "fullName": "Jordan Longino",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Jordan-Longino/578623",
+  "height": "6'5'",
+  "college": "College Villanova",
+  "currentTeam": "Kormend",
+  "careerHistory": [
+    {
+      "year": "21-22",
+      "team": "Villanova",
+      "league": "NCAA1"
+    },
+    {
+      "year": "22-23",
+      "team": "Villanova",
+      "league": "NCAA1"
+    },
+    {
+      "year": "23-24",
+      "team": "Villanova",
+      "league": "NCAA1"
+    },
+    {
+      "year": "24-25",
+      "team": "Villanova",
+      "league": "NCAA1"
+    },
+    {
+      "year": "25-26",
+      "team": "Kormend",
+      "league": "HUN-1"
+    }
+  ],
+  "_lastVerified": "2026-12-20T11:09:40.147Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T11:09:40.147Z"
+}

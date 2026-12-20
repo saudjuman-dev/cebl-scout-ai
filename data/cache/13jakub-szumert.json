@@ -1,8 +1,8 @@
 {
   "fullName": "#13Jakub Szumert",
-  "sourceUrl": "https://basketball.eurobasket.com/player/Jakub-Szumert/548981",
-  "height": "6'9'",
-  "currentTeam": "Zastal",
+  "sourceUrl": "https://basketball.usbasket.com/player/Jakub-Szumert/548981",
+  "height": "6'10'",
+  "currentTeam": "SMU",
   "careerHistory": [
     {
       "year": "21-22",
@@ -41,14 +41,19 @@
     },
     {
       "year": "25-26",
-      "team": "Orlen Zastal",
+      "team": "Enea Zastal",
       "league": "POL-1"
+    },
+    {
+      "year": "26-27",
+      "team": "SMU",
+      "league": "NCAA1"
     }
   ],
-  "_lastVerified": "2026-07-26T08:20:23.087Z",
+  "_lastVerified": "2026-12-20T10:47:44.330Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T08:20:23.087Z"
+  "cachedAt": "2026-12-20T10:47:44.330Z"
 }

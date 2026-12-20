@@ -1,0 +1,65 @@
+{
+  "fullName": "#3Yanu Slingerland",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Yanu-Slingerland/744223",
+  "height": "6'2'",
+  "college": "University Games European Championships Olympic Games European Championships U16",
+  "currentTeam": "OrangeAcad.",
+  "careerHistory": [
+    {
+      "year": "24-25",
+      "team": "01 Ulm",
+      "league": "GER-4"
+    },
+    {
+      "year": "24-25",
+      "team": "OrangeAcademy",
+      "league": "GER-8"
+    },
+    {
+      "year": "24-25",
+      "team": "ratiopharm Ulm U18 t",
+      "league": "ANGT-1"
+    },
+    {
+      "year": "25-26",
+      "team": "OrangeAcad.",
+      "league": "GER-3"
+    },
+    {
+      "year": "25-26",
+      "team": "01 Ulm",
+      "league": "GER-4"
+    },
+    {
+      "year": "25-26",
+      "team": "Ulm",
+      "league": "GER-8"
+    },
+    {
+      "year": "25-26",
+      "team": "ratiopharm Ulm U18 t",
+      "league": "ANGT-1"
+    },
+    {
+      "year": "25-26",
+      "team": "Ludwigsburg",
+      "league": "BCLJ-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Ulm",
+      "league": "GER-8"
+    },
+    {
+      "year": "26-27",
+      "team": "OrangeAcad.",
+      "league": "GER-2"
+    }
+  ],
+  "_lastVerified": "2026-12-20T11:22:31.262Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T11:22:31.262Z"
+}

@@ -1,145 +1,75 @@
 {
   "fullName": "#0Jordan Davis",
-  "sourceUrl": "https://basketball.latinbasket.com/player/Jordan-Davis/367484",
-  "height": "6'2'",
-  "college": "College N",
-  "currentTeam": "Gigantes",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Jordan-Davis/424750",
+  "height": "6'3'",
+  "college": "University Games European Championships Olympic Games European Championships U16",
+  "currentTeam": "Wolmirstedt",
   "careerHistory": [
     {
-      "year": "15-16",
-      "team": "N.Colorado",
-      "league": "NCAA1"
-    },
-    {
-      "year": "16-17",
-      "team": "N.Colorado",
-      "league": "NCAA1"
-    },
-    {
       "year": "17-18",
-      "team": "N.Colorado",
+      "team": "Dayton",
       "league": "NCAA1"
     },
     {
       "year": "18-19",
-      "team": "N.Colorado",
+      "team": "Dayton",
       "league": "NCAA1"
     },
     {
-      "year": "2019",
-      "team": "Denver N.",
-      "league": "NBA"
-    },
-    {
-      "year": "19-20",
-      "team": "Manresa",
-      "league": "ESP-1"
-    },
-    {
-      "year": "19-20",
-      "team": "Hapoel TA",
-      "league": "ISR-1"
-    },
-    {
-      "year": "19-20",
-      "team": "Manresa",
-      "league": "BCL-1"
-    },
-    {
-      "year": "19-20",
-      "team": "Vechta",
-      "league": "BCL-1"
-    },
-    {
-      "year": "19-20",
-      "team": "Denver N.",
-      "league": "NBA"
-    },
-    {
       "year": "20-21",
-      "team": "UCAM",
-      "league": "ESP-1"
+      "team": "MTSU",
+      "league": "NCAA1"
     },
     {
       "year": "21-22",
-      "team": "UCAM",
-      "league": "ESP-1"
+      "team": "Jacksonville",
+      "league": "NCAA1"
     },
     {
       "year": "22-23",
-      "team": "UCAM",
-      "league": "BCL-1"
-    },
-    {
-      "year": "22-23",
-      "team": "Hamburg",
-      "league": "GER-1"
-    },
-    {
-      "year": "22-23",
-      "team": "UCAM",
-      "league": "ESP-1"
+      "team": "Jacksonville",
+      "league": "NCAA1"
     },
     {
       "year": "23-24",
-      "team": "Antonine",
-      "league": "LEB-1"
+      "team": "Nyon",
+      "league": "SUI-1"
     },
     {
       "year": "24-25",
-      "team": "Promitheas",
-      "league": "BCL-1"
+      "team": "Leiden",
+      "league": "NED-1"
     },
     {
       "year": "24-25",
-      "team": "Promitheas",
-      "league": "GRE-1"
-    },
-    {
-      "year": "24-25",
-      "team": "Rio Breogan",
-      "league": "ESP-1"
-    },
-    {
-      "year": "24-25",
-      "team": "Menorca",
-      "league": "ESP-2"
-    },
-    {
-      "year": "24-25",
-      "team": "Blois",
-      "league": "FRA-2"
-    },
-    {
-      "year": "24-25",
-      "team": "Sigal",
-      "league": "KOS-1"
-    },
-    {
-      "year": "24-25",
-      "team": "Sigal",
-      "league": "AlKo-1"
+      "team": "Leiden",
+      "league": "BNXT-1"
     },
     {
       "year": "25-26",
-      "team": "Cartagena",
-      "league": "ESP-2"
+      "team": "Keravnos Nicosia",
+      "league": "FEL-1"
     },
     {
       "year": "25-26",
-      "team": "Antonine",
-      "league": "LEB-1"
+      "team": "Metalac VL",
+      "league": "SRB-1"
     },
     {
-      "year": "2026",
-      "team": "Gigantes",
-      "league": "DOM-1"
+      "year": "25-26",
+      "team": "Keravnos Nicosia",
+      "league": "CYP-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Wolmirstedt",
+      "league": "GER-2"
     }
   ],
-  "_lastVerified": "2026-07-26T07:51:34.556Z",
+  "_lastVerified": "2026-12-20T11:15:38.114Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T07:51:34.556Z"
+  "cachedAt": "2026-12-20T11:15:38.114Z"
 }

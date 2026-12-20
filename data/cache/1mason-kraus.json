@@ -1,0 +1,55 @@
+{
+  "fullName": "#1Mason Kraus",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Mason-Kraus/574530",
+  "height": "6'3'",
+  "college": "University Games European Championships Olympic Games European Championships U16",
+  "currentTeam": "Koblenz",
+  "careerHistory": [
+    {
+      "year": "21-22",
+      "team": "Manitoba",
+      "league": "USPO"
+    },
+    {
+      "year": "22-23",
+      "team": "Manitoba",
+      "league": "USPO"
+    },
+    {
+      "year": "23-24",
+      "team": "Manitoba",
+      "league": "USPO"
+    },
+    {
+      "year": "24-25",
+      "team": "Manitoba",
+      "league": "USPO"
+    },
+    {
+      "year": "2025",
+      "team": "Winnipeg",
+      "league": "CEBL"
+    },
+    {
+      "year": "25-26",
+      "team": "Manitoba",
+      "league": "USPO"
+    },
+    {
+      "year": "2026",
+      "team": "Winnipeg",
+      "league": "CEBL"
+    },
+    {
+      "year": "26-27",
+      "team": "Koblenz",
+      "league": "GER-2"
+    }
+  ],
+  "_lastVerified": "2026-12-20T11:17:56.549Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T11:17:56.549Z"
+}

@@ -3,7 +3,7 @@
   "sourceUrl": "https://basketball.eurobasket.com/player/Jemarl-Baker-Jr/421563",
   "height": "6'5'",
   "college": "University Games European Championships Olympic Games European Championships U16 Jemarl Baker Jr",
-  "currentTeam": "Bremerhaven",
+  "currentTeam": "Jena",
   "careerHistory": [
     {
       "year": "18-19",
@@ -54,12 +54,22 @@
       "year": "25-26",
       "team": "Bremerhaven",
       "league": "GER-2"
+    },
+    {
+      "year": "26-27",
+      "team": "Jena",
+      "league": "GER-20"
+    },
+    {
+      "year": "26-27",
+      "team": "Jena",
+      "league": "GER-1"
     }
   ],
-  "_lastVerified": "2026-07-26T08:45:15.796Z",
+  "_lastVerified": "2026-12-20T09:21:25.263Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T08:45:15.796Z"
+  "cachedAt": "2026-12-20T09:21:25.263Z"
 }

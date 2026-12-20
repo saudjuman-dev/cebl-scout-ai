@@ -53,12 +53,17 @@
       "year": "25-26",
       "team": "Getafe",
       "league": "ESP-3"
+    },
+    {
+      "year": "26-27",
+      "team": "Getafe",
+      "league": "ESP-3"
     }
   ],
-  "_lastVerified": "2026-08-09T05:07:54.033Z",
+  "_lastVerified": "2026-12-20T11:55:15.756Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-08-09T05:07:54.033Z"
+  "cachedAt": "2026-12-20T11:55:15.756Z"
 }

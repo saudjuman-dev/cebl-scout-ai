@@ -1,7 +1,7 @@
 {
   "fullName": "#44Jayson Tchicamboud",
   "sourceUrl": "https://basketball.eurobasket.com/player/Jayson-Tchicamboud/447840",
-  "height": "6'5'",
+  "height": "6'6'",
   "currentTeam": "Levallois",
   "careerHistory": [
     {
@@ -78,12 +78,17 @@
       "year": "25-26",
       "team": "Levallois",
       "league": "FRA-3"
+    },
+    {
+      "year": "26-27",
+      "team": "Levallois",
+      "league": "FRA-2"
     }
   ],
-  "_lastVerified": "2026-08-09T05:00:20.483Z",
+  "_lastVerified": "2026-12-20T11:27:46.067Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-08-09T05:00:20.483Z"
+  "cachedAt": "2026-12-20T11:27:46.067Z"
 }

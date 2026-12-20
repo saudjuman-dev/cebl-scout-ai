@@ -3,7 +3,7 @@
   "sourceUrl": "https://basketball.eurobasket.com/player/Gabriele-Stefanini/302597",
   "height": "6'3'",
   "college": "University Games European Championships Olympic Games World Cup U17 European Championships U16",
-  "currentTeam": "Bergamo",
+  "currentTeam": "Pesaro",
   "careerHistory": [
     {
       "year": "14-15",
@@ -52,19 +52,24 @@
     },
     {
       "year": "25-26",
-      "team": "Bergamo",
+      "team": "Agribertocchi Orzinuovi Orzinuovi",
       "league": "ITA-2"
     },
     {
       "year": "25-26",
-      "team": "Pistoia",
+      "team": "Giorgio Tesi PT",
+      "league": "ITA-2"
+    },
+    {
+      "year": "26-27",
+      "team": "Pesaro",
       "league": "ITA-2"
     }
   ],
-  "_lastVerified": "2026-07-26T09:32:17.149Z",
+  "_lastVerified": "2026-12-20T11:38:24.216Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T09:32:17.149Z"
+  "cachedAt": "2026-12-20T11:38:24.216Z"
 }

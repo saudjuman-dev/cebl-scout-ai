@@ -2,8 +2,8 @@
   "fullName": "#8Kassim Nicholson",
   "sourceUrl": "https://basketball.eurobasket.com/player/Kassim-Nicholson/459144",
   "height": "6'7'",
-  "college": "University Games European Championships Olympic Games European Championships U16",
-  "currentTeam": "Rostock",
+  "college": "College Tennessee St",
+  "currentTeam": "Siauliai",
   "careerHistory": [
     {
       "year": "17-18",
@@ -74,12 +74,22 @@
       "year": "25-26",
       "team": "Rostock",
       "league": "GER-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Siauliai",
+      "league": "Eurocup-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Siauliai",
+      "league": "LTU-1"
     }
   ],
-  "_lastVerified": "2026-07-26T06:27:09.838Z",
+  "_lastVerified": "2026-12-20T11:00:37.600Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T06:27:09.838Z"
+  "cachedAt": "2026-12-20T11:00:37.600Z"
 }

@@ -2,7 +2,7 @@
   "fullName": "#32Maksymilian Wilczek",
   "sourceUrl": "https://basketball.eurobasket.com/player/Maksymilian-Wilczek/516859",
   "height": "6'6'",
-  "currentTeam": "Legia",
+  "currentTeam": "Arriva P.Cukier",
   "careerHistory": [
     {
       "year": "18-19",
@@ -63,12 +63,17 @@
       "year": "25-26",
       "team": "Legia",
       "league": "POL-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Arriva P.Cukier",
+      "league": "POL-1"
     }
   ],
-  "_lastVerified": "2026-07-26T08:23:10.373Z",
+  "_lastVerified": "2026-12-20T10:50:32.368Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T08:23:10.373Z"
+  "cachedAt": "2026-12-20T10:50:32.368Z"
 }

@@ -3,7 +3,7 @@
   "sourceUrl": "https://basketball.eurobasket.com/player/Zachary-Ensminger/356183",
   "height": "6'5'",
   "college": "University Games European Championships Olympic Games European Championships U16 Zachary EnsmingerBasketball Player ProfileHeight195cm",
-  "currentTeam": "Bamberg",
+  "currentTeam": "Oldenburg",
   "careerHistory": [
     {
       "year": "17-18",
@@ -103,18 +103,28 @@
     {
       "year": "25-26",
       "team": "Bamberg",
-      "league": "GER-20"
+      "league": "GER-1"
     },
     {
       "year": "25-26",
       "team": "Bamberg",
+      "league": "GER-20"
+    },
+    {
+      "year": "26-27",
+      "team": "Oldenburg",
+      "league": "GER-20"
+    },
+    {
+      "year": "26-27",
+      "team": "Oldenburg",
       "league": "GER-1"
     }
   ],
-  "_lastVerified": "2026-07-26T06:15:43.756Z",
+  "_lastVerified": "2026-12-20T09:19:29.864Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T06:15:43.756Z"
+  "cachedAt": "2026-12-20T09:19:29.864Z"
 }

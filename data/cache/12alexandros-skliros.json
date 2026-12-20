@@ -1,0 +1,44 @@
+{
+  "fullName": "#12Alexandros Skliros",
+  "sourceUrl": "https://basketball.usbasket.com/player/Alexandros-Skliros/688909",
+  "height": "6'8'",
+  "currentTeam": "Portland St.",
+  "careerHistory": [
+    {
+      "year": "22-23",
+      "team": "Promitheas",
+      "league": "ANGT-1"
+    },
+    {
+      "year": "22-23",
+      "team": "Promitheas",
+      "league": "GRE-5"
+    },
+    {
+      "year": "25-26",
+      "team": "Promitheas",
+      "league": "GRE-1"
+    },
+    {
+      "year": "25-26",
+      "team": "Next Generation Team",
+      "league": "ANGT-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Portland St.",
+      "league": "NAIA"
+    },
+    {
+      "year": "26-27",
+      "team": "Portland St.",
+      "league": "NCAA1"
+    }
+  ],
+  "_lastVerified": "2026-12-20T10:03:33.320Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T10:03:33.320Z"
+}

@@ -1,8 +1,9 @@
 {
-  "fullName": "ARTURS ZAGARS",
-  "sourceUrl": "https://basketball.eurobasket.com/player/Arturs-Zagars/349231",
+  "fullName": "Arturs Zagars",
+  "sourceUrl": "https://basketball.asia-basket.com/player/Arturs-Zagars/349231",
   "height": "6'3'",
-  "currentTeam": "Fenerbahce",
+  "college": "University Games",
+  "currentTeam": "Zhejiang GB.",
   "careerHistory": [
     {
       "year": "17-18",
@@ -93,12 +94,17 @@
       "year": "25-26",
       "team": "Fenerbahce",
       "league": "TUR-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Zhejiang GB.",
+      "league": "CHN-1"
     }
   ],
-  "_lastVerified": "2026-05-31T08:03:56.191Z",
+  "_lastVerified": "2026-12-20T10:18:02.265Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-05-31T08:03:56.191Z"
+  "cachedAt": "2026-12-20T10:18:02.265Z"
 }

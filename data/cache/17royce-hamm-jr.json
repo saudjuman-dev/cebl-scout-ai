@@ -72,19 +72,29 @@
     },
     {
       "year": "25-26",
-      "team": "Lokomotiv",
+      "team": "Lokomotiv K",
       "league": "VTB-1"
     },
     {
       "year": "25-26",
       "team": "Trabzonspor",
       "league": "TUR-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Trabzonspor",
+      "league": "BCL-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Trabzonspor",
+      "league": "TUR-1"
     }
   ],
-  "_lastVerified": "2026-07-26T08:09:40.330Z",
+  "_lastVerified": "2026-12-20T10:27:47.986Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T08:09:40.330Z"
+  "cachedAt": "2026-12-20T10:27:47.986Z"
 }

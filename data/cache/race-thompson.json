@@ -3,7 +3,7 @@
   "sourceUrl": "https://basketball.eurobasket.com/player/Race-Thompson/447530",
   "height": "6'8'",
   "college": "University Games European Championships Olympic Games European Championships U16 Race ThompsonBasketball Player ProfileHeight203cm",
-  "currentTeam": "Legia",
+  "currentTeam": "Frankfurt",
   "careerHistory": [
     {
       "year": "18-19",
@@ -54,12 +54,27 @@
       "year": "25-26",
       "team": "Legia",
       "league": "POL-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Frankfurt",
+      "league": "GER-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Frankfurt",
+      "league": "GER-20"
+    },
+    {
+      "year": "26-27",
+      "team": "Frankfurt",
+      "league": "Eurocup-1"
     }
   ],
-  "_lastVerified": "2026-07-26T08:23:02.690Z",
+  "_lastVerified": "2026-12-20T10:50:16.369Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T08:23:02.690Z"
+  "cachedAt": "2026-12-20T10:50:16.369Z"
 }

@@ -2,7 +2,7 @@
   "fullName": "#4Jhonathan Andrade",
   "sourceUrl": "https://basketball.eurobasket.com/player/Jhonathan-Andrade/660473",
   "height": "6'1'",
-  "currentTeam": "Portugal",
+  "currentTeam": "Benfica",
   "careerHistory": [
     {
       "year": "23-24",
@@ -16,19 +16,39 @@
     },
     {
       "year": "25-26",
+      "team": "Benfica Lisboa",
+      "league": "POR-1"
+    },
+    {
+      "year": "25-26",
       "team": "Benfica U23",
       "league": "POR-2"
     },
     {
-      "year": "25-26",
+      "year": "26-27",
+      "team": "Benfica",
+      "league": "BCL-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Benfica",
+      "league": "FEL-1"
+    },
+    {
+      "year": "26-27",
       "team": "Benfica",
       "league": "POR-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Benfica U23",
+      "league": "POR-2"
     }
   ],
-  "_lastVerified": "2026-07-26T08:41:01.862Z",
+  "_lastVerified": "2026-12-20T11:11:22.688Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T08:41:01.862Z"
+  "cachedAt": "2026-12-20T11:11:22.688Z"
 }

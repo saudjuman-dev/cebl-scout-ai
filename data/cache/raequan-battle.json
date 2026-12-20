@@ -3,7 +3,7 @@
   "sourceUrl": "https://basketball.eurobasket.com/player/RaeQuan-Battle/500622",
   "height": "6'5'",
   "college": "University Games European Championships Olympic Games World Cup U17 European Championships U16 RaeQuan BattleBasketball Player ProfileHeight196cm",
-  "currentTeam": "Cremona",
+  "currentTeam": "Udine",
   "careerHistory": [
     {
       "year": "19-20",
@@ -52,8 +52,8 @@
     },
     {
       "year": "25-26",
-      "team": "Leicester R.",
-      "league": "ENG-20"
+      "team": "Vanoli Cremona",
+      "league": "ITA-1"
     },
     {
       "year": "25-26",
@@ -62,14 +62,19 @@
     },
     {
       "year": "25-26",
-      "team": "Vanoli Cremona",
+      "team": "Leicester R.",
+      "league": "ENG-20"
+    },
+    {
+      "year": "26-27",
+      "team": "Udine",
       "league": "ITA-1"
     }
   ],
-  "_lastVerified": "2026-07-26T07:04:20.009Z",
+  "_lastVerified": "2026-12-20T09:33:59.873Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T07:04:20.009Z"
+  "cachedAt": "2026-12-20T09:33:59.873Z"
 }

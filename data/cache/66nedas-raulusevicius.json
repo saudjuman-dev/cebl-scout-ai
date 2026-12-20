@@ -1,0 +1,39 @@
+{
+  "fullName": "#66Nedas Raulusevicius",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Nedas-Raulusevicius/585474",
+  "height": "6'5'",
+  "currentTeam": "Jonava",
+  "careerHistory": [
+    {
+      "year": "20-21",
+      "team": "Jonava",
+      "league": "LTU-2"
+    },
+    {
+      "year": "21-22",
+      "team": "Jonava",
+      "league": "LTU-1"
+    },
+    {
+      "year": "22-23",
+      "team": "Jonava",
+      "league": "LTU-1"
+    },
+    {
+      "year": "23-24",
+      "team": "Jonava",
+      "league": "FEL-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Jonava",
+      "league": "LTU-1"
+    }
+  ],
+  "_lastVerified": "2026-12-20T11:04:34.794Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T11:04:34.794Z"
+}

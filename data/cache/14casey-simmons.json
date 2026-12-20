@@ -1,0 +1,45 @@
+{
+  "fullName": "#14Casey Simmons",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Casey-Simmons/565026",
+  "height": "6'7'",
+  "college": "College Yale",
+  "currentTeam": "Leonesa",
+  "careerHistory": [
+    {
+      "year": "21-22",
+      "team": "Northwestern",
+      "league": "NCAA2"
+    },
+    {
+      "year": "21-22",
+      "team": "Northwestern",
+      "league": "NCAA1"
+    },
+    {
+      "year": "23-24",
+      "team": "Yale",
+      "league": "NCAA1"
+    },
+    {
+      "year": "24-25",
+      "team": "Yale",
+      "league": "NCAA1"
+    },
+    {
+      "year": "25-26",
+      "team": "Yale",
+      "league": "NCAA1"
+    },
+    {
+      "year": "26-27",
+      "team": "Leonesa",
+      "league": "ESP-3"
+    }
+  ],
+  "_lastVerified": "2026-12-20T11:53:17.529Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T11:53:17.529Z"
+}

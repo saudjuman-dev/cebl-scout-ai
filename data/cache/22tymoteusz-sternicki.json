@@ -94,12 +94,22 @@
       "year": "25-26",
       "team": "Slask",
       "league": "POL-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Slask",
+      "league": "Eurocup-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Slask",
+      "league": "POL-1"
     }
   ],
-  "_lastVerified": "2026-08-09T04:50:09.725Z",
+  "_lastVerified": "2026-12-20T10:44:31.126Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-08-09T04:50:09.725Z"
+  "cachedAt": "2026-12-20T10:44:31.126Z"
 }

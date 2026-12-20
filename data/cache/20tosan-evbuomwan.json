@@ -1,0 +1,105 @@
+{
+  "fullName": "#20Tosan Evbuomwan",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Tosan-Evbuomwan/478423",
+  "height": "6'8'",
+  "college": "College Princeton",
+  "currentTeam": "Barca",
+  "careerHistory": [
+    {
+      "year": "18-19",
+      "team": "Newcastle",
+      "league": "ENG-2"
+    },
+    {
+      "year": "19-20",
+      "team": "Princeton",
+      "league": "NCAA1"
+    },
+    {
+      "year": "21-22",
+      "team": "Princeton",
+      "league": "NCAA1"
+    },
+    {
+      "year": "22-23",
+      "team": "Princeton",
+      "league": "NCAA1"
+    },
+    {
+      "year": "2023",
+      "team": "Detroit P.",
+      "league": "NBA"
+    },
+    {
+      "year": "23-24",
+      "team": "Motor City C.",
+      "league": "G League"
+    },
+    {
+      "year": "23-24",
+      "team": "Detroit P.",
+      "league": "NBA"
+    },
+    {
+      "year": "23-24",
+      "team": "Memphis G.",
+      "league": "NBA"
+    },
+    {
+      "year": "24-25",
+      "team": "Long Island N.",
+      "league": "G League"
+    },
+    {
+      "year": "24-25",
+      "team": "San Diego C.",
+      "league": "G League"
+    },
+    {
+      "year": "24-25",
+      "team": "Brooklyn",
+      "league": "NBA"
+    },
+    {
+      "year": "2025",
+      "team": "Brooklyn N.",
+      "league": "NBA"
+    },
+    {
+      "year": "25-26",
+      "team": "NY Knicks",
+      "league": "NBA"
+    },
+    {
+      "year": "25-26",
+      "team": "Westchester K.",
+      "league": "G League"
+    },
+    {
+      "year": "25-26",
+      "team": "Maine Celtics",
+      "league": "G League"
+    },
+    {
+      "year": "25-26",
+      "team": "Greensboro S.",
+      "league": "G League"
+    },
+    {
+      "year": "26-27",
+      "team": "Barca",
+      "league": "ESP-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Barca",
+      "league": "EUROL-1"
+    }
+  ],
+  "_lastVerified": "2026-12-20T09:40:05.989Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T09:40:05.989Z"
+}

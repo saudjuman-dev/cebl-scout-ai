@@ -53,12 +53,22 @@
       "year": "25-26",
       "team": "Fuenlabrada",
       "league": "ESP-2"
+    },
+    {
+      "year": "26-27",
+      "team": "Fuenlabrada",
+      "league": "ESP-2"
+    },
+    {
+      "year": "26-27",
+      "team": "Fuenlabrada 2",
+      "league": "ESP-4"
     }
   ],
-  "_lastVerified": "2026-08-09T05:05:24.857Z",
+  "_lastVerified": "2026-12-20T11:46:59.374Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-08-09T05:05:24.857Z"
+  "cachedAt": "2026-12-20T11:46:59.374Z"
 }

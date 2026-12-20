@@ -1,8 +1,8 @@
 {
   "fullName": "#8Joseba Querejeta",
   "sourceUrl": "https://basketball.eurobasket.com/player/Joseba-Querejeta/514824",
-  "height": "6'3'",
-  "currentTeam": "Clavijo",
+  "height": "6'4'",
+  "currentTeam": "Badajoz",
   "careerHistory": [
     {
       "year": "18-19",
@@ -51,19 +51,24 @@
     },
     {
       "year": "25-26",
-      "team": "Valladolid",
+      "team": "Real Valladolid",
       "league": "ESP-3"
     },
     {
       "year": "25-26",
-      "team": "Clavijo",
+      "team": "Rioverde Clavijo Logrono",
+      "league": "ESP-3"
+    },
+    {
+      "year": "26-27",
+      "team": "Badajoz",
       "league": "ESP-3"
     }
   ],
-  "_lastVerified": "2026-07-26T09:44:08.521Z",
+  "_lastVerified": "2026-12-20T11:56:09.660Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T09:44:08.521Z"
+  "cachedAt": "2026-12-20T11:56:09.660Z"
 }

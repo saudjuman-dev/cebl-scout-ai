@@ -1,0 +1,24 @@
+{
+  "fullName": "#4Miguel Botas",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Miguel-Botas/797819",
+  "height": "6'2'",
+  "currentTeam": "Jaen FS",
+  "careerHistory": [
+    {
+      "year": "25-26",
+      "team": "Jaen FS",
+      "league": "ESP-4"
+    },
+    {
+      "year": "26-27",
+      "team": "Jaen FS",
+      "league": "ESP-3"
+    }
+  ],
+  "_lastVerified": "2026-12-20T11:53:10.275Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T11:53:10.275Z"
+}

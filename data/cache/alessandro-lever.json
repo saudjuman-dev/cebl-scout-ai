@@ -3,7 +3,7 @@
   "sourceUrl": "https://basketball.eurobasket.com/player/Alessandro-Lever/332328",
   "height": "6'10'",
   "college": "University Games European Championships Olympic Games World Cup U17 European Championships U16 Alessandro LeverBasketball Player ProfileHeight208cm",
-  "currentTeam": "Venezia",
+  "currentTeam": "Scafati",
   "careerHistory": [
     {
       "year": "15-16",
@@ -82,19 +82,24 @@
     },
     {
       "year": "25-26",
-      "team": "Venezia",
-      "league": "ITA-1"
+      "team": "Umana Reyer",
+      "league": "Eurocup-1"
     },
     {
       "year": "25-26",
-      "team": "Venezia",
-      "league": "Eurocup-1"
+      "team": "Umana Reyer",
+      "league": "ITA-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Scafati",
+      "league": "ITA-1"
     }
   ],
-  "_lastVerified": "2026-07-26T07:00:25.817Z",
+  "_lastVerified": "2026-12-20T09:36:36.819Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T07:00:25.817Z"
+  "cachedAt": "2026-12-20T09:36:36.819Z"
 }

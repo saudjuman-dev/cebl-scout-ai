@@ -2,7 +2,7 @@
   "fullName": "#20Diogo Runge",
   "sourceUrl": "https://basketball.eurobasket.com/player/Diogo-Runge/530658",
   "height": "6'9'",
-  "currentTeam": "Galitos-Barreiro",
+  "currentTeam": "Vitoria",
   "careerHistory": [
     {
       "year": "18-19",
@@ -48,12 +48,17 @@
       "year": "25-26",
       "team": "Galitos-Barreiro",
       "league": "POR-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Vitoria",
+      "league": "POR-1"
     }
   ],
-  "_lastVerified": "2026-07-26T08:39:04.398Z",
+  "_lastVerified": "2026-12-20T11:09:25.041Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T08:39:04.398Z"
+  "cachedAt": "2026-12-20T11:09:25.041Z"
 }

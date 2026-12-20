@@ -97,19 +97,34 @@
     },
     {
       "year": "25-26",
+      "team": "Rytas",
+      "league": "LTU-1"
+    },
+    {
+      "year": "25-26",
       "team": "South Bay L.",
       "league": "G League"
     },
     {
-      "year": "25-26",
+      "year": "2026",
+      "team": "Rytas",
+      "league": "IntCup-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Rytas",
+      "league": "BCL-1"
+    },
+    {
+      "year": "26-27",
       "team": "Rytas",
       "league": "LTU-1"
     }
   ],
-  "_lastVerified": "2026-07-26T08:32:39.360Z",
+  "_lastVerified": "2026-12-20T11:03:06.273Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T08:32:39.360Z"
+  "cachedAt": "2026-12-20T11:03:06.273Z"
 }

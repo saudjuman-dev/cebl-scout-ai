@@ -59,12 +59,22 @@
       "year": "25-26",
       "team": "Enea Zastal",
       "league": "POL-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Zastal",
+      "league": "POL-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Zastal",
+      "league": "FEL-1"
     }
   ],
-  "_lastVerified": "2026-08-09T04:50:47.641Z",
+  "_lastVerified": "2026-12-20T10:47:14.228Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-08-09T04:50:47.641Z"
+  "cachedAt": "2026-12-20T10:47:14.228Z"
 }

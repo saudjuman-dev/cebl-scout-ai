@@ -99,12 +99,17 @@
       "year": "25-26",
       "team": "Castellon",
       "league": "ESP-3"
+    },
+    {
+      "year": "26-27",
+      "team": "Castello",
+      "league": "ESP-3"
     }
   ],
-  "_lastVerified": "2026-08-02T07:06:47.012Z",
+  "_lastVerified": "2026-12-20T12:01:44.725Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-08-02T07:06:47.012Z"
+  "cachedAt": "2026-12-20T12:01:44.725Z"
 }

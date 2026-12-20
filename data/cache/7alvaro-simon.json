@@ -1,0 +1,29 @@
+{
+  "fullName": "#7Alvaro Simon",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Alvaro-Simon/751921",
+  "height": "6'5'",
+  "currentTeam": "Tres Cantos",
+  "careerHistory": [
+    {
+      "year": "24-25",
+      "team": "Tres Cantos",
+      "league": "ESP-4"
+    },
+    {
+      "year": "25-26",
+      "team": "Tres Cantos",
+      "league": "ESP-4"
+    },
+    {
+      "year": "26-27",
+      "team": "Tres Cantos",
+      "league": "ESP-3"
+    }
+  ],
+  "_lastVerified": "2026-12-20T11:54:26.075Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T11:54:26.075Z"
+}

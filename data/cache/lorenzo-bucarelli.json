@@ -3,7 +3,7 @@
   "sourceUrl": "https://basketball.eurobasket.com/player/Lorenzo-Bucarelli/279982",
   "height": "6'6'",
   "college": "University Games European Championships Olympic Games World Cup U17 European Championships U16 Lorenzo BucarelliBasketball Player ProfileHeight198cm",
-  "currentTeam": "Pesaro",
+  "currentTeam": "Udine",
   "careerHistory": [
     {
       "year": "14-15",
@@ -77,14 +77,19 @@
     },
     {
       "year": "25-26",
-      "team": "Pesaro",
+      "team": "Carpegna Prosc.",
       "league": "ITA-2"
+    },
+    {
+      "year": "26-27",
+      "team": "Udine",
+      "league": "ITA-1"
     }
   ],
-  "_lastVerified": "2026-07-26T07:04:47.668Z",
+  "_lastVerified": "2026-12-20T09:34:16.112Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T07:04:47.668Z"
+  "cachedAt": "2026-12-20T09:34:16.112Z"
 }

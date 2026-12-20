@@ -1,0 +1,60 @@
+{
+  "fullName": "#0PJay Smith",
+  "sourceUrl": "https://basketball.eurobasket.com/player/PJay-Smith/672440",
+  "height": "6'0'",
+  "college": "College Furman",
+  "currentTeam": "Oviedo",
+  "careerHistory": [
+    {
+      "year": "21-22",
+      "team": "Lee",
+      "league": "NAIA"
+    },
+    {
+      "year": "21-22",
+      "team": "Lee",
+      "league": "NCAA2"
+    },
+    {
+      "year": "22-23",
+      "team": "Lee",
+      "league": "NCAA2"
+    },
+    {
+      "year": "23-24",
+      "team": "Furman",
+      "league": "NCAA1"
+    },
+    {
+      "year": "24-25",
+      "team": "Furman",
+      "league": "NCAA1"
+    },
+    {
+      "year": "25-26",
+      "team": "Manchester",
+      "league": "ENG-1"
+    },
+    {
+      "year": "25-26",
+      "team": "Manchester",
+      "league": "ENG-20"
+    },
+    {
+      "year": "25-26",
+      "team": "Manchester",
+      "league": "ENBL-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Oviedo",
+      "league": "ESP-2"
+    }
+  ],
+  "_lastVerified": "2026-12-20T11:45:05.395Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T11:45:05.395Z"
+}

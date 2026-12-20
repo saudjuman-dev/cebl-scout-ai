@@ -1,0 +1,55 @@
+{
+  "fullName": "#13Victor Panov",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Victor-Panov/493246",
+  "height": "6'7'",
+  "college": "College Drexel",
+  "currentTeam": "Braga",
+  "careerHistory": [
+    {
+      "year": "18-19",
+      "team": "Zenit",
+      "league": "EYBL U17-1"
+    },
+    {
+      "year": "22-23",
+      "team": "CS Fullerton",
+      "league": "NAIA"
+    },
+    {
+      "year": "22-23",
+      "team": "CS Fullerton",
+      "league": "NCAA1"
+    },
+    {
+      "year": "23-24",
+      "team": "Daytona St.",
+      "league": "JUCO"
+    },
+    {
+      "year": "24-25",
+      "team": "Drexel",
+      "league": "NCAA1"
+    },
+    {
+      "year": "24-25",
+      "team": "Drexel",
+      "league": "NCAA2"
+    },
+    {
+      "year": "25-26",
+      "team": "Drexel",
+      "league": "NCAA1"
+    },
+    {
+      "year": "26-27",
+      "team": "Braga",
+      "league": "POR-1"
+    }
+  ],
+  "_lastVerified": "2026-12-20T11:08:09.383Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T11:08:09.383Z"
+}

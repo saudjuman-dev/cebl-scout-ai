@@ -41,12 +41,12 @@
     },
     {
       "year": "16-17",
-      "team": "SC Wizards",
+      "team": "KIT SC",
       "league": "GER-4"
     },
     {
       "year": "17-18",
-      "team": "Vitoria SC",
+      "team": "Vitoria",
       "league": "POR-1"
     },
     {
@@ -117,18 +117,18 @@
     {
       "year": "25-26",
       "team": "FC Porto",
-      "league": "POR-1"
+      "league": "FEL-1"
     },
     {
       "year": "25-26",
       "team": "FC Porto",
-      "league": "FEL-1"
+      "league": "POR-1"
     }
   ],
-  "_lastVerified": "2026-07-26T08:42:03.018Z",
+  "_lastVerified": "2026-12-20T11:14:05.319Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T08:42:03.018Z"
+  "cachedAt": "2026-12-20T11:14:05.319Z"
 }

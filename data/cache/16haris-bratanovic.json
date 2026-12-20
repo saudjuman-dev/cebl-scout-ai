@@ -1,0 +1,114 @@
+{
+  "fullName": "#16Haris Bratanovic",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Haris-Bratanovic/445388",
+  "height": "6'10'",
+  "currentTeam": "Taurages",
+  "careerHistory": [
+    {
+      "year": "18-19",
+      "team": "FC Barcelona",
+      "league": "ANGT-1"
+    },
+    {
+      "year": "18-19",
+      "team": "Barcelona 2",
+      "league": "ESP-2"
+    },
+    {
+      "year": "18-19",
+      "team": "Barca",
+      "league": "ESP-5"
+    },
+    {
+      "year": "19-20",
+      "team": "Barcelona 2",
+      "league": "ESP-3"
+    },
+    {
+      "year": "20-21",
+      "team": "Oostende",
+      "league": "BCL-1"
+    },
+    {
+      "year": "20-21",
+      "team": "Oostende",
+      "league": "BEL-1"
+    },
+    {
+      "year": "21-22",
+      "team": "Oostende",
+      "league": "BCL-1"
+    },
+    {
+      "year": "21-22",
+      "team": "Oostende",
+      "league": "BEL-1"
+    },
+    {
+      "year": "21-22",
+      "team": "Oostende",
+      "league": "BNXT-1"
+    },
+    {
+      "year": "22-23",
+      "team": "Oostende",
+      "league": "BCL-1"
+    },
+    {
+      "year": "22-23",
+      "team": "Oostende",
+      "league": "BNXT-1"
+    },
+    {
+      "year": "23-24",
+      "team": "Oostende",
+      "league": "BEL-1"
+    },
+    {
+      "year": "23-24",
+      "team": "Oostende",
+      "league": "BNXT-1"
+    },
+    {
+      "year": "24-25",
+      "team": "Oostende",
+      "league": "BCL-1"
+    },
+    {
+      "year": "24-25",
+      "team": "Oostende",
+      "league": "BEL-1"
+    },
+    {
+      "year": "24-25",
+      "team": "Oostende",
+      "league": "BNXT-1"
+    },
+    {
+      "year": "25-26",
+      "team": "Oostende",
+      "league": "BCL-1"
+    },
+    {
+      "year": "25-26",
+      "team": "Oostende",
+      "league": "BEL-1"
+    },
+    {
+      "year": "25-26",
+      "team": "Oostende",
+      "league": "BNXT-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Taurages",
+      "league": "LTU-1"
+    }
+  ],
+  "_lastVerified": "2026-12-20T10:55:18.641Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T10:55:18.641Z"
+}

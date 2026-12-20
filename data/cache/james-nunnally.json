@@ -1,9 +1,9 @@
 {
-  "fullName": "JAMES NUNNALLY",
+  "fullName": "James Nunnally",
   "sourceUrl": "https://basketball.eurobasket.com/player/James-Nunnally/164176",
   "height": "6'7'",
-  "college": "University of California Santa Barbara",
-  "currentTeam": "AEK",
+  "college": "College UCSB",
+  "currentTeam": "Zhejiang GB.",
   "careerHistory": [
     {
       "year": "10-11",
@@ -172,19 +172,24 @@
     },
     {
       "year": "25-26",
-      "team": "AEK",
+      "team": "AEK Betsson",
       "league": "BCL-1"
     },
     {
       "year": "25-26",
-      "team": "AEK",
+      "team": "AEK Betsson",
       "league": "GRE-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Zhejiang GB.",
+      "league": "CHN-1"
     }
   ],
-  "_lastVerified": "2026-05-31T07:46:25.106Z",
+  "_lastVerified": "2026-12-20T10:03:53.383Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-05-31T07:46:25.106Z"
+  "cachedAt": "2026-12-20T10:03:53.383Z"
 }

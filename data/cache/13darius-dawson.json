@@ -1,0 +1,65 @@
+{
+  "fullName": "#13Darius Dawson",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Darius-Dawson/545631",
+  "height": "6'6'",
+  "college": "University Games European Championships Olympic Games European Championships U16",
+  "currentTeam": "ETB Miners",
+  "careerHistory": [
+    {
+      "year": "19-20",
+      "team": "Marion MI",
+      "league": "JUCO"
+    },
+    {
+      "year": "20-21",
+      "team": "FMU",
+      "league": "NCAA2"
+    },
+    {
+      "year": "21-22",
+      "team": "FMU",
+      "league": "NCAA2"
+    },
+    {
+      "year": "22-23",
+      "team": "Missis.Gulf Coast",
+      "league": "JUCO"
+    },
+    {
+      "year": "23-24",
+      "team": "MSSU",
+      "league": "NCAA2"
+    },
+    {
+      "year": "24-25",
+      "team": "Austin Peay",
+      "league": "NCAA1"
+    },
+    {
+      "year": "24-25",
+      "team": "Austin Peay",
+      "league": "NCAA2"
+    },
+    {
+      "year": "25-26",
+      "team": "Coburg",
+      "league": "GER-3"
+    },
+    {
+      "year": "2026",
+      "team": "Bailing B.",
+      "league": "ECBL"
+    },
+    {
+      "year": "26-27",
+      "team": "ETB Miners",
+      "league": "GER-2"
+    }
+  ],
+  "_lastVerified": "2026-12-20T11:20:54.936Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T11:20:54.936Z"
+}

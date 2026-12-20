@@ -2,7 +2,7 @@
   "fullName": "#45Volodymyr Orlov",
   "sourceUrl": "https://basketball.eurobasket.com/player/Volodymyr-Orlov/219968",
   "height": "6'10'",
-  "currentTeam": "Moron",
+  "currentTeam": "Caceres",
   "careerHistory": [
     {
       "year": "12-13",
@@ -98,12 +98,17 @@
       "year": "25-26",
       "team": "Moron",
       "league": "ESP-3"
+    },
+    {
+      "year": "26-27",
+      "team": "Caceres",
+      "league": "ESP-3"
     }
   ],
-  "_lastVerified": "2026-07-26T09:55:45.542Z",
+  "_lastVerified": "2026-12-20T11:50:39.407Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T09:55:45.542Z"
+  "cachedAt": "2026-12-20T11:50:39.407Z"
 }

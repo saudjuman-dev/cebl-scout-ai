@@ -1,0 +1,24 @@
+{
+  "fullName": "#4Brehima Traore",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Brehima-Traore/521236",
+  "height": "6'10'",
+  "currentTeam": "Clavijo",
+  "careerHistory": [
+    {
+      "year": "25-26",
+      "team": "Salou",
+      "league": "ESP-3"
+    },
+    {
+      "year": "26-27",
+      "team": "Clavijo",
+      "league": "ESP-3"
+    }
+  ],
+  "_lastVerified": "2026-12-20T12:00:39.331Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T12:00:39.331Z"
+}

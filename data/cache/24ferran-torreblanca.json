@@ -1,0 +1,34 @@
+{
+  "fullName": "#24Ferran Torreblanca",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Ferran-Torreblanca/610829",
+  "height": "6'4'",
+  "currentTeam": "Melilla",
+  "careerHistory": [
+    {
+      "year": "20-21",
+      "team": "Manresa",
+      "league": "ESP-5"
+    },
+    {
+      "year": "24-25",
+      "team": "Motor Munich Cadi Manresa",
+      "league": "ESP-4"
+    },
+    {
+      "year": "25-26",
+      "team": "Manresa U22",
+      "league": "ESP-5"
+    },
+    {
+      "year": "26-27",
+      "team": "Melilla",
+      "league": "ESP-3"
+    }
+  ],
+  "_lastVerified": "2026-12-20T11:50:27.226Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T11:50:27.226Z"
+}

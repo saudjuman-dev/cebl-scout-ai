@@ -3,7 +3,7 @@
   "sourceUrl": "https://basketball.eurobasket.com/player/Brendan-Medley-Bacon/490528",
   "height": "7'0'",
   "college": "University Games European Championships World Championships U21 European Championships U18 European Championships U16 Youth Olympic Games",
-  "currentTeam": "Fenerbahce 2",
+  "currentTeam": "Kiryat Ata",
   "careerHistory": [
     {
       "year": "18-19",
@@ -74,12 +74,17 @@
       "year": "25-26",
       "team": "Kiryat Ata",
       "league": "ISR-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Kiryat Ata",
+      "league": "ISR-1"
     }
   ],
-  "_lastVerified": "2026-08-09T04:46:44.868Z",
+  "_lastVerified": "2026-12-20T10:35:50.940Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-08-09T04:46:44.868Z"
+  "cachedAt": "2026-12-20T10:35:50.940Z"
 }

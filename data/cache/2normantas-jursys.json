@@ -1,0 +1,34 @@
+{
+  "fullName": "#2Normantas Jursys",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Normantas-Jursys/751764",
+  "height": "6'3'",
+  "currentTeam": "Juventus",
+  "careerHistory": [
+    {
+      "year": "24-25",
+      "team": "VKM",
+      "league": "EYBL U17-1"
+    },
+    {
+      "year": "25-26",
+      "team": "VKM",
+      "league": "LTU-6"
+    },
+    {
+      "year": "26-27",
+      "team": "Juventus",
+      "league": "BCL-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Juventus",
+      "league": "LTU-1"
+    }
+  ],
+  "_lastVerified": "2026-12-20T11:02:04.586Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T11:02:04.586Z"
+}

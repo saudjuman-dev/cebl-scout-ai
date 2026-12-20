@@ -2,7 +2,7 @@
   "fullName": "#11Karol Kaminski",
   "sourceUrl": "https://basketball.eurobasket.com/player/Karol-Kaminski/272350",
   "height": "6'5'",
-  "currentTeam": "Bydgoszcz",
+  "currentTeam": "Astoria",
   "careerHistory": [
     {
       "year": "14-15",
@@ -83,12 +83,17 @@
       "year": "25-26",
       "team": "Enea Astoria",
       "league": "POL-2"
+    },
+    {
+      "year": "26-27",
+      "team": "Astoria",
+      "league": "POL-1"
     }
   ],
-  "_lastVerified": "2026-08-09T04:48:16.558Z",
+  "_lastVerified": "2026-12-20T10:40:00.922Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-08-09T04:48:16.558Z"
+  "cachedAt": "2026-12-20T10:40:00.922Z"
 }

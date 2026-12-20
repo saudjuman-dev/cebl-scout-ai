@@ -1,0 +1,44 @@
+{
+  "fullName": "#22Adria Trouve",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Adria-Trouve/621703",
+  "height": "6'5'",
+  "currentTeam": "Benicarlo",
+  "careerHistory": [
+    {
+      "year": "21-22",
+      "team": "CB Valls",
+      "league": "ESP-4"
+    },
+    {
+      "year": "22-23",
+      "team": "CB Valls",
+      "league": "ESP-4"
+    },
+    {
+      "year": "23-24",
+      "team": "Chantada",
+      "league": "ESP-4"
+    },
+    {
+      "year": "24-25",
+      "team": "Ibersol Tarrag.",
+      "league": "ESP-3"
+    },
+    {
+      "year": "25-26",
+      "team": "CB Valls",
+      "league": "ESP-4"
+    },
+    {
+      "year": "26-27",
+      "team": "Benicarlo",
+      "league": "ESP-3"
+    }
+  ],
+  "_lastVerified": "2026-12-20T11:56:29.555Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T11:56:29.555Z"
+}

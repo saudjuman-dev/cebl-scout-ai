@@ -33,12 +33,17 @@
       "year": "25-26",
       "team": "La Rochelle",
       "league": "FRA-2"
+    },
+    {
+      "year": "26-27",
+      "team": "La Rochelle",
+      "league": "FRA-2"
     }
   ],
-  "_lastVerified": "2026-07-26T06:45:14.646Z",
+  "_lastVerified": "2026-12-20T11:31:27.338Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T06:45:14.646Z"
+  "cachedAt": "2026-12-20T11:31:27.338Z"
 }

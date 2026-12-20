@@ -1,0 +1,60 @@
+{
+  "fullName": "#8Matteo Accorsi",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Matteo-Accorsi/705938",
+  "height": "6'3'",
+  "college": "University Games European Championships Olympic Games World Cup U17 European Championships U16",
+  "currentTeam": "Pesaro",
+  "careerHistory": [
+    {
+      "year": "23-24",
+      "team": "Virtus BO",
+      "league": "ITA-6"
+    },
+    {
+      "year": "23-24",
+      "team": "Virtus Segafredo Bol",
+      "league": "ANGT-1"
+    },
+    {
+      "year": "24-25",
+      "team": "Virtus Segafredo",
+      "league": "ITA-1"
+    },
+    {
+      "year": "24-25",
+      "team": "Virtus BO",
+      "league": "ITA-7"
+    },
+    {
+      "year": "24-25",
+      "team": "Virtus Segafredo Bol",
+      "league": "ANGT-1"
+    },
+    {
+      "year": "25-26",
+      "team": "Virtus Segafredo",
+      "league": "EUROL-1"
+    },
+    {
+      "year": "25-26",
+      "team": "Virtus Segafredo",
+      "league": "ITA-1"
+    },
+    {
+      "year": "25-26",
+      "team": "Virtus BO",
+      "league": "ITA-7"
+    },
+    {
+      "year": "26-27",
+      "team": "Pesaro",
+      "league": "ITA-2"
+    }
+  ],
+  "_lastVerified": "2026-12-20T11:38:15.285Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T11:38:15.285Z"
+}

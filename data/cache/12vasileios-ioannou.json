@@ -1,0 +1,39 @@
+{
+  "fullName": "#12Vasileios Ioannou",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Vasileios-Ioannou/780181",
+  "height": "6'3'",
+  "currentTeam": "Papagou",
+  "careerHistory": [
+    {
+      "year": "24-25",
+      "team": "AEK Betsson",
+      "league": "GRE-1"
+    },
+    {
+      "year": "24-25",
+      "team": "AEK",
+      "league": "GRE-5"
+    },
+    {
+      "year": "25-26",
+      "team": "AEK Betsson",
+      "league": "BCL-1"
+    },
+    {
+      "year": "25-26",
+      "team": "AEK",
+      "league": "GRE-5"
+    },
+    {
+      "year": "26-27",
+      "team": "Papagou",
+      "league": "GRE-2"
+    }
+  ],
+  "_lastVerified": "2026-12-20T10:04:01.109Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T10:04:01.109Z"
+}

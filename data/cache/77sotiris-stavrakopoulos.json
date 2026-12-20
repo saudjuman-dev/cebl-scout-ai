@@ -2,7 +2,7 @@
   "fullName": "#77Sotiris Stavrakopoulos",
   "sourceUrl": "https://basketball.eurobasket.com/player/Sotiris-Stavrakopoulos/576139",
   "height": "6'7'",
-  "currentTeam": "Promitheas",
+  "currentTeam": "Iraklis",
   "careerHistory": [
     {
       "year": "21-22",
@@ -53,12 +53,22 @@
       "year": "25-26",
       "team": "Promitheas",
       "league": "GRE-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Iraklis",
+      "league": "FEL-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Iraklis",
+      "league": "GRE-1"
     }
   ],
-  "_lastVerified": "2026-07-26T07:51:22.156Z",
+  "_lastVerified": "2026-12-20T10:03:25.844Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T07:51:22.156Z"
+  "cachedAt": "2026-12-20T10:03:25.844Z"
 }

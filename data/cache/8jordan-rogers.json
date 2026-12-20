@@ -1,0 +1,60 @@
+{
+  "fullName": "#8Jordan Rogers",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Jordan-Rogers/395845",
+  "height": "6'7'",
+  "college": "College CS Los Angeles",
+  "currentTeam": "Lliria",
+  "careerHistory": [
+    {
+      "year": "16-17",
+      "team": "Barstow CC",
+      "league": "JUCO"
+    },
+    {
+      "year": "18-19",
+      "team": "CS Los Angeles",
+      "league": "NCAA2"
+    },
+    {
+      "year": "19-20",
+      "team": "CS Los Angeles",
+      "league": "NCAA1"
+    },
+    {
+      "year": "19-20",
+      "team": "CS Los Angeles",
+      "league": "NCAA2"
+    },
+    {
+      "year": "20-21",
+      "team": "Pardinyes-L.",
+      "league": "ESP-3"
+    },
+    {
+      "year": "21-22",
+      "team": "Navarra",
+      "league": "ESP-3"
+    },
+    {
+      "year": "23-24",
+      "team": "Odilo FC Cartagena CB",
+      "league": "ESP-3"
+    },
+    {
+      "year": "24-25",
+      "team": "Odilo FC Cartagena CB",
+      "league": "ESP-2"
+    },
+    {
+      "year": "26-27",
+      "team": "Lliria",
+      "league": "ESP-3"
+    }
+  ],
+  "_lastVerified": "2026-12-20T11:58:18.946Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T11:58:18.946Z"
+}

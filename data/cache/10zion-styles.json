@@ -1,0 +1,60 @@
+{
+  "fullName": "#10Zion Styles",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Zion-Styles/504339",
+  "height": "6'3'",
+  "college": "University Games European Championships European Championships U20 European Championships U16",
+  "currentTeam": "KTP-Basket",
+  "careerHistory": [
+    {
+      "year": "18-19",
+      "team": "Monroe Coll.",
+      "league": "JUCO"
+    },
+    {
+      "year": "19-20",
+      "team": "Monroe Coll.",
+      "league": "JUCO"
+    },
+    {
+      "year": "21-22",
+      "team": "UMES",
+      "league": "NCAA1"
+    },
+    {
+      "year": "22-23",
+      "team": "UMES",
+      "league": "NCAA1"
+    },
+    {
+      "year": "2024",
+      "team": "APR",
+      "league": "RWA-1"
+    },
+    {
+      "year": "24-25",
+      "team": "Shumen",
+      "league": "BUL-1"
+    },
+    {
+      "year": "2025",
+      "team": "Z*Albany",
+      "league": "TBL"
+    },
+    {
+      "year": "25-26",
+      "team": "LU Riga",
+      "league": "LAES-1"
+    },
+    {
+      "year": "26-27",
+      "team": "KTP-Basket",
+      "league": "FIN-1"
+    }
+  ],
+  "_lastVerified": "2026-12-20T12:03:58.896Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T12:03:58.896Z"
+}

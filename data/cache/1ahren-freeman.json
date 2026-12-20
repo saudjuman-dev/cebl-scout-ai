@@ -1,0 +1,60 @@
+{
+  "fullName": "#1Ahren Freeman",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Ahren-Freeman/526266",
+  "height": "6'7'",
+  "college": "College UTRGV",
+  "currentTeam": "Aix-Maurienne",
+  "careerHistory": [
+    {
+      "year": "19-20",
+      "team": "UNO",
+      "league": "NCAA1"
+    },
+    {
+      "year": "20-21",
+      "team": "UNO",
+      "league": "NCAA1"
+    },
+    {
+      "year": "21-22",
+      "team": "Indian Hills",
+      "league": "JUCO"
+    },
+    {
+      "year": "22-23",
+      "team": "UTRGV",
+      "league": "NCAA1"
+    },
+    {
+      "year": "23-24",
+      "team": "UTRGV",
+      "league": "NCAA1"
+    },
+    {
+      "year": "23-24",
+      "team": "UTRGV",
+      "league": "NAIA"
+    },
+    {
+      "year": "2025",
+      "team": "Albury W.B.",
+      "league": "AUS-2"
+    },
+    {
+      "year": "25-26",
+      "team": "Pyrinto",
+      "league": "FIN-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Aix-Maurienne",
+      "league": "FRA-2"
+    }
+  ],
+  "_lastVerified": "2026-12-20T11:29:47.313Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T11:29:47.313Z"
+}

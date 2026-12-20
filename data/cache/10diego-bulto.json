@@ -2,7 +2,7 @@
   "fullName": "#10Diego Bulto",
   "sourceUrl": "https://basketball.eurobasket.com/player/Diego-Bulto/532484",
   "height": "6'2'",
-  "currentTeam": "La Leonesa",
+  "currentTeam": "Leonesa",
   "careerHistory": [
     {
       "year": "19-20",
@@ -38,12 +38,17 @@
       "year": "25-26",
       "team": "CD Leonesa",
       "league": "ESP-3"
+    },
+    {
+      "year": "26-27",
+      "team": "Leonesa",
+      "league": "ESP-3"
     }
   ],
-  "_lastVerified": "2026-08-09T05:08:14.388Z",
+  "_lastVerified": "2026-12-20T11:53:40.134Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-08-09T05:08:14.388Z"
+  "cachedAt": "2026-12-20T11:53:40.134Z"
 }

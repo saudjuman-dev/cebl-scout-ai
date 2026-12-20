@@ -1,0 +1,24 @@
+{
+  "fullName": "#5Wilmer Burgos",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Wilmer-Burgos/634823",
+  "height": "6'4'",
+  "currentTeam": "Leonesa",
+  "careerHistory": [
+    {
+      "year": "25-26",
+      "team": "Unicaja U22",
+      "league": "ESP-5"
+    },
+    {
+      "year": "26-27",
+      "team": "Leonesa",
+      "league": "ESP-3"
+    }
+  ],
+  "_lastVerified": "2026-12-20T11:53:37.826Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T11:53:37.826Z"
+}

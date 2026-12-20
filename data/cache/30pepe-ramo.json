@@ -1,0 +1,25 @@
+{
+  "fullName": "#30Pepe Ramo",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Pepe-Ramo/796394",
+  "height": "5'10'",
+  "college": "University Games European Championships European Championships U20 European Championships U16",
+  "currentTeam": "Bisons",
+  "careerHistory": [
+    {
+      "year": "25-26",
+      "team": "Bisons",
+      "league": "FIN-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Bisons",
+      "league": "FIN-1"
+    }
+  ],
+  "_lastVerified": "2026-12-20T12:08:53.079Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T12:08:53.079Z"
+}

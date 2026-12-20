@@ -3,7 +3,7 @@
   "sourceUrl": "https://basketball.eurobasket.com/player/Ronnie-Harrell-Jr/333369",
   "height": "6'7'",
   "college": "College Denver",
-  "currentTeam": "Aris",
+  "currentTeam": "Mykonos",
   "careerHistory": [
     {
       "year": "15-16",
@@ -97,19 +97,29 @@
     },
     {
       "year": "25-26",
-      "team": "Aris",
-      "league": "GRE-1"
+      "team": "Aris Midea",
+      "league": "Eurocup-1"
     },
     {
       "year": "25-26",
-      "team": "Aris",
-      "league": "Eurocup-1"
+      "team": "Aris Midea",
+      "league": "GRE-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Mykonos",
+      "league": "FEL-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Mykonos",
+      "league": "GRE-1"
     }
   ],
-  "_lastVerified": "2026-07-26T07:42:21.862Z",
+  "_lastVerified": "2026-12-20T10:01:26.506Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T07:42:21.862Z"
+  "cachedAt": "2026-12-20T10:01:26.506Z"
 }

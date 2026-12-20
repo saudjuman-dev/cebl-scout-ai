@@ -2,7 +2,7 @@
   "fullName": "#6Ferran Bassas",
   "sourceUrl": "https://basketball.eurobasket.com/player/Ferran-Bassas/170275",
   "height": "5'11'",
-  "currentTeam": "Andorra",
+  "currentTeam": "Manresa",
   "careerHistory": [
     {
       "year": "09-10",
@@ -31,17 +31,17 @@
     },
     {
       "year": "13-14",
-      "team": "U.Fin. Oviedo",
+      "team": "Oviedo",
       "league": "ESP-2"
     },
     {
       "year": "14-15",
-      "team": "U.Fin. Oviedo",
+      "team": "Oviedo",
       "league": "ESP-2"
     },
     {
       "year": "15-16",
-      "team": "U.Fin. Oviedo",
+      "team": "Oviedo",
       "league": "ESP-2"
     },
     {
@@ -143,12 +143,22 @@
       "year": "25-26",
       "team": "MoraBanc Andorra",
       "league": "ESP-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Manresa",
+      "league": "ESP-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Manresa",
+      "league": "Eurocup-1"
     }
   ],
-  "_lastVerified": "2026-08-09T04:38:40.192Z",
+  "_lastVerified": "2026-12-20T09:43:12.859Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-08-09T04:38:40.192Z"
+  "cachedAt": "2026-12-20T09:43:12.859Z"
 }

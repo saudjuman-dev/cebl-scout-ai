@@ -3,7 +3,7 @@
   "sourceUrl": "https://basketball.eurobasket.com/player/Shaq-Buchanan/391962",
   "height": "6'3'",
   "college": "College Murray St",
-  "currentTeam": "E.Netanya",
+  "currentTeam": "Panionios",
   "careerHistory": [
     {
       "year": "15-16",
@@ -92,7 +92,7 @@
     },
     {
       "year": "23-24",
-      "team": "Karditsas",
+      "team": "Karditsa",
       "league": "GRE-1"
     },
     {
@@ -107,19 +107,24 @@
     },
     {
       "year": "25-26",
+      "team": "E.Mac.Netanya",
+      "league": "ISR-1"
+    },
+    {
+      "year": "25-26",
       "team": "Anwil",
       "league": "POL-1"
     },
     {
-      "year": "25-26",
-      "team": "E.Netanya",
-      "league": "ISR-1"
+      "year": "26-27",
+      "team": "Panionios",
+      "league": "GRE-2"
     }
   ],
-  "_lastVerified": "2026-07-26T08:30:40.394Z",
+  "_lastVerified": "2026-12-20T10:51:23.738Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T08:30:40.394Z"
+  "cachedAt": "2026-12-20T10:51:23.738Z"
 }

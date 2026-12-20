@@ -107,21 +107,6 @@
     },
     {
       "year": "25-26",
-      "team": "Bashkimi",
-      "league": "KOS-1"
-    },
-    {
-      "year": "25-26",
-      "team": "FC Porto",
-      "league": "POR-1"
-    },
-    {
-      "year": "25-26",
-      "team": "E.Netanya",
-      "league": "ISR-1"
-    },
-    {
-      "year": "25-26",
       "team": "FC Porto",
       "league": "BCL-1"
     },
@@ -129,12 +114,27 @@
       "year": "25-26",
       "team": "FC Porto",
       "league": "FEL-1"
+    },
+    {
+      "year": "25-26",
+      "team": "E.Mac.Netanya",
+      "league": "ISR-1"
+    },
+    {
+      "year": "25-26",
+      "team": "Bashkimi",
+      "league": "KOS-1"
+    },
+    {
+      "year": "25-26",
+      "team": "FC Porto",
+      "league": "POR-1"
     }
   ],
-  "_lastVerified": "2026-07-26T08:42:20.933Z",
+  "_lastVerified": "2026-12-20T11:13:44.450Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T08:42:20.933Z"
+  "cachedAt": "2026-12-20T11:13:44.450Z"
 }

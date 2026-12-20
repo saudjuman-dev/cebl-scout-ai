@@ -3,7 +3,7 @@
   "sourceUrl": "https://basketball.eurobasket.com/player/Darius-Brown-II/424538",
   "height": "6'2'",
   "college": "University Games European Championships Olympic Games World Cup U17 European Championships U16 Darius Brown IIBasketball Player ProfileHeight188cm",
-  "currentTeam": "Phoenix S.",
+  "currentTeam": "Trento",
   "careerHistory": [
     {
       "year": "18-19",
@@ -53,23 +53,33 @@
     {
       "year": "25-26",
       "team": "Cleveland C.",
-      "league": "G League"
+      "league": "NBA"
     },
     {
       "year": "25-26",
       "team": "Cleveland C.",
-      "league": "NBA"
+      "league": "G League"
     },
     {
       "year": "2026",
       "team": "Phoenix Suns",
       "league": "NBA"
+    },
+    {
+      "year": "26-27",
+      "team": "Trento",
+      "league": "ITA-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Trento",
+      "league": "Eurocup-1"
     }
   ],
-  "_lastVerified": "2026-08-02T06:18:27.085Z",
+  "_lastVerified": "2026-12-20T09:33:34.188Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-08-02T06:18:27.085Z"
+  "cachedAt": "2026-12-20T09:33:34.188Z"
 }

@@ -2,7 +2,7 @@
   "fullName": "#55Dominykas Grunkis",
   "sourceUrl": "https://basketball.eurobasket.com/player/Dominykas-Grunkis/712499",
   "height": "5'5'",
-  "currentTeam": "Lithuania",
+  "currentTeam": "Zalgiris II",
   "careerHistory": [
     {
       "year": "23-24",
@@ -26,19 +26,34 @@
     },
     {
       "year": "25-26",
+      "team": "Zalgiris",
+      "league": "LTU-1"
+    },
+    {
+      "year": "25-26",
       "team": "Zalgiris II",
       "league": "LTU-2"
     },
     {
-      "year": "25-26",
-      "team": "Zalgiris",
-      "league": "LTU-1"
+      "year": "26-27",
+      "team": "London L.",
+      "league": "Eurocup-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Zalgiris II",
+      "league": "LTU-2"
+    },
+    {
+      "year": "26-27",
+      "team": "London L.",
+      "league": "ENG-1"
     }
   ],
-  "_lastVerified": "2026-07-26T08:34:42.495Z",
+  "_lastVerified": "2026-12-20T10:57:09.227Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T08:34:42.495Z"
+  "cachedAt": "2026-12-20T10:57:09.227Z"
 }

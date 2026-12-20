@@ -1,0 +1,74 @@
+{
+  "fullName": "#24Igor Mintogo",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Igor-Mintogo/478038",
+  "height": "6'4'",
+  "currentTeam": "Rouen",
+  "careerHistory": [
+    {
+      "year": "20-21",
+      "team": "Mons-Hainaut",
+      "league": "BCL-1"
+    },
+    {
+      "year": "20-21",
+      "team": "Mons-Hainaut",
+      "league": "FEL-1"
+    },
+    {
+      "year": "20-21",
+      "team": "Mons-Hainaut",
+      "league": "BEL-1"
+    },
+    {
+      "year": "21-22",
+      "team": "Mons-Hainaut",
+      "league": "BCL-1"
+    },
+    {
+      "year": "21-22",
+      "team": "Mons-Hainaut",
+      "league": "FEL-1"
+    },
+    {
+      "year": "21-22",
+      "team": "Mons-Hainaut",
+      "league": "BEL-1"
+    },
+    {
+      "year": "21-22",
+      "team": "Mons-Hainaut",
+      "league": "BNXT-1"
+    },
+    {
+      "year": "22-23",
+      "team": "Mons-Hainaut",
+      "league": "BNXT-1"
+    },
+    {
+      "year": "23-24",
+      "team": "Hyeres-Toulon",
+      "league": "FRA-3"
+    },
+    {
+      "year": "24-25",
+      "team": "Orchies",
+      "league": "FRA-3"
+    },
+    {
+      "year": "25-26",
+      "team": "Orchies",
+      "league": "FRA-3"
+    },
+    {
+      "year": "26-27",
+      "team": "Rouen",
+      "league": "FRA-2"
+    }
+  ],
+  "_lastVerified": "2026-12-20T11:28:21.421Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T11:28:21.421Z"
+}

@@ -1,9 +1,9 @@
 {
   "fullName": "#22Nikola Rakocevic",
   "sourceUrl": "https://basketball.eurobasket.com/player/Nikola-Rakocevic/117864",
-  "height": "6'4'",
+  "height": "6'3'",
   "college": "College Majadahonda",
-  "currentTeam": "Benicarlo",
+  "currentTeam": "Badajoz",
   "careerHistory": [
     {
       "year": "10-11",
@@ -114,12 +114,17 @@
       "year": "25-26",
       "team": "Caja 87",
       "league": "ESP-3"
+    },
+    {
+      "year": "26-27",
+      "team": "Badajoz",
+      "league": "ESP-3"
     }
   ],
-  "_lastVerified": "2026-07-26T09:59:44.870Z",
+  "_lastVerified": "2026-12-20T11:56:12.480Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T09:59:44.870Z"
+  "cachedAt": "2026-12-20T11:56:12.480Z"
 }

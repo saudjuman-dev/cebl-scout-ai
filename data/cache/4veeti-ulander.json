@@ -1,0 +1,45 @@
+{
+  "fullName": "#4Veeti Ulander",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Veeti-Ulander/705993",
+  "height": "6'8'",
+  "college": "University Games European Championships European Championships U20 European Championships U16",
+  "currentTeam": "Honka",
+  "careerHistory": [
+    {
+      "year": "23-24",
+      "team": "Honka",
+      "league": "FIN-2"
+    },
+    {
+      "year": "24-25",
+      "team": "HBA-Marsky",
+      "league": "FIN-2"
+    },
+    {
+      "year": "25-26",
+      "team": "Honka",
+      "league": "FIN-1"
+    },
+    {
+      "year": "25-26",
+      "team": "Honka",
+      "league": "FIN-3"
+    },
+    {
+      "year": "26-27",
+      "team": "Honka 2",
+      "league": "FIN-3"
+    },
+    {
+      "year": "26-27",
+      "team": "Honka",
+      "league": "FIN-1"
+    }
+  ],
+  "_lastVerified": "2026-12-20T12:06:50.667Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T12:06:50.667Z"
+}

@@ -1,0 +1,50 @@
+{
+  "fullName": "#16Jonas Kaivos",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Jonas-Kaivos/639785",
+  "height": "6'5'",
+  "college": "University Games European Championships European Championships U20 European Championships U16",
+  "currentTeam": "Lahti",
+  "careerHistory": [
+    {
+      "year": "22-23",
+      "team": "HBA",
+      "league": "ANGT-1"
+    },
+    {
+      "year": "22-23",
+      "team": "HBA-Marsky",
+      "league": "FIN-2"
+    },
+    {
+      "year": "23-24",
+      "team": "HBA-Marsky",
+      "league": "FIN-2"
+    },
+    {
+      "year": "24-25",
+      "team": "HBA-Marsky",
+      "league": "FIN-2"
+    },
+    {
+      "year": "25-26",
+      "team": "Seagulls",
+      "league": "FIN-1"
+    },
+    {
+      "year": "25-26",
+      "team": "HBA-Marsky",
+      "league": "FIN-2"
+    },
+    {
+      "year": "26-27",
+      "team": "Lahti",
+      "league": "FIN-1"
+    }
+  ],
+  "_lastVerified": "2026-12-20T12:07:26.277Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T12:07:26.277Z"
+}

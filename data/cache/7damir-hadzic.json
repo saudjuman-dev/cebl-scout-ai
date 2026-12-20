@@ -17,12 +17,12 @@
     },
     {
       "year": "17-18",
-      "team": "UALR",
+      "team": "Little Rock",
       "league": "NCAA1"
     },
     {
       "year": "18-19",
-      "team": "UALR",
+      "team": "Little Rock",
       "league": "NCAA1"
     },
     {
@@ -79,12 +79,17 @@
       "year": "25-26",
       "team": "Paperdi CA",
       "league": "ITA-3"
+    },
+    {
+      "year": "26-27",
+      "team": "Caserta Pap.",
+      "league": "ITA-2"
     }
   ],
-  "_lastVerified": "2026-08-09T05:02:27.891Z",
+  "_lastVerified": "2026-12-20T11:39:57.643Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-08-09T05:02:27.891Z"
+  "cachedAt": "2026-12-20T11:39:57.643Z"
 }

@@ -1,0 +1,105 @@
+{
+  "fullName": "#4Evan Gilyard II",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Evan-Gilyard-II/420782",
+  "height": "5'11'",
+  "college": "College UMKC",
+  "currentTeam": "La Rochelle",
+  "careerHistory": [
+    {
+      "year": "17-18",
+      "team": "UTEP",
+      "league": "NCAA1"
+    },
+    {
+      "year": "18-19",
+      "team": "UTEP",
+      "league": "NCAA2"
+    },
+    {
+      "year": "18-19",
+      "team": "UTEP",
+      "league": "NCAA1"
+    },
+    {
+      "year": "19-20",
+      "team": "NM State",
+      "league": "NCAA1"
+    },
+    {
+      "year": "20-21",
+      "team": "NM State",
+      "league": "NCAA1"
+    },
+    {
+      "year": "21-22",
+      "team": "UMKC",
+      "league": "NCAA1"
+    },
+    {
+      "year": "2022",
+      "team": "Z*Panamaniacs",
+      "league": "TBT"
+    },
+    {
+      "year": "22-23",
+      "team": "Heat",
+      "league": "ASEAN-1"
+    },
+    {
+      "year": "22-23",
+      "team": "Nymburk",
+      "league": "CZE-1"
+    },
+    {
+      "year": "2023",
+      "team": "The Enchantment",
+      "league": "TBT"
+    },
+    {
+      "year": "23-24",
+      "team": "Windy City B.",
+      "league": "G League"
+    },
+    {
+      "year": "24-25",
+      "team": "Raptors 905",
+      "league": "G League"
+    },
+    {
+      "year": "2025",
+      "team": "Calgary",
+      "league": "CEBL"
+    },
+    {
+      "year": "2025",
+      "team": "NBAGL United",
+      "league": "IntCup-1"
+    },
+    {
+      "year": "25-26",
+      "team": "Memphis H.",
+      "league": "G League"
+    },
+    {
+      "year": "25-26",
+      "team": "Greensboro S.",
+      "league": "G League"
+    },
+    {
+      "year": "2026",
+      "team": "Calgary",
+      "league": "CEBL"
+    },
+    {
+      "year": "26-27",
+      "team": "La Rochelle",
+      "league": "FRA-2"
+    }
+  ],
+  "_lastVerified": "2026-12-20T11:31:22.437Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T11:31:22.437Z"
+}

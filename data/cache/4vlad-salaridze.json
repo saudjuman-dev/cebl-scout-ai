@@ -1,0 +1,55 @@
+{
+  "fullName": "#4Vlad Salaridze",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Vlad-Salaridze/594774",
+  "height": "6'7'",
+  "college": "College YSU",
+  "currentTeam": "Palmer BM",
+  "careerHistory": [
+    {
+      "year": "20-21",
+      "team": "E.Florida St.",
+      "league": "JUCO"
+    },
+    {
+      "year": "21-22",
+      "team": "E.Florida St.",
+      "league": "JUCO"
+    },
+    {
+      "year": "22-23",
+      "team": "UC Riverside",
+      "league": "NCAA1"
+    },
+    {
+      "year": "23-24",
+      "team": "UC Riverside",
+      "league": "NCAA1"
+    },
+    {
+      "year": "24-25",
+      "team": "UT Martin",
+      "league": "NCAA1"
+    },
+    {
+      "year": "24-25",
+      "team": "UT Martin",
+      "league": "NAIA"
+    },
+    {
+      "year": "25-26",
+      "team": "YSU",
+      "league": "NCAA1"
+    },
+    {
+      "year": "26-27",
+      "team": "Palmer BM",
+      "league": "ESP-2"
+    }
+  ],
+  "_lastVerified": "2026-12-20T11:44:27.636Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T11:44:27.636Z"
+}

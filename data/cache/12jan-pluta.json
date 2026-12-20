@@ -33,12 +33,22 @@
       "year": "25-26",
       "team": "Zak Koszalin",
       "league": "POL-3"
+    },
+    {
+      "year": "26-27",
+      "team": "Koszalin",
+      "league": "POL-3"
+    },
+    {
+      "year": "26-27",
+      "team": "Czarni",
+      "league": "POL-1"
     }
   ],
-  "_lastVerified": "2026-08-09T04:48:26.285Z",
+  "_lastVerified": "2026-12-20T10:43:46.761Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-08-09T04:48:26.285Z"
+  "cachedAt": "2026-12-20T10:43:46.761Z"
 }

@@ -3,7 +3,7 @@
   "sourceUrl": "https://basketball.eurobasket.com/player/Juho-Matti-Henttonen/242513",
   "height": "6'7'",
   "college": "University Games European Championships European Championships U20 European Championships U16",
-  "currentTeam": "Kufstein",
+  "currentTeam": "Bisons",
   "careerHistory": [
     {
       "year": "13-14",
@@ -79,12 +79,17 @@
       "year": "25-26",
       "team": "Towers",
       "league": "AUT-2"
+    },
+    {
+      "year": "26-27",
+      "team": "Bisons",
+      "league": "FIN-1"
     }
   ],
-  "_lastVerified": "2026-08-09T05:11:48.294Z",
+  "_lastVerified": "2026-12-20T12:08:32.638Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-08-09T05:11:48.294Z"
+  "cachedAt": "2026-12-20T12:08:32.638Z"
 }

@@ -1,0 +1,65 @@
+{
+  "fullName": "#20Jerome Palm",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Jerome-Palm/527250",
+  "height": "6'10'",
+  "college": "College UMKC",
+  "currentTeam": "Ovarense",
+  "careerHistory": [
+    {
+      "year": "19-20",
+      "team": "Gistel Oostende",
+      "league": "BEL-2"
+    },
+    {
+      "year": "20-21",
+      "team": "Daytona St.",
+      "league": "JUCO"
+    },
+    {
+      "year": "21-22",
+      "team": "Hillsborough",
+      "league": "JUCO"
+    },
+    {
+      "year": "22-23",
+      "team": "Valpo",
+      "league": "NAIA"
+    },
+    {
+      "year": "22-23",
+      "team": "Valpo",
+      "league": "NCAA1"
+    },
+    {
+      "year": "23-24",
+      "team": "Valpo",
+      "league": "NCAA1"
+    },
+    {
+      "year": "24-25",
+      "team": "Hawaii",
+      "league": "NCAA1"
+    },
+    {
+      "year": "24-25",
+      "team": "Hawaii",
+      "league": "NCAA2"
+    },
+    {
+      "year": "25-26",
+      "team": "UMKC",
+      "league": "NCAA1"
+    },
+    {
+      "year": "26-27",
+      "team": "Ovarense",
+      "league": "POR-1"
+    }
+  ],
+  "_lastVerified": "2026-12-20T11:06:37.700Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T11:06:37.700Z"
+}

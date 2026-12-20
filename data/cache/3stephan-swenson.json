@@ -3,7 +3,7 @@
   "sourceUrl": "https://basketball.eurobasket.com/player/Stephan-Swenson/558618",
   "height": "6'2'",
   "college": "College UCSB",
-  "currentTeam": "Sporting",
+  "currentTeam": "Oostende",
   "careerHistory": [
     {
       "year": "20-21",
@@ -42,19 +42,29 @@
     },
     {
       "year": "25-26",
-      "team": "Sporting",
+      "team": "Sporting CP",
       "league": "FEL-1"
     },
     {
       "year": "25-26",
-      "team": "Sporting",
+      "team": "Sporting CP",
       "league": "POR-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Oostende",
+      "league": "FEL-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Oostende",
+      "league": "BNXT-1"
     }
   ],
-  "_lastVerified": "2026-07-26T08:39:26.724Z",
+  "_lastVerified": "2026-12-20T11:12:47.088Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T08:39:26.724Z"
+  "cachedAt": "2026-12-20T11:12:47.088Z"
 }

@@ -1,0 +1,50 @@
+{
+  "fullName": "#15Musa Jallow",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Musa-Jallow/450328",
+  "height": "6'5'",
+  "college": "University Games European Championships European Championships U20 European Championships U16",
+  "currentTeam": "Honka",
+  "careerHistory": [
+    {
+      "year": "17-18",
+      "team": "Ohio St.",
+      "league": "NCAA1"
+    },
+    {
+      "year": "18-19",
+      "team": "Ohio St.",
+      "league": "NCAA1"
+    },
+    {
+      "year": "20-21",
+      "team": "Ohio St.",
+      "league": "NCAA1"
+    },
+    {
+      "year": "21-22",
+      "team": "Charlotte",
+      "league": "NCAA1"
+    },
+    {
+      "year": "25-26",
+      "team": "Starlites",
+      "league": "MLT-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Starlites",
+      "league": "MLT-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Honka",
+      "league": "FIN-1"
+    }
+  ],
+  "_lastVerified": "2026-12-20T12:06:57.895Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T12:06:57.895Z"
+}

@@ -1,0 +1,23 @@
+{
+  "fullName": "#16Stavros Gymnopoulos",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Stavros-Gymnopoulos/828354",
+  "currentTeam": "AEK",
+  "careerHistory": [
+    {
+      "year": "25-26",
+      "team": "KAOH",
+      "league": "GRE-5"
+    },
+    {
+      "year": "26-27",
+      "team": "AEK",
+      "league": "GRE-1"
+    }
+  ],
+  "_lastVerified": "2026-12-20T10:04:27.608Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T10:04:27.608Z"
+}

@@ -3,7 +3,7 @@
   "sourceUrl": "https://basketball.eurobasket.com/player/Lior-Carreira/334176",
   "height": "6'5'",
   "college": "University Games European Championships World Championships U21 European Championships U18 European Championships U16 Youth Olympic Games",
-  "currentTeam": "H.Holon",
+  "currentTeam": "M.Ramat Gan",
   "careerHistory": [
     {
       "year": "14-15",
@@ -79,12 +79,17 @@
       "year": "25-26",
       "team": "Hapoel Holon",
       "league": "ISR-1"
+    },
+    {
+      "year": "26-27",
+      "team": "M.Ramat Gan",
+      "league": "ISR-1"
     }
   ],
-  "_lastVerified": "2026-08-09T04:46:35.232Z",
+  "_lastVerified": "2026-12-20T10:33:40.918Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-08-09T04:46:35.232Z"
+  "cachedAt": "2026-12-20T10:33:40.918Z"
 }

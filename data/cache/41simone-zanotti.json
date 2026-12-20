@@ -99,12 +99,17 @@
       "year": "25-26",
       "team": "Giorgio Tesi PT",
       "league": "ITA-2"
+    },
+    {
+      "year": "26-27",
+      "team": "Pistoia",
+      "league": "ITA-2"
     }
   ],
-  "_lastVerified": "2026-08-09T05:03:35.947Z",
+  "_lastVerified": "2026-12-20T11:34:21.035Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-08-09T05:03:35.947Z"
+  "cachedAt": "2026-12-20T11:34:21.035Z"
 }

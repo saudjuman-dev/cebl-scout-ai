@@ -83,12 +83,27 @@
       "year": "25-26",
       "team": "Dziki",
       "league": "ENBL-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Dziki",
+      "league": "BCL-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Dziki",
+      "league": "POL-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Dziki",
+      "league": "FEL-1"
     }
   ],
-  "_lastVerified": "2026-08-09T04:48:30.948Z",
+  "_lastVerified": "2026-12-20T10:45:33.217Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-08-09T04:48:30.948Z"
+  "cachedAt": "2026-12-20T10:45:33.217Z"
 }

@@ -2,7 +2,7 @@
   "fullName": "#29Antonios Karagiannidis",
   "sourceUrl": "https://basketball.eurobasket.com/player/Antonios-Karagiannidis/578997",
   "height": "6'9'",
-  "currentTeam": "Promitheas",
+  "currentTeam": "Olympiacos",
   "careerHistory": [
     {
       "year": "19-20",
@@ -48,12 +48,17 @@
       "year": "25-26",
       "team": "Promitheas",
       "league": "GRE-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Olympiacos",
+      "league": "GRE-1"
     }
   ],
-  "_lastVerified": "2026-07-26T07:51:15.391Z",
+  "_lastVerified": "2026-12-20T09:53:45.527Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T07:51:15.391Z"
+  "cachedAt": "2026-12-20T09:53:45.527Z"
 }

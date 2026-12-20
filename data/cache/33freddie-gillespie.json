@@ -2,8 +2,8 @@
   "fullName": "#33Freddie Gillespie",
   "sourceUrl": "https://basketball.eurobasket.com/player/Freddie-Gillespie/387617",
   "height": "6'9'",
-  "college": "College Baylor",
-  "currentTeam": "Galatasaray",
+  "college": "University Games European Championships World Championships U21 European Championships U18 European Championships U16 Youth Olympic Games",
+  "currentTeam": "I.Ness Ziona",
   "careerHistory": [
     {
       "year": "15-16",
@@ -119,12 +119,17 @@
       "year": "25-26",
       "team": "Galatasaray",
       "league": "TUR-1"
+    },
+    {
+      "year": "26-27",
+      "team": "I.Ness Ziona",
+      "league": "ISR-1"
     }
   ],
-  "_lastVerified": "2026-07-26T08:07:01.479Z",
+  "_lastVerified": "2026-12-20T10:32:35.569Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T08:07:01.479Z"
+  "cachedAt": "2026-12-20T10:32:35.569Z"
 }

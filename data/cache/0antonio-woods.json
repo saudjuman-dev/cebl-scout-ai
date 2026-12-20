@@ -74,12 +74,22 @@
       "year": "25-26",
       "team": "Ovarense",
       "league": "POR-1"
+    },
+    {
+      "year": "2026",
+      "team": "Santos",
+      "league": "MEX-2"
+    },
+    {
+      "year": "26-27",
+      "team": "Ovarense",
+      "league": "POR-1"
     }
   ],
-  "_lastVerified": "2026-07-26T08:36:01.961Z",
+  "_lastVerified": "2026-12-20T11:06:40.443Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T08:36:01.961Z"
+  "cachedAt": "2026-12-20T11:06:40.443Z"
 }

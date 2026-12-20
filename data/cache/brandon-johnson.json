@@ -3,7 +3,7 @@
   "sourceUrl": "https://basketball.eurobasket.com/player/Brandon-Johnson/593946",
   "height": "6'8'",
   "college": "University Games European Championships Olympic Games World Cup U17 European Championships U16 Brandon JohnsonBasketball Player ProfileHeight203cm",
-  "currentTeam": "H.Gilboa Galil",
+  "currentTeam": "Scafati",
   "careerHistory": [
     {
       "year": "20-21",
@@ -32,19 +32,24 @@
     },
     {
       "year": "25-26",
+      "team": "H.HaEmek",
+      "league": "ISR-1"
+    },
+    {
+      "year": "25-26",
       "team": "ZTE KK",
       "league": "HUN-1"
     },
     {
-      "year": "25-26",
-      "team": "H.Gilboa Galil",
-      "league": "ISR-1"
+      "year": "26-27",
+      "team": "Scafati",
+      "league": "ITA-1"
     }
   ],
-  "_lastVerified": "2026-08-02T06:20:38.258Z",
+  "_lastVerified": "2026-12-20T09:36:23.661Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-08-02T06:20:38.258Z"
+  "cachedAt": "2026-12-20T09:36:23.661Z"
 }

@@ -1,0 +1,35 @@
+{
+  "fullName": "#3Julius Messer",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Julius-Messer/749333",
+  "height": "6'7'",
+  "college": "University Games European Championships Olympic Games European Championships U16",
+  "currentTeam": "Frankfurt Jrs",
+  "careerHistory": [
+    {
+      "year": "24-25",
+      "team": "Frankfurt Jrs",
+      "league": "GER-3"
+    },
+    {
+      "year": "24-25",
+      "team": "Frankfurt",
+      "league": "GER-8"
+    },
+    {
+      "year": "25-26",
+      "team": "Frankfurt Jrs",
+      "league": "GER-3"
+    },
+    {
+      "year": "25-26",
+      "team": "Frankfurt",
+      "league": "GER-8"
+    }
+  ],
+  "_lastVerified": "2026-12-20T09:16:39.547Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T09:16:39.547Z"
+}

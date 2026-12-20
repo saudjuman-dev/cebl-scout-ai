@@ -1,12 +1,12 @@
 {
-  "fullName": "#-Jassel Perez",
+  "fullName": "Jassel Perez",
   "sourceUrl": "https://basketball.eurobasket.com/player/Jassel-Perez/585446",
   "height": "6'5'",
-  "currentTeam": "Bayamon",
+  "currentTeam": "Girona",
   "careerHistory": [
     {
       "year": "2021",
-      "team": "Million",
+      "team": "El Million",
       "league": "DOM-4"
     },
     {
@@ -76,19 +76,29 @@
     },
     {
       "year": "25-26",
-      "team": "Granada",
+      "team": "Coviran Granada",
       "league": "ESP-1"
     },
     {
       "year": "2026",
       "team": "Bayamon",
       "league": "PUR-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Girona",
+      "league": "ESP-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Girona",
+      "league": "FEL-1"
     }
   ],
-  "_lastVerified": "2026-07-26T07:31:37.999Z",
+  "_lastVerified": "2026-12-20T09:40:58.250Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T07:31:37.999Z"
+  "cachedAt": "2026-12-20T09:40:58.250Z"
 }

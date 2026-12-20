@@ -1,0 +1,35 @@
+{
+  "fullName": "#5David Pisic",
+  "sourceUrl": "https://basketball.eurobasket.com/player/David-Pisic/588487",
+  "height": "6'7'",
+  "college": "University Games European Championships Olympic Games European Championships U16",
+  "currentTeam": "Bochum",
+  "careerHistory": [
+    {
+      "year": "23-24",
+      "team": "Speyer",
+      "league": "GER-3"
+    },
+    {
+      "year": "24-25",
+      "team": "Wuerzburg Ak.",
+      "league": "GER-3"
+    },
+    {
+      "year": "25-26",
+      "team": "Wuerzburg Ak.",
+      "league": "GER-3"
+    },
+    {
+      "year": "26-27",
+      "team": "Bochum",
+      "league": "GER-2"
+    }
+  ],
+  "_lastVerified": "2026-12-20T11:21:43.840Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T11:21:43.840Z"
+}

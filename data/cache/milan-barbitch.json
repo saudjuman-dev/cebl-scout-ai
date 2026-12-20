@@ -1,8 +1,9 @@
 {
-  "fullName": "MILAN BARBITCH",
+  "fullName": "Milan Barbitch",
   "sourceUrl": "https://basketball.eurobasket.com/player/Milan-Barbitch/400580",
   "height": "6'6'",
-  "currentTeam": "Kolossos",
+  "college": "University Games European Championships Olympic Games World Cup U17 European Championships U16 Milan BarbitchBasketball Player ProfileHeight197cm",
+  "currentTeam": "Verona",
   "careerHistory": [
     {
       "year": "16-17",
@@ -16,7 +17,7 @@
     },
     {
       "year": "17-18",
-      "team": "CFBB Paris",
+      "team": "CFBB Paris U18",
       "league": "ANGT-1"
     },
     {
@@ -61,14 +62,19 @@
     },
     {
       "year": "25-26",
-      "team": "Arka",
+      "team": "Arka Gdynia",
       "league": "POL-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Verona",
+      "league": "ITA-1"
     }
   ],
-  "_lastVerified": "2026-06-07T07:44:48.956Z",
+  "_lastVerified": "2026-12-20T10:00:50.558Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-06-07T07:44:48.956Z"
+  "cachedAt": "2026-12-20T10:00:50.558Z"
 }

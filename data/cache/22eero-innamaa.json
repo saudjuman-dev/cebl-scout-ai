@@ -84,12 +84,22 @@
       "year": "25-26",
       "team": "Vilpas",
       "league": "FIN-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Vilpas",
+      "league": "BCL-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Vilpas",
+      "league": "FIN-1"
     }
   ],
-  "_lastVerified": "2026-07-26T10:21:55.381Z",
+  "_lastVerified": "2026-12-20T12:09:05.774Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T10:21:55.381Z"
+  "cachedAt": "2026-12-20T12:09:05.774Z"
 }

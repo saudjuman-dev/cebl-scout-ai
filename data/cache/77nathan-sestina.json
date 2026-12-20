@@ -2,8 +2,8 @@
   "fullName": "#77Nathan Sestina",
   "sourceUrl": "https://basketball.eurobasket.com/player/Nathan-Sestina/369248",
   "height": "6'9'",
-  "college": "University Games European Championships Olympic Games World Cup U17 European Championships U16",
-  "currentTeam": "Milano",
+  "college": "College Kentucky",
+  "currentTeam": "ASVEL",
   "careerHistory": [
     {
       "year": "15-16",
@@ -107,19 +107,29 @@
     },
     {
       "year": "25-26",
-      "team": "Milano",
+      "team": "AX Armani MI",
       "league": "EUROL-1"
     },
     {
       "year": "25-26",
-      "team": "Valencia",
+      "team": "Valencia Basket",
+      "league": "EUROL-1"
+    },
+    {
+      "year": "26-27",
+      "team": "ASVEL",
+      "league": "FRA-1"
+    },
+    {
+      "year": "26-27",
+      "team": "ASVEL",
       "league": "EUROL-1"
     }
   ],
-  "_lastVerified": "2026-07-26T06:57:20.281Z",
+  "_lastVerified": "2026-12-20T09:24:30.450Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T06:57:20.281Z"
+  "cachedAt": "2026-12-20T09:24:30.450Z"
 }

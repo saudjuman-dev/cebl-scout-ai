@@ -1,0 +1,30 @@
+{
+  "fullName": "#14Maxim Filonenko",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Maxim-Filonenko/705284",
+  "height": "6'9'",
+  "college": "University Games European Championships World Championships U21 European Championships U18 European Championships U16 Youth Olympic Games",
+  "currentTeam": "Kiryat Ata",
+  "careerHistory": [
+    {
+      "year": "24-25",
+      "team": "E.Mac.Netanya",
+      "league": "ISR-1"
+    },
+    {
+      "year": "25-26",
+      "team": "E.Mac.Netanya",
+      "league": "ISR-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Kiryat Ata",
+      "league": "ISR-1"
+    }
+  ],
+  "_lastVerified": "2026-12-20T10:35:48.338Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T10:35:48.338Z"
+}

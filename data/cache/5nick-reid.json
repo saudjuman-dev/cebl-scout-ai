@@ -39,12 +39,17 @@
       "year": "25-26",
       "team": "Albacete",
       "league": "ESP-3"
+    },
+    {
+      "year": "26-27",
+      "team": "Albacete",
+      "league": "ESP-2"
     }
   ],
-  "_lastVerified": "2026-08-09T05:04:12.411Z",
+  "_lastVerified": "2026-12-20T11:47:48.534Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-08-09T05:04:12.411Z"
+  "cachedAt": "2026-12-20T11:47:48.534Z"
 }

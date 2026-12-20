@@ -2,8 +2,8 @@
   "fullName": "#10Judah Mintz",
   "sourceUrl": "https://basketball.eurobasket.com/player/Judah-Mintz/501324",
   "height": "6'3'",
-  "college": "College Syracuse",
-  "currentTeam": "Manisa",
+  "college": "University Games European Championships Olympic Games European Championships U16",
+  "currentTeam": "Frankfurt",
   "careerHistory": [
     {
       "year": "22-23",
@@ -39,12 +39,27 @@
       "year": "25-26",
       "team": "Manisa",
       "league": "TUR-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Frankfurt",
+      "league": "GER-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Frankfurt",
+      "league": "GER-20"
+    },
+    {
+      "year": "26-27",
+      "team": "Frankfurt",
+      "league": "Eurocup-1"
     }
   ],
-  "_lastVerified": "2026-07-26T08:08:02.239Z",
+  "_lastVerified": "2026-12-20T10:25:02.451Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T08:08:02.239Z"
+  "cachedAt": "2026-12-20T10:25:02.451Z"
 }

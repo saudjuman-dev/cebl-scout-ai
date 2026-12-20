@@ -1,8 +1,9 @@
 {
-  "fullName": "ANGEL DELGADO",
+  "fullName": "Angel Delgado",
   "sourceUrl": "https://basketball.eurobasket.com/player/Angel-Delgado/226298",
   "height": "6'11'",
-  "currentTeam": "Trabzonspor",
+  "college": "College Seton Hall",
+  "currentTeam": "Lleida",
   "careerHistory": [
     {
       "year": "14-15",
@@ -98,12 +99,17 @@
       "year": "25-26",
       "team": "Trabzonspor",
       "league": "TUR-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Lleida",
+      "league": "ESP-1"
     }
   ],
-  "_lastVerified": "2026-05-31T07:59:02.842Z",
+  "_lastVerified": "2026-12-20T10:28:15.778Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-05-31T07:59:02.842Z"
+  "cachedAt": "2026-12-20T10:28:15.778Z"
 }

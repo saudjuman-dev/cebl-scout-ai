@@ -3,7 +3,7 @@
   "sourceUrl": "https://basketball.eurobasket.com/player/Harrison-Cleary/404721",
   "height": "6'1'",
   "college": "College UMC",
-  "currentTeam": "Neptunas",
+  "currentTeam": "Rapid",
   "careerHistory": [
     {
       "year": "16-17",
@@ -88,18 +88,23 @@
     {
       "year": "25-26",
       "team": "Neptunas",
-      "league": "LTU-1"
+      "league": "Eurocup-1"
     },
     {
       "year": "25-26",
       "team": "Neptunas",
-      "league": "Eurocup-1"
+      "league": "LTU-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Rapid",
+      "league": "ROM-1"
     }
   ],
-  "_lastVerified": "2026-07-26T08:29:10.682Z",
+  "_lastVerified": "2026-12-20T11:00:05.637Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T08:29:10.682Z"
+  "cachedAt": "2026-12-20T11:00:05.637Z"
 }

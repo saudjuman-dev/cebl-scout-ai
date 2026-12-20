@@ -157,18 +157,28 @@
     {
       "year": "25-26",
       "team": "Besiktas",
-      "league": "TUR-1"
+      "league": "Eurocup-1"
     },
     {
       "year": "25-26",
       "team": "Besiktas",
-      "league": "Eurocup-1"
+      "league": "TUR-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Besiktas",
+      "league": "TUR-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Besiktas",
+      "league": "EUROL-1"
     }
   ],
-  "_lastVerified": "2026-07-26T08:01:30.028Z",
+  "_lastVerified": "2026-12-20T10:16:07.382Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T08:01:30.028Z"
+  "cachedAt": "2026-12-20T10:16:07.382Z"
 }

@@ -1,9 +1,9 @@
 {
-  "fullName": "MALEECK HARDEN-HAYES",
+  "fullName": "Maleeck Harden-Hayes",
   "sourceUrl": "https://basketball.eurobasket.com/player/Maleeck-Harden-Hayes/522174",
   "height": "6'7'",
-  "college": "University of North Carolina Wilmington",
-  "currentTeam": "Sporting",
+  "college": "College UNCW",
+  "currentTeam": "Noblesville B.",
   "careerHistory": [
     {
       "year": "19-20",
@@ -52,19 +52,24 @@
     },
     {
       "year": "25-26",
-      "team": "Sporting",
+      "team": "Sporting CP",
       "league": "FEL-1"
     },
     {
       "year": "25-26",
-      "team": "Sporting",
+      "team": "Sporting CP",
       "league": "POR-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Noblesville B.",
+      "league": "G League"
     }
   ],
-  "_lastVerified": "2026-05-31T08:27:55.054Z",
+  "_lastVerified": "2026-12-20T11:12:52.210Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-05-31T08:27:55.054Z"
+  "cachedAt": "2026-12-20T11:12:52.210Z"
 }

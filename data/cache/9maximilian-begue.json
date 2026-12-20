@@ -1,7 +1,7 @@
 {
   "fullName": "#9Maximilian Begue",
   "sourceUrl": "https://basketball.eurobasket.com/player/Maximilian-Begue/387104",
-  "height": "6'4'",
+  "height": "6'5'",
   "college": "University Games European Championships Olympic Games European Championships U16",
   "currentTeam": "Koeln",
   "careerHistory": [
@@ -27,7 +27,7 @@
     },
     {
       "year": "18-19",
-      "team": "Frankfurt",
+      "team": "Frankfurt E.",
       "league": "GER-5"
     },
     {
@@ -37,7 +37,7 @@
     },
     {
       "year": "19-20",
-      "team": "Frankfurt",
+      "team": "Frankfurt E.",
       "league": "GER-5"
     },
     {
@@ -89,12 +89,17 @@
       "year": "25-26",
       "team": "Koeln",
       "league": "GER-2"
+    },
+    {
+      "year": "26-27",
+      "team": "Koeln",
+      "league": "GER-2"
     }
   ],
-  "_lastVerified": "2026-07-26T08:55:00.186Z",
+  "_lastVerified": "2026-12-20T11:20:08.385Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T08:55:00.186Z"
+  "cachedAt": "2026-12-20T11:20:08.385Z"
 }

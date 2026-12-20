@@ -2,7 +2,7 @@
   "fullName": "#25Junior Ouattara",
   "sourceUrl": "https://basketball.eurobasket.com/player/Junior-Ouattara/448571",
   "height": "6'3'",
-  "currentTeam": "Angers",
+  "currentTeam": "Quimper",
   "careerHistory": [
     {
       "year": "17-18",
@@ -58,12 +58,17 @@
       "year": "25-26",
       "team": "Angers",
       "league": "FRA-3"
+    },
+    {
+      "year": "26-27",
+      "team": "Quimper",
+      "league": "FRA-2"
     }
   ],
-  "_lastVerified": "2026-08-09T05:00:34.852Z",
+  "_lastVerified": "2026-12-20T11:26:16.030Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-08-09T05:00:34.852Z"
+  "cachedAt": "2026-12-20T11:26:16.030Z"
 }

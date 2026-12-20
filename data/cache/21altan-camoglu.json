@@ -1,7 +1,8 @@
 {
   "fullName": "#21Altan Camoglu",
   "sourceUrl": "https://basketball.eurobasket.com/player/Altan-Camoglu/632067",
-  "currentTeam": "Manisa",
+  "height": "6'7'",
+  "currentTeam": "Korfez",
   "careerHistory": [
     {
       "year": "21-22",
@@ -37,12 +38,27 @@
       "year": "25-26",
       "team": "Manisa",
       "league": "TUR-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Korfez",
+      "league": "BCL-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Korfez",
+      "league": "FEL-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Korfez",
+      "league": "TUR-1"
     }
   ],
-  "_lastVerified": "2026-07-26T08:08:20.515Z",
+  "_lastVerified": "2026-12-20T10:24:52.602Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T08:08:20.515Z"
+  "cachedAt": "2026-12-20T10:24:52.602Z"
 }

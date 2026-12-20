@@ -1,9 +1,9 @@
 {
   "fullName": "#11Cosimo Costi",
   "sourceUrl": "https://basketball.eurobasket.com/player/Cosimo-Costi/408245",
-  "height": "6'8'",
+  "height": "6'9'",
   "college": "University Games European Championships Olympic Games World Cup U17 European Championships U16",
-  "currentTeam": "Avellino",
+  "currentTeam": "Cividale",
   "careerHistory": [
     {
       "year": "16-17",
@@ -52,19 +52,24 @@
     },
     {
       "year": "25-26",
-      "team": "Avellino",
+      "team": "Del.Fes AV",
       "league": "ITA-2"
     },
     {
       "year": "25-26",
       "team": "Cividale",
       "league": "ITA-2"
+    },
+    {
+      "year": "26-27",
+      "team": "Cividale",
+      "league": "ITA-2"
     }
   ],
-  "_lastVerified": "2026-07-26T09:32:32.722Z",
+  "_lastVerified": "2026-12-20T11:36:11.662Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T09:32:32.722Z"
+  "cachedAt": "2026-12-20T11:36:11.662Z"
 }

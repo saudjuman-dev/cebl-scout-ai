@@ -1,7 +1,7 @@
 {
   "fullName": "#1KeShawn Curry",
   "sourceUrl": "https://basketball.eurobasket.com/player/KeShawn-Curry/474304",
-  "height": "6'5'",
+  "height": "6'4'",
   "college": "University Games European Championships Olympic Games World Cup U17 European Championships U16",
   "currentTeam": "Mestre",
   "careerHistory": [
@@ -59,12 +59,17 @@
       "year": "25-26",
       "team": "Gemini Mestre",
       "league": "ITA-2"
+    },
+    {
+      "year": "26-27",
+      "team": "Mestre",
+      "league": "ITA-2"
     }
   ],
-  "_lastVerified": "2026-08-09T05:03:06.924Z",
+  "_lastVerified": "2026-12-20T11:37:20.900Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-08-09T05:03:06.924Z"
+  "cachedAt": "2026-12-20T11:37:20.900Z"
 }

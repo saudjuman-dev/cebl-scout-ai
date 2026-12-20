@@ -123,12 +123,17 @@
       "year": "25-26",
       "team": "P.Cukier Start",
       "league": "POL-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Start",
+      "league": "POL-1"
     }
   ],
-  "_lastVerified": "2026-08-09T04:50:26.396Z",
+  "_lastVerified": "2026-12-20T10:41:36.573Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-08-09T04:50:26.396Z"
+  "cachedAt": "2026-12-20T10:41:36.573Z"
 }

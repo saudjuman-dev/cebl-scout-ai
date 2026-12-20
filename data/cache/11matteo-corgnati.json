@@ -1,0 +1,40 @@
+{
+  "fullName": "#11Matteo Corgnati",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Matteo-Corgnati/606139",
+  "height": "6'3'",
+  "college": "University Games European Championships Olympic Games World Cup U17 European Championships U16",
+  "currentTeam": "Torino",
+  "careerHistory": [
+    {
+      "year": "22-23",
+      "team": "Langhe Roero",
+      "league": "ITA-3"
+    },
+    {
+      "year": "23-24",
+      "team": "Montecatini",
+      "league": "ITA-3"
+    },
+    {
+      "year": "24-25",
+      "team": "Omegna",
+      "league": "ITA-3"
+    },
+    {
+      "year": "25-26",
+      "team": "Elachem VG",
+      "league": "ITA-3"
+    },
+    {
+      "year": "26-27",
+      "team": "Torino",
+      "league": "ITA-2"
+    }
+  ],
+  "_lastVerified": "2026-12-20T11:35:12.192Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T11:35:12.192Z"
+}

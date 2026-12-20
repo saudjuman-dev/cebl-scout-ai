@@ -1,0 +1,40 @@
+{
+  "fullName": "#77Harold Santacruz",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Harold-Santacruz/655536",
+  "height": "6'10'",
+  "college": "College Lakehead",
+  "currentTeam": "SBA",
+  "careerHistory": [
+    {
+      "year": "21-22",
+      "team": "Real Madrid",
+      "league": "ANGT-1"
+    },
+    {
+      "year": "23-24",
+      "team": "Lakehead",
+      "league": "USPO"
+    },
+    {
+      "year": "24-25",
+      "team": "Lakehead",
+      "league": "USPO"
+    },
+    {
+      "year": "25-26",
+      "team": "Lakehead",
+      "league": "USPO"
+    },
+    {
+      "year": "26-27",
+      "team": "SBA",
+      "league": "ESP-3"
+    }
+  ],
+  "_lastVerified": "2026-12-20T11:54:58.255Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T11:54:58.255Z"
+}

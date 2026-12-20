@@ -3,7 +3,7 @@
   "sourceUrl": "https://basketball.eurobasket.com/player/Matas-Macijauskas/484511",
   "height": "6'11'",
   "college": "University National Team",
-  "currentTeam": "Neptunas",
+  "currentTeam": "P.Olimpas",
   "careerHistory": [
     {
       "year": "18-19",
@@ -52,7 +52,7 @@
     },
     {
       "year": "23-24",
-      "team": "Atletas",
+      "team": "Atletas Kaunas",
       "league": "LTU-2"
     },
     {
@@ -77,8 +77,8 @@
     },
     {
       "year": "25-26",
-      "team": "Neptunas-Akv.",
-      "league": "LTU-2"
+      "team": "Neptunas",
+      "league": "Eurocup-1"
     },
     {
       "year": "25-26",
@@ -87,14 +87,19 @@
     },
     {
       "year": "25-26",
-      "team": "Neptunas",
-      "league": "Eurocup-1"
+      "team": "Neptunas-Akv.",
+      "league": "LTU-2"
+    },
+    {
+      "year": "26-27",
+      "team": "P.Olimpas",
+      "league": "LTU-2"
     }
   ],
-  "_lastVerified": "2026-07-26T08:29:29.192Z",
+  "_lastVerified": "2026-12-20T11:00:24.942Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T08:29:29.192Z"
+  "cachedAt": "2026-12-20T11:00:24.942Z"
 }

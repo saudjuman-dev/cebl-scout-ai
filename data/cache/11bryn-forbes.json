@@ -87,24 +87,24 @@
     },
     {
       "year": "25-26",
-      "team": "Valcea",
-      "league": "ROM-1"
+      "team": "Aris Midea",
+      "league": "Eurocup-1"
     },
     {
       "year": "25-26",
-      "team": "Aris",
+      "team": "Aris Midea",
       "league": "GRE-1"
     },
     {
       "year": "25-26",
-      "team": "Aris",
-      "league": "Eurocup-1"
+      "team": "Valcea",
+      "league": "ROM-1"
     }
   ],
-  "_lastVerified": "2026-07-26T07:42:44.016Z",
+  "_lastVerified": "2026-12-20T09:56:33.426Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T07:42:44.016Z"
+  "cachedAt": "2026-12-20T09:56:33.426Z"
 }

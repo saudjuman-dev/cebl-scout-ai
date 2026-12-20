@@ -79,12 +79,17 @@
       "year": "25-26",
       "team": "Coruna",
       "league": "ESP-2"
+    },
+    {
+      "year": "26-27",
+      "team": "Coruna",
+      "league": "ESP-1"
     }
   ],
-  "_lastVerified": "2026-08-09T04:38:18.846Z",
+  "_lastVerified": "2026-12-20T09:44:09.558Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-08-09T04:38:18.846Z"
+  "cachedAt": "2026-12-20T09:44:09.558Z"
 }

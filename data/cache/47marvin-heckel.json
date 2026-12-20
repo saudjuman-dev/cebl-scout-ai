@@ -3,7 +3,7 @@
   "sourceUrl": "https://basketball.eurobasket.com/player/Marvin-Heckel/297122",
   "height": "6'3'",
   "college": "University Games European Championships Olympic Games European Championships U16",
-  "currentTeam": "Tuebingen",
+  "currentTeam": "Ulm",
   "careerHistory": [
     {
       "year": "15-16",
@@ -59,12 +59,27 @@
       "year": "24-25",
       "team": "Tuebingen",
       "league": "GER-2"
+    },
+    {
+      "year": "26-27",
+      "team": "Ulm",
+      "league": "GER-20"
+    },
+    {
+      "year": "26-27",
+      "team": "Ulm",
+      "league": "GER-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Ulm",
+      "league": "Eurocup-1"
     }
   ],
-  "_lastVerified": "2026-07-26T08:56:37.228Z",
+  "_lastVerified": "2026-12-20T09:19:17.044Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T08:56:37.228Z"
+  "cachedAt": "2026-12-20T09:19:17.044Z"
 }

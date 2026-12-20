@@ -4,7 +4,7 @@
   "birthCity": "Italy from Ivorian parents Outlook",
   "height": "6'7'",
   "college": "University Games European Championships Olympic Games World Cup U17 European Championships U16 Joseph MobioBasketball Player ProfileHeight199cm",
-  "currentTeam": "Brescia",
+  "currentTeam": "Udine",
   "careerHistory": [
     {
       "year": "15-16",
@@ -23,12 +23,12 @@
     },
     {
       "year": "18-19",
-      "team": "Benfapp Capo",
+      "team": "Capo ORL",
       "league": "ITA-2"
     },
     {
       "year": "19-20",
-      "team": "Orlandina Capo",
+      "team": "Orlandina",
       "league": "ITA-2"
     },
     {
@@ -64,18 +64,23 @@
     {
       "year": "25-26",
       "team": "Brescia",
-      "league": "ITA-20"
+      "league": "ITA-1"
     },
     {
       "year": "25-26",
       "team": "Brescia",
+      "league": "ITA-20"
+    },
+    {
+      "year": "26-27",
+      "team": "Udine",
       "league": "ITA-1"
     }
   ],
-  "_lastVerified": "2026-07-26T07:02:08.526Z",
+  "_lastVerified": "2026-12-20T09:34:13.505Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T07:02:08.526Z"
+  "cachedAt": "2026-12-20T09:34:13.505Z"
 }

@@ -1,0 +1,65 @@
+{
+  "fullName": "#3Tre Beard",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Tre-Beard/555499",
+  "height": "5'10'",
+  "college": "University Games European Championships Olympic Games European Championships U16",
+  "currentTeam": "ETB Miners",
+  "careerHistory": [
+    {
+      "year": "20-21",
+      "team": "Shawnee St.",
+      "league": "NAIA"
+    },
+    {
+      "year": "21-22",
+      "team": "Shawnee St.",
+      "league": "NAIA"
+    },
+    {
+      "year": "22-23",
+      "team": "Shawnee St.",
+      "league": "NAIA"
+    },
+    {
+      "year": "22-23",
+      "team": "Shawnee St.",
+      "league": "NCAA2"
+    },
+    {
+      "year": "23-24",
+      "team": "Shawnee St.",
+      "league": "NCAA1"
+    },
+    {
+      "year": "23-24",
+      "team": "Shawnee St.",
+      "league": "NAIA"
+    },
+    {
+      "year": "24-25",
+      "team": "Shawnee St.",
+      "league": "NCAA1"
+    },
+    {
+      "year": "24-25",
+      "team": "Shawnee St.",
+      "league": "NAIA"
+    },
+    {
+      "year": "25-26",
+      "team": "CSU",
+      "league": "NCAA1"
+    },
+    {
+      "year": "26-27",
+      "team": "ETB Miners",
+      "league": "GER-2"
+    }
+  ],
+  "_lastVerified": "2026-12-20T11:21:03.156Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T11:21:03.156Z"
+}

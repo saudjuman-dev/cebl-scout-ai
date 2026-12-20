@@ -58,18 +58,28 @@
     {
       "year": "25-26",
       "team": "Goettingen",
-      "league": "GER-20"
+      "league": "GER-2"
     },
     {
       "year": "25-26",
       "team": "Goettingen",
+      "league": "GER-20"
+    },
+    {
+      "year": "26-27",
+      "team": "Goettingen",
+      "league": "GER-20"
+    },
+    {
+      "year": "26-27",
+      "team": "Goettingen",
       "league": "GER-2"
     }
   ],
-  "_lastVerified": "2026-07-26T08:50:40.504Z",
+  "_lastVerified": "2026-12-20T11:16:33.033Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T08:50:40.504Z"
+  "cachedAt": "2026-12-20T11:16:33.033Z"
 }

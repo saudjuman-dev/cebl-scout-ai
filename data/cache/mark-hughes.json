@@ -3,7 +3,7 @@
   "sourceUrl": "https://basketball.eurobasket.com/player/Mark-Hughes/371756",
   "height": "6'5'",
   "college": "College Wright St",
-  "currentTeam": "Girona",
+  "currentTeam": "Lleida",
   "careerHistory": [
     {
       "year": "15-16",
@@ -74,12 +74,17 @@
       "year": "25-26",
       "team": "Girona",
       "league": "ESP-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Lleida",
+      "league": "ESP-1"
     }
   ],
-  "_lastVerified": "2026-07-26T07:26:18.378Z",
+  "_lastVerified": "2026-12-20T09:45:24.326Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T07:26:18.378Z"
+  "cachedAt": "2026-12-20T09:45:24.326Z"
 }

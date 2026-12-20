@@ -83,12 +83,17 @@
       "year": "25-26",
       "team": "Sol Girones",
       "league": "ESP-3"
+    },
+    {
+      "year": "26-27",
+      "team": "Sol Girones",
+      "league": "ESP-3"
     }
   ],
-  "_lastVerified": "2026-07-26T09:58:28.691Z",
+  "_lastVerified": "2026-12-20T12:02:19.756Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T09:58:28.691Z"
+  "cachedAt": "2026-12-20T12:02:19.756Z"
 }

@@ -2,7 +2,8 @@
   "fullName": "Yordan Minchev",
   "sourceUrl": "https://basketball.eurobasket.com/player/Yordan-Minchev/300791",
   "height": "6'9'",
-  "currentTeam": "Chemnitz",
+  "college": "University Games European Championships Olympic Games World Cup U17 European Championships U16 Yordan MinchevBasketball Player ProfileHeight205cm",
+  "currentTeam": "Udine",
   "careerHistory": [
     {
       "year": "14-15",
@@ -137,7 +138,7 @@
     {
       "year": "25-26",
       "team": "Chemnitz",
-      "league": "GER-20"
+      "league": "Eurocup-1"
     },
     {
       "year": "25-26",
@@ -147,13 +148,28 @@
     {
       "year": "25-26",
       "team": "Chemnitz",
+      "league": "GER-20"
+    },
+    {
+      "year": "26-27",
+      "team": "Udine",
+      "league": "ITA-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Manresa",
+      "league": "ESP-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Manresa",
       "league": "Eurocup-1"
     }
   ],
-  "_lastVerified": "2026-07-26T06:28:23.369Z",
+  "_lastVerified": "2026-12-20T09:34:08.325Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T06:28:23.369Z"
+  "cachedAt": "2026-12-20T09:34:08.325Z"
 }

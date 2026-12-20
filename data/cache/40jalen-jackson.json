@@ -17,12 +17,12 @@
     },
     {
       "year": "15-16",
-      "team": "UALR",
+      "team": "Little Rock",
       "league": "NCAA1"
     },
     {
       "year": "16-17",
-      "team": "UALR",
+      "team": "Little Rock",
       "league": "NCAA1"
     },
     {
@@ -84,12 +84,17 @@
       "year": "25-26",
       "team": "Korihait",
       "league": "FIN-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Korihait",
+      "league": "FIN-1"
     }
   ],
-  "_lastVerified": "2026-08-09T05:11:53.061Z",
+  "_lastVerified": "2026-12-20T12:05:43.145Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-08-09T05:11:53.061Z"
+  "cachedAt": "2026-12-20T12:05:43.145Z"
 }

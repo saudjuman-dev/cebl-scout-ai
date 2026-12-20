@@ -74,12 +74,22 @@
       "year": "25-26",
       "team": "Jonava",
       "league": "LTU-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Jonava",
+      "league": "ENBL-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Jonava",
+      "league": "LTU-1"
     }
   ],
-  "_lastVerified": "2026-07-26T08:29:56.908Z",
+  "_lastVerified": "2026-12-20T11:04:29.724Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T08:29:56.908Z"
+  "cachedAt": "2026-12-20T11:04:29.724Z"
 }

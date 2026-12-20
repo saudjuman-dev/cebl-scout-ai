@@ -87,14 +87,19 @@
     },
     {
       "year": "25-26",
+      "team": "Tramec Cento",
+      "league": "ITA-2"
+    },
+    {
+      "year": "26-27",
       "team": "Cento",
       "league": "ITA-2"
     }
   ],
-  "_lastVerified": "2026-07-26T09:29:05.110Z",
+  "_lastVerified": "2026-12-20T11:41:01.255Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T09:29:05.110Z"
+  "cachedAt": "2026-12-20T11:41:01.255Z"
 }

@@ -3,7 +3,7 @@
   "sourceUrl": "https://basketball.eurobasket.com/player/Courtney-Ramey/436886",
   "height": "6'3'",
   "college": "College Arizona",
-  "currentTeam": "Arka",
+  "currentTeam": "Start",
   "careerHistory": [
     {
       "year": "18-19",
@@ -54,12 +54,17 @@
       "year": "25-26",
       "team": "Arka Gdynia",
       "league": "POL-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Start",
+      "league": "POL-1"
     }
   ],
-  "_lastVerified": "2026-08-09T04:50:21.205Z",
+  "_lastVerified": "2026-12-20T10:41:41.962Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-08-09T04:50:21.205Z"
+  "cachedAt": "2026-12-20T10:41:41.962Z"
 }

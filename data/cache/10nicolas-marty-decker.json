@@ -29,12 +29,17 @@
       "year": "25-26",
       "team": "Paderborn",
       "league": "GER-2"
+    },
+    {
+      "year": "26-27",
+      "team": "Paderborn",
+      "league": "GER-2"
     }
   ],
-  "_lastVerified": "2026-07-26T08:59:34.080Z",
+  "_lastVerified": "2026-12-20T11:17:21.508Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T08:59:34.080Z"
+  "cachedAt": "2026-12-20T11:17:21.508Z"
 }

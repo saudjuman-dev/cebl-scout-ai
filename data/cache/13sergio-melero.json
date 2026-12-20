@@ -1,0 +1,49 @@
+{
+  "fullName": "#13Sergio Melero",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Sergio-Melero/484278",
+  "height": "6'3'",
+  "currentTeam": "Jaen FS",
+  "careerHistory": [
+    {
+      "year": "18-19",
+      "team": "Martos",
+      "league": "ESP-4"
+    },
+    {
+      "year": "19-20",
+      "team": "Martos",
+      "league": "ESP-4"
+    },
+    {
+      "year": "20-21",
+      "team": "Martos",
+      "league": "ESP-4"
+    },
+    {
+      "year": "23-24",
+      "team": "Jaen FS",
+      "league": "ESP-4"
+    },
+    {
+      "year": "24-25",
+      "team": "Jaen FS",
+      "league": "ESP-4"
+    },
+    {
+      "year": "25-26",
+      "team": "Jaen FS",
+      "league": "ESP-4"
+    },
+    {
+      "year": "26-27",
+      "team": "Jaen FS",
+      "league": "ESP-3"
+    }
+  ],
+  "_lastVerified": "2026-12-20T11:53:03.004Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T11:53:03.004Z"
+}

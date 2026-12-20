@@ -1,0 +1,40 @@
+{
+  "fullName": "#20Jamine Charles",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Jamine-Charles/687904",
+  "height": "6'11'",
+  "college": "College FAMU",
+  "currentTeam": "Tres Cantos",
+  "careerHistory": [
+    {
+      "year": "22-23",
+      "team": "Blinn JC",
+      "league": "JUCO"
+    },
+    {
+      "year": "2023",
+      "team": "Stingerz",
+      "league": "ANT-1"
+    },
+    {
+      "year": "23-24",
+      "team": "Blinn JC",
+      "league": "JUCO"
+    },
+    {
+      "year": "24-25",
+      "team": "FAMU",
+      "league": "NCAA1"
+    },
+    {
+      "year": "26-27",
+      "team": "Tres Cantos",
+      "league": "ESP-3"
+    }
+  ],
+  "_lastVerified": "2026-12-20T11:54:28.514Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T11:54:28.514Z"
+}

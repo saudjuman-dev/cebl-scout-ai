@@ -3,7 +3,7 @@
   "sourceUrl": "https://basketball.eurobasket.com/player/Taryn-Todd/441241",
   "height": "6'4'",
   "college": "College Arkansas St",
-  "currentTeam": "H.Be'er Sheva",
+  "currentTeam": "Leicester R.",
   "careerHistory": [
     {
       "year": "20-21",
@@ -42,8 +42,8 @@
     },
     {
       "year": "25-26",
-      "team": "Vellaznimi",
-      "league": "AlKo-1"
+      "team": "H.Be'er Sheva",
+      "league": "ISR-1"
     },
     {
       "year": "25-26",
@@ -52,14 +52,19 @@
     },
     {
       "year": "25-26",
-      "team": "H.Be'er Sheva",
-      "league": "ISR-1"
+      "team": "Vellaznimi",
+      "league": "AlKo-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Leicester R.",
+      "league": "ENG-1"
     }
   ],
-  "_lastVerified": "2026-07-26T08:31:56.006Z",
+  "_lastVerified": "2026-12-20T11:02:44.304Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T08:31:56.006Z"
+  "cachedAt": "2026-12-20T11:02:44.304Z"
 }

@@ -3,7 +3,7 @@
   "sourceUrl": "https://basketball.eurobasket.com/player/Lucas-Mayer/402908",
   "height": "6'1'",
   "college": "University Games European Championships Olympic Games European Championships U16",
-  "currentTeam": "Kirchheim",
+  "currentTeam": "Crailsheim",
   "careerHistory": [
     {
       "year": "18-19",
@@ -49,12 +49,22 @@
       "year": "25-26",
       "team": "Kirchheim",
       "league": "GER-2"
+    },
+    {
+      "year": "26-27",
+      "team": "Crailsheim",
+      "league": "GER-20"
+    },
+    {
+      "year": "26-27",
+      "team": "Crailsheim",
+      "league": "GER-2"
     }
   ],
-  "_lastVerified": "2026-08-09T04:56:16.959Z",
+  "_lastVerified": "2026-12-20T11:15:08.079Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-08-09T04:56:16.959Z"
+  "cachedAt": "2026-12-20T11:15:08.079Z"
 }

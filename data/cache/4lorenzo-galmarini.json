@@ -74,12 +74,17 @@
       "year": "25-26",
       "team": "Gemini Mestre",
       "league": "ITA-2"
+    },
+    {
+      "year": "26-27",
+      "team": "Mestre",
+      "league": "ITA-2"
     }
   ],
-  "_lastVerified": "2026-08-09T05:03:04.476Z",
+  "_lastVerified": "2026-12-20T11:37:26.032Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-08-09T05:03:04.476Z"
+  "cachedAt": "2026-12-20T11:37:26.032Z"
 }

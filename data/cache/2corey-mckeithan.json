@@ -1,0 +1,60 @@
+{
+  "fullName": "#2Corey McKeithan",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Corey-McKeithan/526839",
+  "height": "5'11'",
+  "college": "University Games European Championships Olympic Games European Championships U16",
+  "currentTeam": "Bremerhaven",
+  "careerHistory": [
+    {
+      "year": "21-22",
+      "team": "Rider",
+      "league": "NCAA2"
+    },
+    {
+      "year": "21-22",
+      "team": "Rider",
+      "league": "NCAA1"
+    },
+    {
+      "year": "22-23",
+      "team": "Rider",
+      "league": "NCAA1"
+    },
+    {
+      "year": "23-24",
+      "team": "Rider",
+      "league": "NCAA1"
+    },
+    {
+      "year": "24-25",
+      "team": "La Salle",
+      "league": "NCAA1"
+    },
+    {
+      "year": "25-26",
+      "team": "Komarno",
+      "league": "SVK-1"
+    },
+    {
+      "year": "2026",
+      "team": "Santurce",
+      "league": "PUR-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Bremerhaven",
+      "league": "GER-20"
+    },
+    {
+      "year": "26-27",
+      "team": "Bremerhaven",
+      "league": "GER-2"
+    }
+  ],
+  "_lastVerified": "2026-12-20T11:19:08.441Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T11:19:08.441Z"
+}

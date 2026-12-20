@@ -1,9 +1,9 @@
 {
-  "fullName": "MIKE SMITH",
+  "fullName": "Mike Smith",
   "sourceUrl": "https://basketball.eurobasket.com/player/Mike-Smith/402414",
   "height": "5'11'",
-  "college": "University of Michigan",
-  "currentTeam": "Le Portel",
+  "college": "University Games European Championships Olympic Games World Cup U17 European Championships U16 Mike SmithBasketball Player ProfileHeight180cm",
+  "currentTeam": "Cantu",
   "careerHistory": [
     {
       "year": "16-17",
@@ -82,19 +82,29 @@
     },
     {
       "year": "25-26",
+      "team": "Le Portel",
+      "league": "FRA-1"
+    },
+    {
+      "year": "25-26",
       "team": "Bursaspor",
       "league": "TUR-1"
     },
     {
-      "year": "25-26",
-      "team": "Le Portel",
-      "league": "FRA-1"
+      "year": "26-27",
+      "team": "Mersin Spor",
+      "league": "TUR-2"
+    },
+    {
+      "year": "26-27",
+      "team": "Cantu",
+      "league": "ITA-1"
     }
   ],
-  "_lastVerified": "2026-05-31T08:00:47.823Z",
+  "_lastVerified": "2026-12-20T09:37:09.481Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-05-31T08:00:47.823Z"
+  "cachedAt": "2026-12-20T09:37:09.481Z"
 }

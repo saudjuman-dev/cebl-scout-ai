@@ -2,7 +2,7 @@
   "fullName": "#6Juani Marcos",
   "sourceUrl": "https://basketball.eurobasket.com/player/Juani-Marcos/387866",
   "height": "6'2'",
-  "currentTeam": "Barca",
+  "currentTeam": "Murcia",
   "careerHistory": [
     {
       "year": "16-17",
@@ -73,12 +73,22 @@
       "year": "25-26",
       "team": "FC Barcelona",
       "league": "ESP-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Murcia",
+      "league": "BCL-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Murcia",
+      "league": "ESP-1"
     }
   ],
-  "_lastVerified": "2026-08-09T04:36:33.424Z",
+  "_lastVerified": "2026-12-20T09:41:44.684Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-08-09T04:36:33.424Z"
+  "cachedAt": "2026-12-20T09:41:44.684Z"
 }

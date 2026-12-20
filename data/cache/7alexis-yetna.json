@@ -1,0 +1,50 @@
+{
+  "fullName": "#7Alexis Yetna",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Alexis-Yetna/381811",
+  "height": "6'8'",
+  "college": "College Fairfield",
+  "currentTeam": "La Rochelle",
+  "careerHistory": [
+    {
+      "year": "18-19",
+      "team": "S.Florida",
+      "league": "NCAA1"
+    },
+    {
+      "year": "20-21",
+      "team": "S.Florida",
+      "league": "NCAA1"
+    },
+    {
+      "year": "21-22",
+      "team": "Seton Hall",
+      "league": "NCAA2"
+    },
+    {
+      "year": "21-22",
+      "team": "Seton Hall",
+      "league": "NCAA1"
+    },
+    {
+      "year": "23-24",
+      "team": "Fairfield",
+      "league": "NCAA1"
+    },
+    {
+      "year": "25-26",
+      "team": "Lourdes-Tarbes",
+      "league": "FRA-3"
+    },
+    {
+      "year": "26-27",
+      "team": "La Rochelle",
+      "league": "FRA-2"
+    }
+  ],
+  "_lastVerified": "2026-12-20T11:31:14.303Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T11:31:14.303Z"
+}

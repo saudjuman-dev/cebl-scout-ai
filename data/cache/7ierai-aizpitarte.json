@@ -2,7 +2,7 @@
   "fullName": "#7Ierai Aizpitarte",
   "sourceUrl": "https://basketball.eurobasket.com/player/Ierai-Aizpitarte/619623",
   "height": "5'11'",
-  "currentTeam": "Iraurgi SB",
+  "currentTeam": "Gipuzkoa",
   "careerHistory": [
     {
       "year": "21-22",
@@ -28,12 +28,17 @@
       "year": "25-26",
       "team": "Iraurgi SB",
       "league": "ESP-3"
+    },
+    {
+      "year": "26-27",
+      "team": "Gipuzkoa",
+      "league": "ESP-2"
     }
   ],
-  "_lastVerified": "2026-07-26T09:46:13.293Z",
+  "_lastVerified": "2026-12-20T11:49:03.218Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T09:46:13.293Z"
+  "cachedAt": "2026-12-20T11:49:03.218Z"
 }

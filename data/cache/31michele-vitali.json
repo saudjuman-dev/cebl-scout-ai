@@ -3,7 +3,7 @@
   "sourceUrl": "https://basketball.eurobasket.com/player/Michele-Vitali/171631",
   "height": "6'5'",
   "college": "University Games European Championships Olympic Games World Cup U17 European Championships U16",
-  "currentTeam": "Reggio Emilia",
+  "currentTeam": "Sassari",
   "careerHistory": [
     {
       "year": "08-09",
@@ -132,24 +132,29 @@
     },
     {
       "year": "25-26",
-      "team": "Reggio Emilia",
+      "team": "Unahotels RE",
       "league": "BCL-1"
     },
     {
       "year": "25-26",
-      "team": "Reggio Emilia",
+      "team": "Unahotels RE",
       "league": "FEL-1"
     },
     {
       "year": "25-26",
-      "team": "Reggio Emilia",
+      "team": "Unahotels RE",
       "league": "ITA-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Sassari",
+      "league": "ITA-2"
     }
   ],
-  "_lastVerified": "2026-07-26T07:03:31.462Z",
+  "_lastVerified": "2026-12-20T11:36:31.815Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T07:03:31.462Z"
+  "cachedAt": "2026-12-20T11:36:31.815Z"
 }

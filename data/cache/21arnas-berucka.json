@@ -104,12 +104,22 @@
       "year": "25-26",
       "team": "Neptunas",
       "league": "LTU-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Neptunas",
+      "league": "LTU-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Neptunas",
+      "league": "Eurocup-1"
     }
   ],
-  "_lastVerified": "2026-08-09T04:51:55.549Z",
+  "_lastVerified": "2026-12-20T10:59:42.882Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-08-09T04:51:55.549Z"
+  "cachedAt": "2026-12-20T10:59:42.882Z"
 }

@@ -3,7 +3,7 @@
   "sourceUrl": "https://basketball.eurobasket.com/player/Selton-Miguel/368301",
   "height": "6'4'",
   "college": "College Maryland",
-  "currentTeam": "Nevezis",
+  "currentTeam": "GTK",
   "careerHistory": [
     {
       "year": "20-21",
@@ -49,12 +49,17 @@
       "year": "25-26",
       "team": "Nevezis",
       "league": "LTU-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Gliwice",
+      "league": "POL-1"
     }
   ],
-  "_lastVerified": "2026-08-09T04:52:26.267Z",
+  "_lastVerified": "2026-12-20T10:42:03.401Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-08-09T04:52:26.267Z"
+  "cachedAt": "2026-12-20T10:42:03.401Z"
 }

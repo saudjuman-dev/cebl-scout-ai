@@ -1,0 +1,25 @@
+{
+  "fullName": "#4Elias Ylipeltola",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Elias-Ylipeltola/798597",
+  "height": "5'11'",
+  "college": "University Games European Championships European Championships U20 European Championships U16",
+  "currentTeam": "Karhubasket",
+  "careerHistory": [
+    {
+      "year": "25-26",
+      "team": "Kipina",
+      "league": "FIN-2"
+    },
+    {
+      "year": "26-27",
+      "team": "Karhubasket",
+      "league": "FIN-1"
+    }
+  ],
+  "_lastVerified": "2026-12-20T12:06:24.080Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T12:06:24.080Z"
+}

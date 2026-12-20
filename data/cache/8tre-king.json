@@ -1,0 +1,80 @@
+{
+  "fullName": "#8Tre King",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Tre-King/429017",
+  "height": "6'8'",
+  "college": "University Games European Championships World Championships U21 European Championships U18 European Championships U16 Youth Olympic Games",
+  "currentTeam": "M.Rishon",
+  "careerHistory": [
+    {
+      "year": "18-19",
+      "team": "EKU",
+      "league": "NCAA1"
+    },
+    {
+      "year": "19-20",
+      "team": "EKU",
+      "league": "NCAA1"
+    },
+    {
+      "year": "20-21",
+      "team": "EKU",
+      "league": "NCAA1"
+    },
+    {
+      "year": "22-23",
+      "team": "Iowa St.",
+      "league": "NCAA1"
+    },
+    {
+      "year": "23-24",
+      "team": "Iowa St.",
+      "league": "NCAA1"
+    },
+    {
+      "year": "24-25",
+      "team": "Austin Spurs",
+      "league": "G League"
+    },
+    {
+      "year": "24-25",
+      "team": "Long Island N.",
+      "league": "G League"
+    },
+    {
+      "year": "24-25",
+      "team": "Sioux Falls",
+      "league": "G League"
+    },
+    {
+      "year": "2025",
+      "team": "Forever Coogs",
+      "league": "TBT"
+    },
+    {
+      "year": "25-26",
+      "team": "Memphis H.",
+      "league": "G League"
+    },
+    {
+      "year": "25-26",
+      "team": "Austin Spurs",
+      "league": "G League"
+    },
+    {
+      "year": "2026",
+      "team": "Edmonton",
+      "league": "CEBL"
+    },
+    {
+      "year": "26-27",
+      "team": "M.Rishon",
+      "league": "ISR-1"
+    }
+  ],
+  "_lastVerified": "2026-12-20T10:30:17.890Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T10:30:17.890Z"
+}

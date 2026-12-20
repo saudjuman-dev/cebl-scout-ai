@@ -1,0 +1,40 @@
+{
+  "fullName": "#1Dayshaun Walton",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Dayshaun-Walton/601526",
+  "height": "6'4'",
+  "college": "College Adelphi",
+  "currentTeam": "Tres Cantos",
+  "careerHistory": [
+    {
+      "year": "22-23",
+      "team": "Adelphi",
+      "league": "NCAA2"
+    },
+    {
+      "year": "23-24",
+      "team": "Adelphi",
+      "league": "NCAA2"
+    },
+    {
+      "year": "24-25",
+      "team": "Adelphi",
+      "league": "NCAA2"
+    },
+    {
+      "year": "25-26",
+      "team": "Adelphi",
+      "league": "NCAA2"
+    },
+    {
+      "year": "26-27",
+      "team": "Tres Cantos",
+      "league": "ESP-3"
+    }
+  ],
+  "_lastVerified": "2026-12-20T11:54:21.265Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T11:54:21.265Z"
+}

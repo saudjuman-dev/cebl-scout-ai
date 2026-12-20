@@ -1,0 +1,29 @@
+{
+  "fullName": "#6Adam Wilczek",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Adam-Wilczek/754759",
+  "height": "6'5'",
+  "currentTeam": "Slask 2",
+  "careerHistory": [
+    {
+      "year": "24-25",
+      "team": "Slask",
+      "league": "EYBL U16-1"
+    },
+    {
+      "year": "25-26",
+      "team": "Slask II",
+      "league": "POL-3"
+    },
+    {
+      "year": "26-27",
+      "team": "Slask 2",
+      "league": "POL-3"
+    }
+  ],
+  "_lastVerified": "2026-12-20T10:44:25.838Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T10:44:25.838Z"
+}

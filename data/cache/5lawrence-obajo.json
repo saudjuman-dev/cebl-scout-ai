@@ -2,7 +2,7 @@
   "fullName": "#5Lawrence Obajo",
   "sourceUrl": "https://basketball.eurobasket.com/player/Lawrence-Obajo/579277",
   "height": "6'8'",
-  "currentTeam": "LBC Cocinas",
+  "currentTeam": "Logro Basket",
   "careerHistory": [
     {
       "year": "20-21",
@@ -33,12 +33,17 @@
       "year": "25-26",
       "team": "LBC Cocinas",
       "league": "ESP-3"
+    },
+    {
+      "year": "26-27",
+      "team": "Logro Basket",
+      "league": "ESP-3"
     }
   ],
-  "_lastVerified": "2026-08-09T05:10:42.141Z",
+  "_lastVerified": "2026-12-20T12:02:42.142Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-08-09T05:10:42.141Z"
+  "cachedAt": "2026-12-20T12:02:42.142Z"
 }

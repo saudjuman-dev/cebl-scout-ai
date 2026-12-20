@@ -1,0 +1,54 @@
+{
+  "fullName": "#55Adria Aragones",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Adria-Aragones/526309",
+  "height": "6'4'",
+  "currentTeam": "Gandia",
+  "careerHistory": [
+    {
+      "year": "19-20",
+      "team": "Salou",
+      "league": "ESP-4"
+    },
+    {
+      "year": "20-21",
+      "team": "Salou",
+      "league": "ESP-4"
+    },
+    {
+      "year": "21-22",
+      "team": "Salou",
+      "league": "ESP-4"
+    },
+    {
+      "year": "22-23",
+      "team": "Salou",
+      "league": "ESP-3"
+    },
+    {
+      "year": "23-24",
+      "team": "Salou",
+      "league": "ESP-3"
+    },
+    {
+      "year": "24-25",
+      "team": "Salou",
+      "league": "ESP-3"
+    },
+    {
+      "year": "25-26",
+      "team": "CB Zaragoza",
+      "league": "ESP-3"
+    },
+    {
+      "year": "26-27",
+      "team": "Gandia",
+      "league": "ESP-3"
+    }
+  ],
+  "_lastVerified": "2026-12-20T11:59:11.163Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T11:59:11.163Z"
+}

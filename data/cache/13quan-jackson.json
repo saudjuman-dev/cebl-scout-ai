@@ -3,7 +3,7 @@
   "sourceUrl": "https://basketball.eurobasket.com/player/Quan-Jackson/402778",
   "height": "6'4'",
   "college": "College UAB",
-  "currentTeam": "Stal",
+  "currentTeam": "Dziki",
   "careerHistory": [
     {
       "year": "17-18",
@@ -57,14 +57,24 @@
     },
     {
       "year": "25-26",
-      "team": "Stal",
+      "team": "Arged Stal",
       "league": "POL-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Dziki",
+      "league": "POL-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Dziki",
+      "league": "FEL-1"
     }
   ],
-  "_lastVerified": "2026-07-26T09:02:47.016Z",
+  "_lastVerified": "2026-12-20T10:45:30.554Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T09:02:47.016Z"
+  "cachedAt": "2026-12-20T10:45:30.554Z"
 }

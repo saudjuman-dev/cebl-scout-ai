@@ -1,0 +1,54 @@
+{
+  "fullName": "#1Sergio Val Gutierrez",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Sergio-Val-Gutierrez/722731",
+  "height": "6'4'",
+  "currentTeam": "Molina",
+  "careerHistory": [
+    {
+      "year": "22-23",
+      "team": "Tizona Burgos",
+      "league": "ESP-3"
+    },
+    {
+      "year": "23-24",
+      "team": "Quintanar",
+      "league": "ESP-4"
+    },
+    {
+      "year": "23-24",
+      "team": "Ponferrada",
+      "league": "ESP-3"
+    },
+    {
+      "year": "24-25",
+      "team": "Albacete",
+      "league": "ESP-3"
+    },
+    {
+      "year": "24-25",
+      "team": "Quintanar",
+      "league": "ESP-4"
+    },
+    {
+      "year": "25-26",
+      "team": "Daimiel",
+      "league": "ESP-4"
+    },
+    {
+      "year": "25-26",
+      "team": "Alicante",
+      "league": "ESP-4"
+    },
+    {
+      "year": "26-27",
+      "team": "Molina",
+      "league": "ESP-3"
+    }
+  ],
+  "_lastVerified": "2026-12-20T12:03:15.232Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T12:03:15.232Z"
+}

@@ -1,0 +1,44 @@
+{
+  "fullName": "#17Joaquin Cebolla",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Joaquin-Cebolla/711345",
+  "height": "6'3'",
+  "currentTeam": "Jaen FS",
+  "careerHistory": [
+    {
+      "year": "21-22",
+      "team": "Huelva CD",
+      "league": "ESP-4"
+    },
+    {
+      "year": "23-24",
+      "team": "Coria",
+      "league": "ESP-4"
+    },
+    {
+      "year": "24-25",
+      "team": "Coria",
+      "league": "ESP-4"
+    },
+    {
+      "year": "25-26",
+      "team": "Iraurgi SB",
+      "league": "ESP-3"
+    },
+    {
+      "year": "25-26",
+      "team": "Caja 87",
+      "league": "ESP-3"
+    },
+    {
+      "year": "26-27",
+      "team": "Jaen FS",
+      "league": "ESP-3"
+    }
+  ],
+  "_lastVerified": "2026-12-20T11:53:00.336Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T11:53:00.336Z"
+}

@@ -53,12 +53,17 @@
       "year": "25-26",
       "team": "Iraurgi SB",
       "league": "ESP-3"
+    },
+    {
+      "year": "26-27",
+      "team": "Iraurgi SB",
+      "league": "ESP-3"
     }
   ],
-  "_lastVerified": "2026-07-26T09:46:23.074Z",
+  "_lastVerified": "2026-12-20T12:00:24.509Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T09:46:23.074Z"
+  "cachedAt": "2026-12-20T12:00:24.509Z"
 }

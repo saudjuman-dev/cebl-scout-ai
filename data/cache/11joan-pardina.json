@@ -1,7 +1,7 @@
 {
   "fullName": "#11Joan Pardina",
   "sourceUrl": "https://basketball.eurobasket.com/player/Joan-Pardina/230349",
-  "height": "6'8'",
+  "height": "6'7'",
   "currentTeam": "Clavijo",
   "careerHistory": [
     {
@@ -93,12 +93,17 @@
       "year": "25-26",
       "team": "Rioverde Clavijo Logrono",
       "league": "ESP-3"
+    },
+    {
+      "year": "26-27",
+      "team": "Clavijo",
+      "league": "ESP-3"
     }
   ],
-  "_lastVerified": "2026-08-09T05:09:53.110Z",
+  "_lastVerified": "2026-12-20T12:00:34.459Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-08-09T05:09:53.110Z"
+  "cachedAt": "2026-12-20T12:00:34.459Z"
 }

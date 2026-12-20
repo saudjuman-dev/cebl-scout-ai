@@ -1,0 +1,70 @@
+{
+  "fullName": "#0Karl Chavis",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Karl-Chavis/587665",
+  "height": "6'6'",
+  "college": "College Young Harris",
+  "currentTeam": "AEK",
+  "careerHistory": [
+    {
+      "year": "20-21",
+      "team": "Young Harris",
+      "league": "NCAA2"
+    },
+    {
+      "year": "21-22",
+      "team": "Young Harris",
+      "league": "NCAA2"
+    },
+    {
+      "year": "22-23",
+      "team": "Young Harris",
+      "league": "NCAA2"
+    },
+    {
+      "year": "23-24",
+      "team": "Young Harris",
+      "league": "NCAA2"
+    },
+    {
+      "year": "24-25",
+      "team": "Young Harris",
+      "league": "NAIA"
+    },
+    {
+      "year": "24-25",
+      "team": "Young Harris",
+      "league": "NCAA2"
+    },
+    {
+      "year": "25-26",
+      "team": "Nyon",
+      "league": "SUI-1"
+    },
+    {
+      "year": "26-27",
+      "team": "AEK",
+      "league": "GRE-1"
+    },
+    {
+      "year": "26-27",
+      "team": "AEK",
+      "league": "BCL-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Vilpas",
+      "league": "BCL-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Vilpas",
+      "league": "FIN-1"
+    }
+  ],
+  "_lastVerified": "2026-12-20T12:09:02.875Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T12:09:02.875Z"
+}

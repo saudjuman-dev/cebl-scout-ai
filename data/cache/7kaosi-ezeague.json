@@ -1,0 +1,80 @@
+{
+  "fullName": "#7Kaosi Ezeague",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Kaosi-Ezeague/410485",
+  "height": "6'10'",
+  "college": "College NM State",
+  "currentTeam": "SBA",
+  "careerHistory": [
+    {
+      "year": "18-19",
+      "team": "UTEP",
+      "league": "NCAA2"
+    },
+    {
+      "year": "18-19",
+      "team": "UTEP",
+      "league": "NCAA1"
+    },
+    {
+      "year": "20-21",
+      "team": "Kansas St.",
+      "league": "NCAA1"
+    },
+    {
+      "year": "21-22",
+      "team": "Kansas St.",
+      "league": "NCAA2"
+    },
+    {
+      "year": "21-22",
+      "team": "Kansas St.",
+      "league": "NCAA1"
+    },
+    {
+      "year": "22-23",
+      "team": "SHSU",
+      "league": "NCAA1"
+    },
+    {
+      "year": "23-24",
+      "team": "NM State",
+      "league": "NCAA1"
+    },
+    {
+      "year": "23-24",
+      "team": "NM State",
+      "league": "NAIA"
+    },
+    {
+      "year": "24-25",
+      "team": "Opole",
+      "league": "POL-2"
+    },
+    {
+      "year": "24-25",
+      "team": "AVIS Rapla",
+      "league": "LAES-1"
+    },
+    {
+      "year": "25-26",
+      "team": "Vellaznimi",
+      "league": "KOS-1"
+    },
+    {
+      "year": "25-26",
+      "team": "Rustavi",
+      "league": "GEO-1"
+    },
+    {
+      "year": "26-27",
+      "team": "SBA",
+      "league": "ESP-3"
+    }
+  ],
+  "_lastVerified": "2026-12-20T11:54:45.991Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T11:54:45.991Z"
+}

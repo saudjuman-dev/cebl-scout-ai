@@ -1,0 +1,49 @@
+{
+  "fullName": "Daniel Munoz Samatan",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Daniel-Munoz-Samatan/711314",
+  "height": "6'9'",
+  "currentTeam": "Azulejos",
+  "careerHistory": [
+    {
+      "year": "23-24",
+      "team": "Olivar Zaragoza",
+      "league": "ESP-4"
+    },
+    {
+      "year": "23-24",
+      "team": "Zaragoza",
+      "league": "ESP-1"
+    },
+    {
+      "year": "24-25",
+      "team": "Zaragoza",
+      "league": "ESP-1"
+    },
+    {
+      "year": "24-25",
+      "team": "Zaragoza",
+      "league": "FEL-1"
+    },
+    {
+      "year": "24-25",
+      "team": "Olivar Zaragoza",
+      "league": "ESP-4"
+    },
+    {
+      "year": "25-26",
+      "team": "CB Zaragoza",
+      "league": "ESP-3"
+    },
+    {
+      "year": "26-27",
+      "team": "Azulejos",
+      "league": "ESP-3"
+    }
+  ],
+  "_lastVerified": "2026-12-20T11:57:28.015Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T11:57:28.015Z"
+}

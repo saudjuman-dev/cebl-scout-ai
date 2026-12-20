@@ -74,12 +74,22 @@
       "year": "25-26",
       "team": "Inter Bratislava",
       "league": "ENBL-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Giessen 46ers",
+      "league": "GER-20"
+    },
+    {
+      "year": "26-27",
+      "team": "Giessen 46ers",
+      "league": "GER-2"
     }
   ],
-  "_lastVerified": "2026-08-09T04:56:28.467Z",
+  "_lastVerified": "2026-12-20T11:16:40.187Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-08-09T04:56:28.467Z"
+  "cachedAt": "2026-12-20T11:16:40.187Z"
 }

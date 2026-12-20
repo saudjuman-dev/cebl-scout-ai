@@ -2,8 +2,8 @@
   "fullName": "#93Cody Demps",
   "sourceUrl": "https://basketball.eurobasket.com/player/Cody-Demps/266341",
   "height": "6'4'",
-  "college": "University Games European Championships World Championships U21 European Championships U18 European Championships U16 Youth Olympic Games",
-  "currentTeam": "H.Be'er Sheva",
+  "college": "University Games European Championships Olympic Games World Cup U17 European Championships U16",
+  "currentTeam": "Rimini",
   "careerHistory": [
     {
       "year": "12-13",
@@ -99,12 +99,17 @@
       "year": "25-26",
       "team": "H.Be'er Sheva",
       "league": "ISR-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Rimini",
+      "league": "ITA-2"
     }
   ],
-  "_lastVerified": "2026-08-09T04:45:06.382Z",
+  "_lastVerified": "2026-12-20T11:33:42.599Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-08-09T04:45:06.382Z"
+  "cachedAt": "2026-12-20T11:33:42.599Z"
 }

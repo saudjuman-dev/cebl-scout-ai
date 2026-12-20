@@ -3,7 +3,7 @@
   "sourceUrl": "https://basketball.eurobasket.com/player/Justin-Briggs/377188",
   "height": "6'10'",
   "college": "College Chico St",
-  "currentTeam": "Maroussi",
+  "currentTeam": "Pau-Lacq-Orthez",
   "careerHistory": [
     {
       "year": "16-17",
@@ -94,12 +94,17 @@
       "year": "25-26",
       "team": "Mykonos",
       "league": "GRE-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Pau-Lacq-Orthez",
+      "league": "FRA-1"
     }
   ],
-  "_lastVerified": "2026-07-26T08:28:46.646Z",
+  "_lastVerified": "2026-12-20T10:01:59.371Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T08:28:46.646Z"
+  "cachedAt": "2026-12-20T10:01:59.371Z"
 }

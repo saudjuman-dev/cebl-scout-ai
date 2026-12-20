@@ -1,0 +1,29 @@
+{
+  "fullName": "#3Aleksander Marcinkowski",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Aleksander-Marcinkowski/749598",
+  "height": "6'2'",
+  "currentTeam": "Arka",
+  "careerHistory": [
+    {
+      "year": "25-26",
+      "team": "AMW Gdynia",
+      "league": "POL-3"
+    },
+    {
+      "year": "26-27",
+      "team": "AMW Gdynia",
+      "league": "POL-3"
+    },
+    {
+      "year": "26-27",
+      "team": "Arka",
+      "league": "POL-1"
+    }
+  ],
+  "_lastVerified": "2026-12-20T10:37:07.554Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T10:37:07.554Z"
+}

@@ -3,7 +3,7 @@
   "sourceUrl": "https://basketball.eurobasket.com/player/Davide-Moretti/300770",
   "height": "6'3'",
   "college": "University Games European Championships Olympic Games World Cup U17 European Championships U16 Davide MorettiBasketball Player ProfileHeight190cm",
-  "currentTeam": "Trieste",
+  "currentTeam": "Cantu",
   "careerHistory": [
     {
       "year": "13-14",
@@ -114,12 +114,17 @@
       "year": "25-26",
       "team": "Trieste",
       "league": "ITA-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Cantu",
+      "league": "ITA-1"
     }
   ],
-  "_lastVerified": "2026-07-26T06:31:52.932Z",
+  "_lastVerified": "2026-12-20T09:36:58.572Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T06:31:52.932Z"
+  "cachedAt": "2026-12-20T09:36:58.572Z"
 }

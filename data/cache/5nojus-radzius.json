@@ -1,7 +1,7 @@
 {
   "fullName": "#5Nojus Radzius",
   "sourceUrl": "https://basketball.eurobasket.com/player/Nojus-Radzius/630963",
-  "height": "6'0'",
+  "height": "6'1'",
   "currentTeam": "Lietkabelis",
   "careerHistory": [
     {
@@ -33,12 +33,22 @@
       "year": "25-26",
       "team": "Lietkabelis",
       "league": "LTU-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Lietkabelis",
+      "league": "Eurocup-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Lietkabelis",
+      "league": "LTU-1"
     }
   ],
-  "_lastVerified": "2026-08-09T04:51:36.390Z",
+  "_lastVerified": "2026-12-20T10:58:36.691Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-08-09T04:51:36.390Z"
+  "cachedAt": "2026-12-20T10:58:36.691Z"
 }

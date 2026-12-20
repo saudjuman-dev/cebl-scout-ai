@@ -1,0 +1,40 @@
+{
+  "fullName": "#2Simeon Stefanovic",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Simeon-Stefanovic/710983",
+  "height": "6'3'",
+  "college": "University Games European Championships European Championships U20 European Championships U16",
+  "currentTeam": "Vilpas",
+  "careerHistory": [
+    {
+      "year": "23-24",
+      "team": "BT Madrid",
+      "league": "ESP-4"
+    },
+    {
+      "year": "24-25",
+      "team": "Sumialki CB Ciudad de Mostoles",
+      "league": "ESP-4"
+    },
+    {
+      "year": "25-26",
+      "team": "Kobrat",
+      "league": "FIN-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Vilpas",
+      "league": "BCL-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Vilpas",
+      "league": "FIN-1"
+    }
+  ],
+  "_lastVerified": "2026-12-20T12:09:13.422Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T12:09:13.422Z"
+}

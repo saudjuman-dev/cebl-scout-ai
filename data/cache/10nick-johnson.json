@@ -1,0 +1,60 @@
+{
+  "fullName": "#10Nick Johnson",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Nick-Johnson/509520",
+  "height": "6'4'",
+  "college": "University Games European Championships World Championships U21 European Championships U18 European Championships U16 Youth Olympic Games",
+  "currentTeam": "H.HaEmek",
+  "careerHistory": [
+    {
+      "year": "20-21",
+      "team": "UNH",
+      "league": "NCAA1"
+    },
+    {
+      "year": "21-22",
+      "team": "UNH",
+      "league": "NCAA1"
+    },
+    {
+      "year": "22-23",
+      "team": "UNH",
+      "league": "NCAA1"
+    },
+    {
+      "year": "23-24",
+      "team": "Winthrop",
+      "league": "NCAA1"
+    },
+    {
+      "year": "24-25",
+      "team": "Winthrop",
+      "league": "NCAA1"
+    },
+    {
+      "year": "25-26",
+      "team": "Usti n/Labem",
+      "league": "CZE-1"
+    },
+    {
+      "year": "26-27",
+      "team": "H.HaEmek",
+      "league": "ISR-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Jonava",
+      "league": "ENBL-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Jonava",
+      "league": "LTU-1"
+    }
+  ],
+  "_lastVerified": "2026-12-20T11:04:11.420Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T11:04:11.420Z"
+}

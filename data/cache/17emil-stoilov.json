@@ -2,7 +2,7 @@
   "fullName": "#17Emil Stoilov",
   "sourceUrl": "https://basketball.eurobasket.com/player/Emil-Stoilov/428854",
   "height": "6'10'",
-  "currentTeam": "Sant Antoni",
+  "currentTeam": "Palmer BM",
   "careerHistory": [
     {
       "year": "17-18",
@@ -58,12 +58,17 @@
       "year": "25-26",
       "team": "Sant Antoni",
       "league": "ESP-3"
+    },
+    {
+      "year": "26-27",
+      "team": "Palmer BM",
+      "league": "ESP-2"
     }
   ],
-  "_lastVerified": "2026-07-26T09:49:55.674Z",
+  "_lastVerified": "2026-12-20T11:44:33.046Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T09:49:55.674Z"
+  "cachedAt": "2026-12-20T11:44:33.046Z"
 }

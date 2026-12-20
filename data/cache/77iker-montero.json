@@ -2,7 +2,7 @@
   "fullName": "#77Iker Montero",
   "sourceUrl": "https://basketball.eurobasket.com/player/Iker-Montero/514749",
   "height": "6'0'",
-  "currentTeam": "LBC Cocinas",
+  "currentTeam": "Fuenlabrada",
   "careerHistory": [
     {
       "year": "19-20",
@@ -48,12 +48,22 @@
       "year": "25-26",
       "team": "LBC Cocinas",
       "league": "ESP-3"
+    },
+    {
+      "year": "26-27",
+      "team": "Zamora",
+      "league": "ESP-2"
+    },
+    {
+      "year": "26-27",
+      "team": "Fuenlabrada",
+      "league": "ESP-2"
     }
   ],
-  "_lastVerified": "2026-07-26T10:06:47.442Z",
+  "_lastVerified": "2026-12-20T11:47:12.339Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T10:06:47.442Z"
+  "cachedAt": "2026-12-20T11:47:12.339Z"
 }

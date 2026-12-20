@@ -72,19 +72,29 @@
     },
     {
       "year": "25-26",
+      "team": "Umana Reyer",
+      "league": "Eurocup-1"
+    },
+    {
+      "year": "25-26",
+      "team": "Umana Reyer",
+      "league": "ITA-1"
+    },
+    {
+      "year": "26-27",
       "team": "Venezia",
       "league": "ITA-1"
     },
     {
-      "year": "25-26",
+      "year": "26-27",
       "team": "Venezia",
       "league": "Eurocup-1"
     }
   ],
-  "_lastVerified": "2026-07-26T07:00:38.720Z",
+  "_lastVerified": "2026-12-20T09:32:38.752Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T07:00:38.720Z"
+  "cachedAt": "2026-12-20T09:32:38.752Z"
 }

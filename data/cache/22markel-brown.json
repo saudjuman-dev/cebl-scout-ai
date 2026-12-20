@@ -3,7 +3,7 @@
   "sourceUrl": "https://basketball.eurobasket.com/player/Markel-Brown/209749",
   "height": "6'4'",
   "college": "University Games European Championships Olympic Games World Cup U17 European Championships U16",
-  "currentTeam": "Trieste",
+  "currentTeam": "Napoli",
   "careerHistory": [
     {
       "year": "10-11",
@@ -129,12 +129,22 @@
       "year": "25-26",
       "team": "Trieste",
       "league": "ITA-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Napoli",
+      "league": "ITA-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Napoli",
+      "league": "Eurocup-1"
     }
   ],
-  "_lastVerified": "2026-08-02T06:19:39.264Z",
+  "_lastVerified": "2026-12-20T09:30:06.935Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-08-02T06:19:39.264Z"
+  "cachedAt": "2026-12-20T09:30:06.935Z"
 }

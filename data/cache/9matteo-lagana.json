@@ -59,12 +59,17 @@
       "year": "25-26",
       "team": "Paperdi CA",
       "league": "ITA-3"
+    },
+    {
+      "year": "26-27",
+      "team": "Caserta Pap.",
+      "league": "ITA-2"
     }
   ],
-  "_lastVerified": "2026-08-09T05:02:37.763Z",
+  "_lastVerified": "2026-12-20T11:40:05.275Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-08-09T05:02:37.763Z"
+  "cachedAt": "2026-12-20T11:40:05.275Z"
 }

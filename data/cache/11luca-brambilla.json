@@ -7,17 +7,17 @@
   "careerHistory": [
     {
       "year": "15-16",
-      "team": "Lecco",
+      "team": "Basket Lecco",
       "league": "ITA-3"
     },
     {
       "year": "16-17",
-      "team": "Lecco",
+      "team": "Basket Lecco",
       "league": "ITA-3"
     },
     {
       "year": "19-20",
-      "team": "Crema",
+      "team": "Orzinuovi",
       "league": "ITA-3"
     },
     {
@@ -47,14 +47,19 @@
     },
     {
       "year": "25-26",
-      "team": "Caserta Pap.",
+      "team": "Paperdi CA",
       "league": "ITA-3"
+    },
+    {
+      "year": "26-27",
+      "team": "Caserta Pap.",
+      "league": "ITA-2"
     }
   ],
-  "_lastVerified": "2026-07-26T09:26:40.482Z",
+  "_lastVerified": "2026-12-20T11:39:55.047Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T09:26:40.482Z"
+  "cachedAt": "2026-12-20T11:39:55.047Z"
 }

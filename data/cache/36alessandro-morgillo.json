@@ -3,7 +3,7 @@
   "sourceUrl": "https://basketball.eurobasket.com/player/Alessandro-Morgillo/368863",
   "height": "6'9'",
   "college": "University Games European Championships Olympic Games World Cup U17 European Championships U16",
-  "currentTeam": "Juvi Cremona",
+  "currentTeam": "Milano Urania",
   "careerHistory": [
     {
       "year": "17-18",
@@ -57,19 +57,24 @@
     },
     {
       "year": "25-26",
-      "team": "Milano Urania",
+      "team": "Urania Basket",
       "league": "ITA-2"
     },
     {
       "year": "25-26",
       "team": "Juvi Cremona",
       "league": "ITA-2"
+    },
+    {
+      "year": "26-27",
+      "team": "Milano Urania",
+      "league": "ITA-2"
     }
   ],
-  "_lastVerified": "2026-07-26T09:24:06.009Z",
+  "_lastVerified": "2026-12-20T11:39:02.994Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T09:24:06.009Z"
+  "cachedAt": "2026-12-20T11:39:02.994Z"
 }

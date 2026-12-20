@@ -1,0 +1,40 @@
+{
+  "fullName": "Langdon Hatton",
+  "sourceUrl": "https://basketball.asia-basket.com/player/Langdon-Hatton/659803",
+  "height": "7'0'",
+  "college": "College Indiana",
+  "currentTeam": "Jonava",
+  "careerHistory": [
+    {
+      "year": "22-23",
+      "team": "Bellarmine",
+      "league": "NCAA1"
+    },
+    {
+      "year": "23-24",
+      "team": "Bellarmine",
+      "league": "NCAA1"
+    },
+    {
+      "year": "24-25",
+      "team": "Indiana",
+      "league": "NCAA1"
+    },
+    {
+      "year": "25-26",
+      "team": "Jonava",
+      "league": "LTU-1"
+    },
+    {
+      "year": "25-26",
+      "team": "NTD",
+      "league": "AZE-1"
+    }
+  ],
+  "_lastVerified": "2026-12-20T11:05:22.108Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T11:05:22.108Z"
+}

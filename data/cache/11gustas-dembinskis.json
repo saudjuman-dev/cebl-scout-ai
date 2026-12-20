@@ -1,0 +1,29 @@
+{
+  "fullName": "#11Gustas Dembinskis",
+  "sourceUrl": "https://basketball.usbasket.com/player/Gustas-Dembinskis/750046",
+  "height": "6'2'",
+  "currentTeam": "Emporia St.",
+  "careerHistory": [
+    {
+      "year": "24-25",
+      "team": "Saule",
+      "league": "LTU-6"
+    },
+    {
+      "year": "25-26",
+      "team": "Siauliai",
+      "league": "LTU-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Emporia St.",
+      "league": "NCAA2"
+    }
+  ],
+  "_lastVerified": "2026-12-20T11:01:29.264Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T11:01:29.264Z"
+}

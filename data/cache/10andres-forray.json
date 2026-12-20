@@ -164,12 +164,22 @@
       "year": "25-26",
       "team": "Trento",
       "league": "ITA-20"
+    },
+    {
+      "year": "26-27",
+      "team": "Trento",
+      "league": "ITA-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Trento",
+      "league": "Eurocup-1"
     }
   ],
-  "_lastVerified": "2026-08-09T04:35:22.317Z",
+  "_lastVerified": "2026-12-20T09:33:47.312Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-08-09T04:35:22.317Z"
+  "cachedAt": "2026-12-20T09:33:47.312Z"
 }

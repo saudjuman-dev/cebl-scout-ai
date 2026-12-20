@@ -3,7 +3,7 @@
   "sourceUrl": "https://basketball.eurobasket.com/player/Mezie-Offurum/474335",
   "height": "6'8'",
   "college": "University Games European Championships Olympic Games World Cup U17 European Championships U16 Mezie OffurumBasketball Player ProfileHeight203cm",
-  "currentTeam": "Fribourg",
+  "currentTeam": "Scafati",
   "careerHistory": [
     {
       "year": "18-19",
@@ -59,12 +59,17 @@
       "year": "25-26",
       "team": "Fribourg",
       "league": "SUI-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Scafati",
+      "league": "ITA-1"
     }
   ],
-  "_lastVerified": "2026-08-02T06:20:32.263Z",
+  "_lastVerified": "2026-12-20T09:36:21.162Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-08-02T06:20:32.263Z"
+  "cachedAt": "2026-12-20T09:36:21.162Z"
 }

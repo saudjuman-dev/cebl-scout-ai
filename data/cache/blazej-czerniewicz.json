@@ -1,7 +1,8 @@
 {
-  "fullName": "BLAZEJ CZERNIEWICZ",
+  "fullName": "Blazej Czerniewicz",
   "sourceUrl": "https://basketball.eurobasket.com/player/Blazej-Czerniewicz/513513",
   "height": "6'6'",
+  "college": "College ENMU",
   "currentTeam": "Slask",
   "careerHistory": [
     {
@@ -58,12 +59,22 @@
       "year": "25-26",
       "team": "Slask",
       "league": "POL-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Slask",
+      "league": "Eurocup-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Slask",
+      "league": "POL-1"
     }
   ],
-  "_lastVerified": "2026-05-31T08:19:30.333Z",
+  "_lastVerified": "2026-12-20T10:44:33.618Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-05-31T08:19:30.333Z"
+  "cachedAt": "2026-12-20T10:44:33.618Z"
 }

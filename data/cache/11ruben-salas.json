@@ -2,7 +2,7 @@
   "fullName": "#11Ruben Salas",
   "sourceUrl": "https://basketball.eurobasket.com/player/Ruben-Salas/587406",
   "height": "6'10'",
-  "currentTeam": "Ponferrada",
+  "currentTeam": "Jaen FS",
   "careerHistory": [
     {
       "year": "20-21",
@@ -36,19 +36,24 @@
     },
     {
       "year": "25-26",
+      "team": "Jaen FS",
+      "league": "ESP-4"
+    },
+    {
+      "year": "25-26",
       "team": "Ponferrada",
       "league": "ESP-3"
     },
     {
-      "year": "25-26",
+      "year": "26-27",
       "team": "Jaen FS",
-      "league": "ESP-4"
+      "league": "ESP-3"
     }
   ],
-  "_lastVerified": "2026-07-26T09:54:57.422Z",
+  "_lastVerified": "2026-12-20T11:52:55.051Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T09:54:57.422Z"
+  "cachedAt": "2026-12-20T11:52:55.051Z"
 }

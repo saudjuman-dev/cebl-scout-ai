@@ -3,7 +3,7 @@
   "sourceUrl": "https://basketball.eurobasket.com/player/Jaleen-Smith/302273",
   "height": "6'3'",
   "college": "University Games European Championships World Championships U21 European Championships U18 European Championships U16 Youth Olympic Games",
-  "currentTeam": "Turk Telekom",
+  "currentTeam": "H.Jerusalem",
   "careerHistory": [
     {
       "year": "13-14",
@@ -134,12 +134,22 @@
       "year": "25-26",
       "team": "Turk Telekom",
       "league": "TUR-1"
+    },
+    {
+      "year": "26-27",
+      "team": "H.Jerusalem",
+      "league": "ISR-1"
+    },
+    {
+      "year": "26-27",
+      "team": "H.Jerusalem",
+      "league": "Eurocup-1"
     }
   ],
-  "_lastVerified": "2026-08-09T04:46:14.110Z",
+  "_lastVerified": "2026-12-20T10:29:09.496Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-08-09T04:46:14.110Z"
+  "cachedAt": "2026-12-20T10:29:09.496Z"
 }

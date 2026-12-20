@@ -3,7 +3,7 @@
   "sourceUrl": "https://basketball.eurobasket.com/player/Lorenzo-Penna/333164",
   "height": "5'11'",
   "college": "University Games European Championships Olympic Games World Cup U17 European Championships U16",
-  "currentTeam": "Livorno Libertas",
+  "currentTeam": "Livorno",
   "careerHistory": [
     {
       "year": "15-16",
@@ -57,14 +57,19 @@
     },
     {
       "year": "25-26",
-      "team": "Livorno Libertas",
+      "team": "Akern Libertas",
+      "league": "ITA-2"
+    },
+    {
+      "year": "26-27",
+      "team": "Livorno",
       "league": "ITA-2"
     }
   ],
-  "_lastVerified": "2026-07-26T09:21:55.795Z",
+  "_lastVerified": "2026-12-20T11:32:18.724Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T09:21:55.795Z"
+  "cachedAt": "2026-12-20T11:32:18.724Z"
 }

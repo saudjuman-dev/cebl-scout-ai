@@ -1,7 +1,8 @@
 {
-  "fullName": "CORNELIUS HUDSON",
-  "sourceUrl": "https://basketball.eurobasket.com/player/Cornelius-Hudson/342599",
+  "fullName": "Cornelius Hudson",
+  "sourceUrl": "https://basketball.asia-basket.com/player/Cornelius-Hudson/342599",
   "height": "6'7'",
+  "college": "College Wake Forest",
   "currentTeam": "FC Porto",
   "careerHistory": [
     {
@@ -61,7 +62,7 @@
     },
     {
       "year": "23-24",
-      "team": "Vitoria SC",
+      "team": "Vitoria",
       "league": "POR-1"
     },
     {
@@ -81,19 +82,19 @@
     },
     {
       "year": "25-26",
-      "team": "Valcea",
-      "league": "ROM-1"
+      "team": "FC Porto",
+      "league": "POR-1"
     },
     {
       "year": "25-26",
-      "team": "FC Porto",
-      "league": "POR-1"
+      "team": "Valcea",
+      "league": "ROM-1"
     }
   ],
-  "_lastVerified": "2026-05-31T08:28:09.284Z",
+  "_lastVerified": "2026-12-20T11:13:47.609Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-05-31T08:28:09.284Z"
+  "cachedAt": "2026-12-20T11:13:47.609Z"
 }

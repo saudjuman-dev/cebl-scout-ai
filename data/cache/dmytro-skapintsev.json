@@ -1,9 +1,8 @@
 {
-  "fullName": "DMYTRO SKAPINTSEV",
+  "fullName": "Dmytro Skapintsev",
   "sourceUrl": "https://basketball.eurobasket.com/player/Dmytro-Skapintsev/334651",
   "height": "7'1'",
-  "college": "University Games European Championships World Championships U21 European Championships U18 European Championships U16 Youth Olympic Games DMYTRO SKAPINTSEV basketball profile Uniform",
-  "currentTeam": "H.Jerusalem",
+  "currentTeam": "Coruna",
   "careerHistory": [
     {
       "year": "15-16",
@@ -129,12 +128,17 @@
       "year": "25-26",
       "team": "H.Jerusalem",
       "league": "ISR-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Coruna",
+      "league": "ESP-1"
     }
   ],
-  "_lastVerified": "2026-05-31T08:09:05.342Z",
+  "_lastVerified": "2026-12-20T09:44:06.909Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-05-31T08:09:05.342Z"
+  "cachedAt": "2026-12-20T09:44:06.909Z"
 }

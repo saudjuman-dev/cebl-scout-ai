@@ -7,27 +7,27 @@
   "careerHistory": [
     {
       "year": "17-18",
-      "team": "UALR",
+      "team": "Little Rock",
       "league": "NCAA1"
     },
     {
       "year": "18-19",
-      "team": "UALR",
+      "team": "Little Rock",
       "league": "NCAA2"
     },
     {
       "year": "18-19",
-      "team": "UALR",
+      "team": "Little Rock",
       "league": "NCAA1"
     },
     {
       "year": "19-20",
-      "team": "UALR",
+      "team": "Little Rock",
       "league": "NCAA1"
     },
     {
       "year": "20-21",
-      "team": "UALR",
+      "team": "Little Rock",
       "league": "NCAA1"
     },
     {
@@ -84,12 +84,22 @@
       "year": "25-26",
       "team": "Turk Telekom",
       "league": "TUR-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Turk Telekom",
+      "league": "TUR-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Turk Telekom",
+      "league": "Eurocup-1"
     }
   ],
-  "_lastVerified": "2026-08-09T04:42:13.957Z",
+  "_lastVerified": "2026-12-20T10:21:00.040Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-08-09T04:42:13.957Z"
+  "cachedAt": "2026-12-20T10:21:00.040Z"
 }

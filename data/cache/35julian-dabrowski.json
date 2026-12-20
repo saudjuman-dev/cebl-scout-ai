@@ -1,0 +1,60 @@
+{
+  "fullName": "#35Julian Dabrowski",
+  "sourceUrl": "https://basketball.usbasket.com/player/Julian-Dabrowski/701225",
+  "height": "6'10'",
+  "college": "University of California",
+  "currentTeam": "UC Davis",
+  "careerHistory": [
+    {
+      "year": "23-24",
+      "team": "Legia",
+      "league": "POL-5"
+    },
+    {
+      "year": "23-24",
+      "team": "Legia II",
+      "league": "POL-3"
+    },
+    {
+      "year": "24-25",
+      "team": "Legia",
+      "league": "POL-1"
+    },
+    {
+      "year": "24-25",
+      "team": "Legia",
+      "league": "POL-5"
+    },
+    {
+      "year": "24-25",
+      "team": "Legia II",
+      "league": "POL-3"
+    },
+    {
+      "year": "24-25",
+      "team": "Legia",
+      "league": "ENBL-1"
+    },
+    {
+      "year": "25-26",
+      "team": "Legia",
+      "league": "POL-1"
+    },
+    {
+      "year": "25-26",
+      "team": "Legia II",
+      "league": "POL-3"
+    },
+    {
+      "year": "26-27",
+      "team": "UC Davis",
+      "league": "NCAA1"
+    }
+  ],
+  "_lastVerified": "2026-12-20T10:50:35.156Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T10:50:35.156Z"
+}

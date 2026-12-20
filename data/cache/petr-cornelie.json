@@ -1,8 +1,9 @@
 {
-  "fullName": "PETR CORNELIE",
-  "sourceUrl": "https://basketball.eurobasket.com/player/Petr-Cornelie/225468",
+  "fullName": "Petr Cornelie",
+  "sourceUrl": "https://basketball.asia-basket.com/player/Petr-Cornelie/225468",
   "height": "6'11'",
-  "currentTeam": "Erokspor",
+  "college": "University Games",
+  "currentTeam": "Shanxi L.",
   "careerHistory": [
     {
       "year": "13-14",
@@ -113,12 +114,17 @@
       "year": "25-26",
       "team": "Erokspor",
       "league": "TUR-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Shanxi L.",
+      "league": "CHN-1"
     }
   ],
-  "_lastVerified": "2026-05-31T07:55:44.168Z",
+  "_lastVerified": "2026-12-20T10:23:58.039Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-05-31T07:55:44.168Z"
+  "cachedAt": "2026-12-20T10:23:58.039Z"
 }

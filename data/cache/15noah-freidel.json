@@ -3,7 +3,7 @@
   "sourceUrl": "https://basketball.eurobasket.com/player/Noah-Freidel/506364",
   "height": "6'4'",
   "college": "College JMU",
-  "currentTeam": "King",
+  "currentTeam": "Peristeri",
   "careerHistory": [
     {
       "year": "19-20",
@@ -44,12 +44,22 @@
       "year": "25-26",
       "team": "King",
       "league": "POL-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Peristeri",
+      "league": "BCL-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Peristeri",
+      "league": "GRE-1"
     }
   ],
-  "_lastVerified": "2026-07-26T08:19:57.533Z",
+  "_lastVerified": "2026-12-20T10:46:55.917Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T08:19:57.533Z"
+  "cachedAt": "2026-12-20T10:46:55.917Z"
 }

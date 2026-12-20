@@ -3,7 +3,7 @@
   "sourceUrl": "https://basketball.eurobasket.com/player/Nate-Johnson/402587",
   "height": "6'4'",
   "college": "University Games European Championships Olympic Games European Championships U16 Nate JohnsonBasketball Player ProfileHeight193cm",
-  "currentTeam": "Sassari",
+  "currentTeam": "Oldenburg",
   "careerHistory": [
     {
       "year": "16-17",
@@ -82,8 +82,13 @@
     },
     {
       "year": "25-26",
-      "team": "Sassari",
+      "team": "Dinamo Sassari",
       "league": "FEL-1"
+    },
+    {
+      "year": "25-26",
+      "team": "Dinamo Sassari",
+      "league": "ITA-1"
     },
     {
       "year": "25-26",
@@ -91,15 +96,20 @@
       "league": "CHN-2"
     },
     {
-      "year": "25-26",
-      "team": "Sassari",
-      "league": "ITA-1"
+      "year": "26-27",
+      "team": "Oldenburg",
+      "league": "GER-20"
+    },
+    {
+      "year": "26-27",
+      "team": "Oldenburg",
+      "league": "GER-1"
     }
   ],
-  "_lastVerified": "2026-07-26T07:08:37.114Z",
+  "_lastVerified": "2026-12-20T09:19:45.189Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T07:08:37.114Z"
+  "cachedAt": "2026-12-20T09:19:45.189Z"
 }

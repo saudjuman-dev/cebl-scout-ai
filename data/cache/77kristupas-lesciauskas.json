@@ -2,7 +2,7 @@
   "fullName": "#77Kristupas Lesciauskas",
   "sourceUrl": "https://basketball.eurobasket.com/player/Kristupas-Lesciauskas/617729",
   "height": "6'3'",
-  "currentTeam": "Neptunas",
+  "currentTeam": "Gargzdai",
   "careerHistory": [
     {
       "year": "21-22",
@@ -51,19 +51,24 @@
     },
     {
       "year": "25-26",
+      "team": "Neptunas",
+      "league": "LTU-1"
+    },
+    {
+      "year": "25-26",
       "team": "Neptunas-Akv.",
       "league": "LTU-2"
     },
     {
-      "year": "25-26",
-      "team": "Neptunas",
+      "year": "26-27",
+      "team": "Gargzdai",
       "league": "LTU-1"
     }
   ],
-  "_lastVerified": "2026-07-26T08:29:31.591Z",
+  "_lastVerified": "2026-12-20T10:53:49.946Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T08:29:31.591Z"
+  "cachedAt": "2026-12-20T10:53:49.946Z"
 }

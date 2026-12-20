@@ -1,0 +1,69 @@
+{
+  "fullName": "#1Jone Pedro",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Jone-Pedro/208664",
+  "height": "6'10'",
+  "currentTeam": "Povoa",
+  "careerHistory": [
+    {
+      "year": "10-11",
+      "team": "Alges",
+      "league": "POR-2"
+    },
+    {
+      "year": "2015",
+      "team": "1 De Agosto",
+      "league": "ACC-1"
+    },
+    {
+      "year": "18-19",
+      "team": "Galitos-Barreiro",
+      "league": "POR-1"
+    },
+    {
+      "year": "18-19",
+      "team": "Galitos-Barreiro",
+      "league": "POR-1"
+    },
+    {
+      "year": "20-21",
+      "team": "P.Luanda",
+      "league": "theBAL-1"
+    },
+    {
+      "year": "21-22",
+      "team": "P.Luanda",
+      "league": "theBAL-1"
+    },
+    {
+      "year": "23-24",
+      "team": "P.Luanda",
+      "league": "ANG-1"
+    },
+    {
+      "year": "2024",
+      "team": "P.Luanda",
+      "league": "theBAL-1"
+    },
+    {
+      "year": "24-25",
+      "team": "Fibwi Palma",
+      "league": "ESP-3"
+    },
+    {
+      "year": "24-25",
+      "team": "Interclube",
+      "league": "ANG-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Povoa",
+      "league": "POR-1"
+    }
+  ],
+  "_lastVerified": "2026-12-20T11:08:57.630Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T11:08:57.630Z"
+}

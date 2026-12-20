@@ -48,12 +48,17 @@
       "year": "25-26",
       "team": "Portimonense",
       "league": "POR-2"
+    },
+    {
+      "year": "26-27",
+      "team": "Portimonense",
+      "league": "POR-1"
     }
   ],
-  "_lastVerified": "2026-08-09T04:54:29.390Z",
+  "_lastVerified": "2026-12-20T11:10:21.963Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-08-09T04:54:29.390Z"
+  "cachedAt": "2026-12-20T11:10:21.963Z"
 }

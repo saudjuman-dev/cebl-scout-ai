@@ -3,7 +3,7 @@
   "sourceUrl": "https://basketball.eurobasket.com/player/Martyce-Kimbrough/347719",
   "height": "6'1'",
   "college": "College Findlay",
-  "currentTeam": "Bydgoszcz",
+  "currentTeam": "Astoria",
   "careerHistory": [
     {
       "year": "14-15",
@@ -74,12 +74,17 @@
       "year": "25-26",
       "team": "Enea Astoria",
       "league": "POL-2"
+    },
+    {
+      "year": "26-27",
+      "team": "Astoria",
+      "league": "POL-1"
     }
   ],
-  "_lastVerified": "2026-08-09T04:48:19.136Z",
+  "_lastVerified": "2026-12-20T10:39:45.118Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-08-09T04:48:19.136Z"
+  "cachedAt": "2026-12-20T10:39:45.118Z"
 }

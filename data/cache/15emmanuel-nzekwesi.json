@@ -3,7 +3,7 @@
   "sourceUrl": "https://basketball.eurobasket.com/player/Emmanuel-Nzekwesi/337242",
   "height": "6'8'",
   "college": "College ORU",
-  "currentTeam": "Oradea",
+  "currentTeam": "Juventus",
   "careerHistory": [
     {
       "year": "16-17",
@@ -98,18 +98,28 @@
     {
       "year": "25-26",
       "team": "Oradea",
-      "league": "ROM-20"
+      "league": "ROM-1"
     },
     {
       "year": "25-26",
       "team": "Oradea",
-      "league": "ROM-1"
+      "league": "ROM-20"
+    },
+    {
+      "year": "26-27",
+      "team": "Juventus",
+      "league": "BCL-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Juventus",
+      "league": "LTU-1"
     }
   ],
-  "_lastVerified": "2026-07-26T08:19:04.361Z",
+  "_lastVerified": "2026-12-20T11:01:54.161Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T08:19:04.361Z"
+  "cachedAt": "2026-12-20T11:01:54.161Z"
 }

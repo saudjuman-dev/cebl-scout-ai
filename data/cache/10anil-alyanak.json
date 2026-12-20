@@ -1,0 +1,59 @@
+{
+  "fullName": "#10Anil Alyanak",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Anil-Alyanak/737412",
+  "height": "6'9'",
+  "currentTeam": "Turk Telekom",
+  "careerHistory": [
+    {
+      "year": "24-25",
+      "team": "Mersin",
+      "league": "TUR-1"
+    },
+    {
+      "year": "24-25",
+      "team": "Tarsus",
+      "league": "TUR-4"
+    },
+    {
+      "year": "24-25",
+      "team": "Dubai Basketball Aca",
+      "league": "ANGT-1"
+    },
+    {
+      "year": "25-26",
+      "team": "Mersin",
+      "league": "BCL-1"
+    },
+    {
+      "year": "25-26",
+      "team": "Mersin",
+      "league": "TUR-1"
+    },
+    {
+      "year": "25-26",
+      "team": "Tarsus",
+      "league": "TUR-4"
+    },
+    {
+      "year": "25-26",
+      "team": "NGT Abu Dhabi",
+      "league": "ANGT-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Turk Telekom",
+      "league": "TUR-4"
+    },
+    {
+      "year": "26-27",
+      "team": "Turk Telekom",
+      "league": "TUR-1"
+    }
+  ],
+  "_lastVerified": "2026-12-20T10:21:08.304Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T10:21:08.304Z"
+}

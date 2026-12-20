@@ -94,12 +94,17 @@
       "year": "25-26",
       "team": "Anadolu Efes",
       "league": "TUR-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Anadolu Efes",
+      "league": "TUR-1"
     }
   ],
-  "_lastVerified": "2026-08-09T04:42:04.271Z",
+  "_lastVerified": "2026-12-20T10:14:54.610Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-08-09T04:42:04.271Z"
+  "cachedAt": "2026-12-20T10:14:54.610Z"
 }

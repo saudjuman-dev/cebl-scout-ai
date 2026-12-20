@@ -3,7 +3,7 @@
   "sourceUrl": "https://basketball.eurobasket.com/player/John-Bryant/91754",
   "height": "6'11'",
   "college": "University Games European Championships Olympic Games European Championships U16",
-  "currentTeam": "Weissenfels",
+  "currentTeam": "Wolmirstedt",
   "careerHistory": [
     {
       "year": "09-10",
@@ -153,6 +153,11 @@
     {
       "year": "25-26",
       "team": "Weissenfels",
+      "league": "GER-1"
+    },
+    {
+      "year": "25-26",
+      "team": "Weissenfels",
       "league": "GER-20"
     },
     {
@@ -161,15 +166,15 @@
       "league": "ENBL-1"
     },
     {
-      "year": "25-26",
-      "team": "Weissenfels",
-      "league": "GER-1"
+      "year": "26-27",
+      "team": "Wolmirstedt",
+      "league": "GER-2"
     }
   ],
-  "_lastVerified": "2026-07-26T06:22:01.703Z",
+  "_lastVerified": "2026-12-20T11:15:32.547Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T06:22:01.703Z"
+  "cachedAt": "2026-12-20T11:15:32.547Z"
 }

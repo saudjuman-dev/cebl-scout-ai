@@ -1,0 +1,45 @@
+{
+  "fullName": "#30Bryce Baez",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Bryce-Baez/693655",
+  "height": "6'7'",
+  "college": "College Edinboro",
+  "currentTeam": "Zamora",
+  "careerHistory": [
+    {
+      "year": "22-23",
+      "team": "Olive-Harvey",
+      "league": "JUCO"
+    },
+    {
+      "year": "23-24",
+      "team": "N.Platte CC",
+      "league": "JUCO"
+    },
+    {
+      "year": "24-25",
+      "team": "Edinboro",
+      "league": "NCAA2"
+    },
+    {
+      "year": "25-26",
+      "team": "Edinboro",
+      "league": "NCAA2"
+    },
+    {
+      "year": "2026",
+      "team": "Reales",
+      "league": "DOM-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Zamora",
+      "league": "ESP-2"
+    }
+  ],
+  "_lastVerified": "2026-12-20T11:49:22.757Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T11:49:22.757Z"
+}

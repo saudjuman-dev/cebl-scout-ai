@@ -52,14 +52,19 @@
     },
     {
       "year": "25-26",
+      "team": "Reale Mutua TO",
+      "league": "ITA-2"
+    },
+    {
+      "year": "26-27",
       "team": "Torino",
       "league": "ITA-2"
     }
   ],
-  "_lastVerified": "2026-07-26T09:25:09.932Z",
+  "_lastVerified": "2026-12-20T11:35:07.209Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T09:25:09.932Z"
+  "cachedAt": "2026-12-20T11:35:07.209Z"
 }

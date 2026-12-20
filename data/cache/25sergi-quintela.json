@@ -93,12 +93,17 @@
       "year": "25-26",
       "team": "Monbus OB",
       "league": "ESP-2"
+    },
+    {
+      "year": "26-27",
+      "team": "Obradoiro",
+      "league": "ESP-1"
     }
   ],
-  "_lastVerified": "2026-08-09T04:39:01.862Z",
+  "_lastVerified": "2026-12-20T09:43:42.195Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-08-09T04:39:01.862Z"
+  "cachedAt": "2026-12-20T09:43:42.195Z"
 }

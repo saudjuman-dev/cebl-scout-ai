@@ -2,7 +2,7 @@
   "fullName": "#6Yago Carrera",
   "sourceUrl": "https://basketball.eurobasket.com/player/Yago-Carrera/658469",
   "height": "6'8'",
-  "currentTeam": "Portugal",
+  "currentTeam": "FC Porto",
   "careerHistory": [
     {
       "year": "24-25",
@@ -17,18 +17,28 @@
     {
       "year": "25-26",
       "team": "FC Porto",
-      "league": "POR-1"
+      "league": "FEL-1"
     },
     {
       "year": "25-26",
       "team": "FC Porto",
-      "league": "FEL-1"
+      "league": "POR-1"
+    },
+    {
+      "year": "26-27",
+      "team": "FC Porto",
+      "league": "BCL-1"
+    },
+    {
+      "year": "26-27",
+      "team": "FC Porto",
+      "league": "POR-1"
     }
   ],
-  "_lastVerified": "2026-07-26T08:42:10.454Z",
+  "_lastVerified": "2026-12-20T11:13:27.884Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T08:42:10.454Z"
+  "cachedAt": "2026-12-20T11:13:27.884Z"
 }

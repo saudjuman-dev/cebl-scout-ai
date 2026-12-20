@@ -3,7 +3,7 @@
   "sourceUrl": "https://basketball.eurobasket.com/player/Jacob-Hutson/564083",
   "height": "6'11'",
   "college": "College UNI",
-  "currentTeam": "Ormanspor",
+  "currentTeam": "Iraklis",
   "careerHistory": [
     {
       "year": "20-21",
@@ -49,12 +49,22 @@
       "year": "25-26",
       "team": "UNI",
       "league": "NCAA1"
+    },
+    {
+      "year": "26-27",
+      "team": "Iraklis",
+      "league": "FEL-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Iraklis",
+      "league": "GRE-1"
     }
   ],
-  "_lastVerified": "2026-08-02T06:26:19.355Z",
+  "_lastVerified": "2026-12-20T09:58:38.999Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-08-02T06:26:19.355Z"
+  "cachedAt": "2026-12-20T09:58:38.999Z"
 }

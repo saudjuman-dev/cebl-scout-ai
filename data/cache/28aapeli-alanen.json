@@ -84,12 +84,17 @@
       "year": "25-26",
       "team": "Bisons",
       "league": "FIN-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Bisons",
+      "league": "FIN-1"
     }
   ],
-  "_lastVerified": "2026-08-02T07:10:53.163Z",
+  "_lastVerified": "2026-12-20T12:08:45.799Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-08-02T07:10:53.163Z"
+  "cachedAt": "2026-12-20T12:08:45.799Z"
 }

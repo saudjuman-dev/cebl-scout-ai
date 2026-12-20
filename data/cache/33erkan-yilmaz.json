@@ -1,7 +1,7 @@
 {
   "fullName": "#33Erkan Yilmaz",
   "sourceUrl": "https://basketball.eurobasket.com/player/Erkan-Yilmaz/83112",
-  "height": "6'4'",
+  "height": "6'6'",
   "currentTeam": "Anadolu Efes",
   "careerHistory": [
     {
@@ -103,12 +103,22 @@
       "year": "25-26",
       "team": "Anadolu Efes",
       "league": "TUR-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Anadolu Efes",
+      "league": "TUR-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Anadolu Efes",
+      "league": "EUROL-1"
     }
   ],
-  "_lastVerified": "2026-08-09T04:41:54.067Z",
+  "_lastVerified": "2026-12-20T10:15:05.345Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-08-09T04:41:54.067Z"
+  "cachedAt": "2026-12-20T10:15:05.345Z"
 }

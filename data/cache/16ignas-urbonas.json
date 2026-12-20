@@ -1,7 +1,7 @@
 {
   "fullName": "#16Ignas Urbonas",
   "sourceUrl": "https://basketball.eurobasket.com/player/Ignas-Urbonas/705981",
-  "height": "6'6'",
+  "height": "6'7'",
   "currentTeam": "Rytas",
   "careerHistory": [
     {
@@ -56,19 +56,34 @@
     },
     {
       "year": "25-26",
+      "team": "Rytas",
+      "league": "LTU-1"
+    },
+    {
+      "year": "25-26",
       "team": "Rytas 2",
       "league": "LTU-2"
     },
     {
-      "year": "25-26",
+      "year": "2026",
+      "team": "Rytas",
+      "league": "IntCup-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Rytas",
+      "league": "BCL-1"
+    },
+    {
+      "year": "26-27",
       "team": "Rytas",
       "league": "LTU-1"
     }
   ],
-  "_lastVerified": "2026-07-26T08:32:52.513Z",
+  "_lastVerified": "2026-12-20T11:03:19.106Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T08:32:52.513Z"
+  "cachedAt": "2026-12-20T11:03:19.106Z"
 }

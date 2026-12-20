@@ -1,0 +1,64 @@
+{
+  "fullName": "#23Lucas Sigismonti",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Lucas-Sigismonti/518976",
+  "height": "6'7'",
+  "currentTeam": "Jaen FS",
+  "careerHistory": [
+    {
+      "year": "19-20",
+      "team": "Baskonia B",
+      "league": "ESP-4"
+    },
+    {
+      "year": "20-21",
+      "team": "Baskonia B",
+      "league": "ESP-4"
+    },
+    {
+      "year": "20-21",
+      "team": "Fundacion 5 11",
+      "league": "ESP-5"
+    },
+    {
+      "year": "21-22",
+      "team": "Baskonia B",
+      "league": "ESP-4"
+    },
+    {
+      "year": "22-23",
+      "team": "ZA Enamora",
+      "league": "ESP-3"
+    },
+    {
+      "year": "23-24",
+      "team": "Caceres Lith.Ib.",
+      "league": "ESP-4"
+    },
+    {
+      "year": "23-24",
+      "team": "CB Caceres",
+      "league": "ESP-2"
+    },
+    {
+      "year": "24-25",
+      "team": "Jaen FS",
+      "league": "ESP-4"
+    },
+    {
+      "year": "25-26",
+      "team": "Jaen FS",
+      "league": "ESP-4"
+    },
+    {
+      "year": "26-27",
+      "team": "Jaen FS",
+      "league": "ESP-3"
+    }
+  ],
+  "_lastVerified": "2026-12-20T11:52:50.071Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T11:52:50.071Z"
+}

@@ -1,9 +1,9 @@
 {
   "fullName": "#75Niccolo Filoni",
   "sourceUrl": "https://basketball.eurobasket.com/player/Niccolo-Filoni/425465",
-  "height": "6'5'",
+  "height": "6'6'",
   "college": "University Games European Championships Olympic Games World Cup U17 European Championships U16",
-  "currentTeam": "Livorno Libertas",
+  "currentTeam": "Livorno",
   "careerHistory": [
     {
       "year": "19-20",
@@ -39,12 +39,17 @@
       "year": "25-26",
       "team": "Akern Libertas",
       "league": "ITA-2"
+    },
+    {
+      "year": "26-27",
+      "team": "Livorno",
+      "league": "ITA-2"
     }
   ],
-  "_lastVerified": "2026-08-09T05:02:57.655Z",
+  "_lastVerified": "2026-12-20T11:32:21.347Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-08-09T05:02:57.655Z"
+  "cachedAt": "2026-12-20T11:32:21.347Z"
 }

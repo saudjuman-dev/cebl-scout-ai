@@ -1,0 +1,130 @@
+{
+  "fullName": "#15John Egbunu",
+  "sourceUrl": "https://basketball.eurobasket.com/player/John-Egbunu/302325",
+  "height": "6'11'",
+  "college": "College Florida",
+  "currentTeam": "Slask",
+  "careerHistory": [
+    {
+      "year": "15-16",
+      "team": "Florida",
+      "league": "NCAA1"
+    },
+    {
+      "year": "16-17",
+      "team": "Florida",
+      "league": "NCAA1"
+    },
+    {
+      "year": "17-18",
+      "team": "Florida",
+      "league": "NCAA1"
+    },
+    {
+      "year": "19-20",
+      "team": "Long Island N.",
+      "league": "G League"
+    },
+    {
+      "year": "20-21",
+      "team": "Sonic Boom KT",
+      "league": "KOR-1"
+    },
+    {
+      "year": "20-21",
+      "team": "OpenjobMetis",
+      "league": "ITA-1"
+    },
+    {
+      "year": "2021",
+      "team": "Minnesota T.",
+      "league": "NBA"
+    },
+    {
+      "year": "21-22",
+      "team": "OpenjobMetis",
+      "league": "ITA-20"
+    },
+    {
+      "year": "21-22",
+      "team": "H.Jerusalem",
+      "league": "BCL-1"
+    },
+    {
+      "year": "21-22",
+      "team": "OpenjobMetis",
+      "league": "ITA-1"
+    },
+    {
+      "year": "21-22",
+      "team": "H.Jerusalem",
+      "league": "ISR-1"
+    },
+    {
+      "year": "22-23",
+      "team": "Gaziantep",
+      "league": "FEL-1"
+    },
+    {
+      "year": "22-23",
+      "team": "Gaziantep",
+      "league": "TUR-1"
+    },
+    {
+      "year": "23-24",
+      "team": "ASVEL",
+      "league": "EUROL-1"
+    },
+    {
+      "year": "23-24",
+      "team": "ASVEL",
+      "league": "FRA-1"
+    },
+    {
+      "year": "23-24",
+      "team": "Ningbo R.",
+      "league": "CHN-1"
+    },
+    {
+      "year": "24-25",
+      "team": "Napoli",
+      "league": "ITA-1"
+    },
+    {
+      "year": "24-25",
+      "team": "Rio Breogan",
+      "league": "ESP-1"
+    },
+    {
+      "year": "24-25",
+      "team": "Shanghai",
+      "league": "CHN-1"
+    },
+    {
+      "year": "2025",
+      "team": "Meralco Bolts",
+      "league": "BCLASIA-1"
+    },
+    {
+      "year": "25-26",
+      "team": "Mobis Phoebus",
+      "league": "KOR-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Slask",
+      "league": "Eurocup-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Slask",
+      "league": "POL-1"
+    }
+  ],
+  "_lastVerified": "2026-12-20T10:44:07.809Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T10:44:07.809Z"
+}

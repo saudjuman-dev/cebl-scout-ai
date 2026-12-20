@@ -1,0 +1,49 @@
+{
+  "fullName": "#14Szymon Soszynski",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Szymon-Soszynski/548979",
+  "height": "6'4'",
+  "currentTeam": "Stal",
+  "careerHistory": [
+    {
+      "year": "21-22",
+      "team": "Hutnik Wwa",
+      "league": "POL-3"
+    },
+    {
+      "year": "22-23",
+      "team": "Energa Wwa",
+      "league": "POL-3"
+    },
+    {
+      "year": "23-24",
+      "team": "Energa Wwa",
+      "league": "POL-3"
+    },
+    {
+      "year": "24-25",
+      "team": "AWF Wwa",
+      "league": "POL-3"
+    },
+    {
+      "year": "25-26",
+      "team": "AWF Wwa",
+      "league": "POL-3"
+    },
+    {
+      "year": "26-27",
+      "team": "Pleszew",
+      "league": "POL-3"
+    },
+    {
+      "year": "26-27",
+      "team": "Stal",
+      "league": "POL-1"
+    }
+  ],
+  "_lastVerified": "2026-12-20T10:42:55.241Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T10:42:55.241Z"
+}

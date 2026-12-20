@@ -1,8 +1,8 @@
 {
   "fullName": "#8Ricardo Costa",
   "sourceUrl": "https://basketball.eurobasket.com/player/Ricardo-Costa/687639",
-  "height": "6'1'",
-  "currentTeam": "Vitoria SC",
+  "height": "6'3'",
+  "currentTeam": "Vitoria",
   "careerHistory": [
     {
       "year": "23-24",
@@ -18,12 +18,17 @@
       "year": "25-26",
       "team": "Vitoria",
       "league": "POR-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Vitoria",
+      "league": "POR-1"
     }
   ],
-  "_lastVerified": "2026-08-09T04:55:14.830Z",
+  "_lastVerified": "2026-12-20T11:09:42.512Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-08-09T04:55:14.830Z"
+  "cachedAt": "2026-12-20T11:09:42.512Z"
 }

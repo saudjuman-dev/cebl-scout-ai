@@ -2,8 +2,8 @@
   "fullName": "#15Maks Klanjscek",
   "sourceUrl": "https://basketball.eurobasket.com/player/Maks-Klanjscek/366732",
   "height": "6'5'",
-  "college": "College Oklahoma",
-  "currentTeam": "Neptunas",
+  "college": "University Games European Championships Olympic Games World Cup U17 European Championships U16",
+  "currentTeam": "Brescia",
   "careerHistory": [
     {
       "year": "17-18",
@@ -42,19 +42,24 @@
     },
     {
       "year": "25-26",
-      "team": "Union Mons",
-      "league": "BNXT-1"
+      "team": "Neptunas",
+      "league": "LTU-1"
     },
     {
       "year": "25-26",
-      "team": "Neptunas",
-      "league": "LTU-1"
+      "team": "Mons-Hainaut",
+      "league": "BNXT-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Brescia",
+      "league": "ITA-3"
     }
   ],
-  "_lastVerified": "2026-07-26T08:29:24.144Z",
+  "_lastVerified": "2026-12-20T11:00:17.120Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T08:29:24.144Z"
+  "cachedAt": "2026-12-20T11:00:17.120Z"
 }

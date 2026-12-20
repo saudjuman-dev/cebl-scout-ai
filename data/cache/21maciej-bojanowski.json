@@ -1,7 +1,7 @@
 {
   "fullName": "#21Maciej Bojanowski",
   "sourceUrl": "https://basketball.eurobasket.com/player/Maciej-Bojanowski/311102",
-  "height": "6'6'",
+  "height": "6'7'",
   "currentTeam": "Gornik",
   "careerHistory": [
     {
@@ -103,12 +103,17 @@
       "year": "25-26",
       "team": "Gornik",
       "league": "POL-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Gornik",
+      "league": "POL-1"
     }
   ],
-  "_lastVerified": "2026-08-09T04:48:52.591Z",
+  "_lastVerified": "2026-12-20T10:38:53.491Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-08-09T04:48:52.591Z"
+  "cachedAt": "2026-12-20T10:38:53.491Z"
 }

@@ -3,7 +3,7 @@
   "sourceUrl": "https://basketball.eurobasket.com/player/Yavuz-Gultekin/387876",
   "height": "6'7'",
   "college": "College San Diego",
-  "currentTeam": "Bursaspor",
+  "currentTeam": "Karsiyaka",
   "careerHistory": [
     {
       "year": "19-20",
@@ -57,6 +57,11 @@
     },
     {
       "year": "25-26",
+      "team": "Turk Telekom",
+      "league": "Eurocup-1"
+    },
+    {
+      "year": "25-26",
       "team": "Bursaspor",
       "league": "TUR-1"
     },
@@ -66,15 +71,15 @@
       "league": "TUR-1"
     },
     {
-      "year": "25-26",
-      "team": "Turk Telekom",
-      "league": "Eurocup-1"
+      "year": "26-27",
+      "team": "Karsiyaka",
+      "league": "TUR-1"
     }
   ],
-  "_lastVerified": "2026-07-26T08:05:38.700Z",
+  "_lastVerified": "2026-12-20T10:21:34.985Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T08:05:38.700Z"
+  "cachedAt": "2026-12-20T10:21:34.985Z"
 }

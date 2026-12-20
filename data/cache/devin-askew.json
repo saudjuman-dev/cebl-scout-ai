@@ -3,7 +3,7 @@
   "sourceUrl": "https://basketball.eurobasket.com/player/Devin-Askew/457271",
   "height": "6'5'",
   "college": "University Games European Championships Olympic Games European Championships U16 Devin AskewBasketball Player ProfileHeight196cm",
-  "currentTeam": "Phoenix S.",
+  "currentTeam": "Braunschweig",
   "careerHistory": [
     {
       "year": "20-21",
@@ -44,12 +44,22 @@
       "year": "2026",
       "team": "Phoenix Suns",
       "league": "NBA"
+    },
+    {
+      "year": "26-27",
+      "team": "Braunschweig",
+      "league": "GER-20"
+    },
+    {
+      "year": "26-27",
+      "team": "Braunschweig",
+      "league": "GER-1"
     }
   ],
-  "_lastVerified": "2026-08-02T06:13:20.078Z",
+  "_lastVerified": "2026-12-20T09:20:47.077Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-08-02T06:13:20.078Z"
+  "cachedAt": "2026-12-20T09:20:47.077Z"
 }

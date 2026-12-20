@@ -3,7 +3,7 @@
   "sourceUrl": "https://basketball.eurobasket.com/player/Niv-Misgav/346419",
   "height": "5'11'",
   "college": "University Games European Championships World Championships U21 European Championships U18 European Championships U16 Youth Olympic Games",
-  "currentTeam": "H.Gilboa Galil",
+  "currentTeam": "H.HaEmek",
   "careerHistory": [
     {
       "year": "16-17",
@@ -97,14 +97,19 @@
     },
     {
       "year": "25-26",
-      "team": "H.Gilboa Galil",
+      "team": "H.HaEmek",
+      "league": "ISR-1"
+    },
+    {
+      "year": "26-27",
+      "team": "H.HaEmek",
       "league": "ISR-1"
     }
   ],
-  "_lastVerified": "2026-08-09T04:46:28.399Z",
+  "_lastVerified": "2026-12-20T10:35:28.134Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-08-09T04:46:28.399Z"
+  "cachedAt": "2026-12-20T10:35:28.134Z"
 }

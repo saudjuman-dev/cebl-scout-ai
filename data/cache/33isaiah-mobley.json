@@ -2,8 +2,8 @@
   "fullName": "#33Isaiah Mobley",
   "sourceUrl": "https://basketball.eurobasket.com/player/Isaiah-Mobley/424146",
   "height": "6'8'",
-  "college": "University Games European Championships World Championships U21 European Championships U18 European Championships U16 Youth Olympic Games",
-  "currentTeam": "Manisa",
+  "college": "College USC",
+  "currentTeam": "Manresa",
   "careerHistory": [
     {
       "year": "19-20",
@@ -79,12 +79,22 @@
       "year": "25-26",
       "team": "H.Jerusalem",
       "league": "ISR-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Manresa",
+      "league": "ESP-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Manresa",
+      "league": "Eurocup-1"
     }
   ],
-  "_lastVerified": "2026-07-26T08:08:10.230Z",
+  "_lastVerified": "2026-12-20T10:25:16.765Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T08:08:10.230Z"
+  "cachedAt": "2026-12-20T10:25:16.765Z"
 }

@@ -98,12 +98,17 @@
       "year": "25-26",
       "team": "Madeira",
       "league": "POR-2"
+    },
+    {
+      "year": "26-27",
+      "team": "CAB Madeira",
+      "league": "POR-1"
     }
   ],
-  "_lastVerified": "2026-08-09T04:54:22.557Z",
+  "_lastVerified": "2026-12-20T11:10:02.338Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-08-09T04:54:22.557Z"
+  "cachedAt": "2026-12-20T11:10:02.338Z"
 }

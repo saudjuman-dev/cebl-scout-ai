@@ -2,8 +2,8 @@
   "fullName": "#24Kevion Taylor",
   "sourceUrl": "https://basketball.eurobasket.com/player/Kevion-Taylor/452948",
   "height": "6'5'",
-  "college": "University Games European Championships World Championships U21 European Championships U18 European Championships U16 Youth Olympic Games",
-  "currentTeam": "Milano Urania",
+  "college": "College Valpo",
+  "currentTeam": "Dijon",
   "careerHistory": [
     {
       "year": "17-18",
@@ -52,19 +52,24 @@
     },
     {
       "year": "25-26",
-      "team": "Milano Urania",
+      "team": "Urania Basket",
       "league": "ITA-2"
     },
     {
       "year": "25-26",
-      "team": "H.Holon",
+      "team": "Hapoel Holon",
       "league": "ISR-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Dijon",
+      "league": "FRA-1"
     }
   ],
-  "_lastVerified": "2026-07-26T09:25:27.633Z",
+  "_lastVerified": "2026-12-20T09:23:25.300Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T09:25:27.633Z"
+  "cachedAt": "2026-12-20T09:23:25.300Z"
 }

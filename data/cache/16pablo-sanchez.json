@@ -2,7 +2,7 @@
   "fullName": "#16Pablo Sanchez",
   "sourceUrl": "https://basketball.eurobasket.com/player/Pablo-Sanchez/479412",
   "height": "6'4'",
-  "currentTeam": "Cordoba CB",
+  "currentTeam": "Moron",
   "careerHistory": [
     {
       "year": "18-19",
@@ -73,12 +73,17 @@
       "year": "25-26",
       "team": "Cordoba CB",
       "league": "ESP-3"
+    },
+    {
+      "year": "26-27",
+      "team": "Moron",
+      "league": "ESP-3"
     }
   ],
-  "_lastVerified": "2026-07-26T10:04:23.356Z",
+  "_lastVerified": "2026-12-20T11:51:38.349Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T10:04:23.356Z"
+  "cachedAt": "2026-12-20T11:51:38.349Z"
 }

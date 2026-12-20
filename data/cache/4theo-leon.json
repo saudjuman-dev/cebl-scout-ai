@@ -2,7 +2,7 @@
   "fullName": "#4Theo Leon",
   "sourceUrl": "https://basketball.eurobasket.com/player/Theo-Leon/170267",
   "height": "5'11'",
-  "currentTeam": "Tours",
+  "currentTeam": "Vichy",
   "careerHistory": [
     {
       "year": "10-11",
@@ -103,12 +103,17 @@
       "year": "25-26",
       "team": "Tours",
       "league": "FRA-3"
+    },
+    {
+      "year": "26-27",
+      "team": "Vichy",
+      "league": "FRA-2"
     }
   ],
-  "_lastVerified": "2026-07-26T06:46:37.604Z",
+  "_lastVerified": "2026-12-20T11:27:20.038Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T06:46:37.604Z"
+  "cachedAt": "2026-12-20T11:27:20.038Z"
 }

@@ -3,7 +3,7 @@
   "sourceUrl": "https://basketball.eurobasket.com/player/Cameron-McGriff/402161",
   "height": "6'7'",
   "college": "College OK State",
-  "currentTeam": "Davis Steel",
+  "currentTeam": "Andorra",
   "careerHistory": [
     {
       "year": "16-17",
@@ -114,12 +114,17 @@
       "year": "2026",
       "team": "Davis Steel",
       "league": "TBT"
+    },
+    {
+      "year": "26-27",
+      "team": "Andorra",
+      "league": "ESP-1"
     }
   ],
-  "_lastVerified": "2026-08-09T04:37:44.319Z",
+  "_lastVerified": "2026-12-20T09:45:48.038Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-08-09T04:37:44.319Z"
+  "cachedAt": "2026-12-20T09:45:48.038Z"
 }

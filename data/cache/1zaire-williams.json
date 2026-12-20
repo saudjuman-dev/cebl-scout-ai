@@ -1,0 +1,45 @@
+{
+  "fullName": "#1Zaire Williams",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Zaire-Williams/604385",
+  "height": "6'4'",
+  "college": "College Mercer",
+  "currentTeam": "Oviedo",
+  "careerHistory": [
+    {
+      "year": "21-22",
+      "team": "Wagner",
+      "league": "NCAA1"
+    },
+    {
+      "year": "22-23",
+      "team": "Wagner",
+      "league": "NCAA1"
+    },
+    {
+      "year": "23-24",
+      "team": "Wagner",
+      "league": "NCAA1"
+    },
+    {
+      "year": "24-25",
+      "team": "Wagner",
+      "league": "NCAA1"
+    },
+    {
+      "year": "25-26",
+      "team": "Mercer",
+      "league": "NCAA1"
+    },
+    {
+      "year": "26-27",
+      "team": "Oviedo",
+      "league": "ESP-2"
+    }
+  ],
+  "_lastVerified": "2026-12-20T11:45:18.071Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T11:45:18.071Z"
+}

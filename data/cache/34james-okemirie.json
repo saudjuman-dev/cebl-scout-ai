@@ -1,0 +1,29 @@
+{
+  "fullName": "#34James Okemirie",
+  "sourceUrl": "https://basketball.eurobasket.com/player/James-Okemirie/521377",
+  "height": "6'7'",
+  "currentTeam": "Povoa",
+  "careerHistory": [
+    {
+      "year": "24-25",
+      "team": "Povoa",
+      "league": "POR-1"
+    },
+    {
+      "year": "25-26",
+      "team": "Povoa",
+      "league": "POR-2"
+    },
+    {
+      "year": "26-27",
+      "team": "Povoa",
+      "league": "POR-1"
+    }
+  ],
+  "_lastVerified": "2026-12-20T11:09:10.580Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T11:09:10.580Z"
+}

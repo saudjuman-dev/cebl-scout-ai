@@ -114,12 +114,17 @@
       "year": "25-26",
       "team": "Trieste",
       "league": "ITA-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Trieste",
+      "league": "ITA-1"
     }
   ],
-  "_lastVerified": "2026-08-02T06:19:41.992Z",
+  "_lastVerified": "2026-12-20T09:35:14.116Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-08-02T06:19:41.992Z"
+  "cachedAt": "2026-12-20T09:35:14.116Z"
 }

@@ -1,0 +1,70 @@
+{
+  "fullName": "#6Jordan Wood",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Jordan-Wood/567443",
+  "height": "6'10'",
+  "college": "College Stetson",
+  "currentTeam": "Ovarense",
+  "careerHistory": [
+    {
+      "year": "20-21",
+      "team": "Howard",
+      "league": "NCAA1"
+    },
+    {
+      "year": "21-22",
+      "team": "Howard",
+      "league": "NCAA2"
+    },
+    {
+      "year": "21-22",
+      "team": "Howard",
+      "league": "NCAA1"
+    },
+    {
+      "year": "22-23",
+      "team": "Howard",
+      "league": "NAIA"
+    },
+    {
+      "year": "22-23",
+      "team": "Howard",
+      "league": "NCAA2"
+    },
+    {
+      "year": "22-23",
+      "team": "Howard",
+      "league": "NCAA1"
+    },
+    {
+      "year": "23-24",
+      "team": "Tulane",
+      "league": "NCAA1"
+    },
+    {
+      "year": "23-24",
+      "team": "Tulane",
+      "league": "NAIA"
+    },
+    {
+      "year": "24-25",
+      "team": "Stetson",
+      "league": "NCAA1"
+    },
+    {
+      "year": "25-26",
+      "team": "Graz",
+      "league": "AUT-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Ovarense",
+      "league": "POR-1"
+    }
+  ],
+  "_lastVerified": "2026-12-20T11:06:48.114Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T11:06:48.114Z"
+}

@@ -2,7 +2,7 @@
   "fullName": "#30Adam Somogyi",
   "sourceUrl": "https://basketball.eurobasket.com/player/Adam-Somogyi/366280",
   "height": "6'4'",
-  "currentTeam": "Szolnok",
+  "currentTeam": "Bilbao",
   "careerHistory": [
     {
       "year": "16-17",
@@ -63,12 +63,22 @@
       "year": "25-26",
       "team": "Szolnok",
       "league": "HUN-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Bilbao",
+      "league": "BCL-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Bilbao",
+      "league": "ESP-1"
     }
   ],
-  "_lastVerified": "2026-08-09T04:37:16.488Z",
+  "_lastVerified": "2026-12-20T09:39:14.180Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-08-09T04:37:16.488Z"
+  "cachedAt": "2026-12-20T09:39:14.180Z"
 }

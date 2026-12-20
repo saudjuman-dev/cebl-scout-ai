@@ -74,12 +74,17 @@
       "year": "25-26",
       "team": "CB Prat",
       "league": "ESP-4"
+    },
+    {
+      "year": "26-27",
+      "team": "Prat",
+      "league": "ESP-3"
     }
   ],
-  "_lastVerified": "2026-08-02T07:08:25.408Z",
+  "_lastVerified": "2026-12-20T11:58:43.975Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-08-02T07:08:25.408Z"
+  "cachedAt": "2026-12-20T11:58:43.975Z"
 }

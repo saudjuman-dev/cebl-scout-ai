@@ -93,12 +93,22 @@
       "year": "25-26",
       "team": "Tofas",
       "league": "TUR-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Tofas",
+      "league": "TUR-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Tofas",
+      "league": "Eurocup-1"
     }
   ],
-  "_lastVerified": "2026-08-09T04:43:37.630Z",
+  "_lastVerified": "2026-12-20T10:19:21.570Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-08-09T04:43:37.630Z"
+  "cachedAt": "2026-12-20T10:19:21.570Z"
 }

@@ -3,7 +3,7 @@
   "sourceUrl": "https://basketball.eurobasket.com/player/Dovis-Bickauskis/187731",
   "height": "6'3'",
   "college": "University National Team",
-  "currentTeam": "Lietkabelis",
+  "currentTeam": "Taurages",
   "careerHistory": [
     {
       "year": "10-11",
@@ -32,7 +32,7 @@
     },
     {
       "year": "14-15",
-      "team": "Trakai",
+      "team": "Trakai-Traku",
       "league": "LTU-2"
     },
     {
@@ -143,18 +143,23 @@
     {
       "year": "25-26",
       "team": "Lietkabelis",
-      "league": "LTU-1"
+      "league": "Eurocup-1"
     },
     {
       "year": "25-26",
       "team": "Lietkabelis",
-      "league": "Eurocup-1"
+      "league": "LTU-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Taurages",
+      "league": "LTU-1"
     }
   ],
-  "_lastVerified": "2026-07-26T08:28:04.035Z",
+  "_lastVerified": "2026-12-20T10:59:01.585Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T08:28:04.035Z"
+  "cachedAt": "2026-12-20T10:59:01.585Z"
 }

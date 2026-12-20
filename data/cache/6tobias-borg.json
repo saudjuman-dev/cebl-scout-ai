@@ -1,7 +1,7 @@
 {
   "fullName": "#6Tobias Borg",
   "sourceUrl": "https://basketball.eurobasket.com/player/Tobias-Borg/182561",
-  "height": "6'1'",
+  "height": "6'0'",
   "currentTeam": "Palencia",
   "careerHistory": [
     {
@@ -133,12 +133,17 @@
       "year": "25-26",
       "team": "Palencia",
       "league": "ESP-2"
+    },
+    {
+      "year": "26-27",
+      "team": "Palencia",
+      "league": "ESP-2"
     }
   ],
-  "_lastVerified": "2026-08-09T05:06:22.499Z",
+  "_lastVerified": "2026-12-20T11:41:59.559Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-08-09T05:06:22.499Z"
+  "cachedAt": "2026-12-20T11:41:59.559Z"
 }

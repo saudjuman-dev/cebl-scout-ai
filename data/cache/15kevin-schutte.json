@@ -1,0 +1,45 @@
+{
+  "fullName": "#15Kevin Schutte",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Kevin-Schutte/401387",
+  "height": "6'10'",
+  "college": "College UIW",
+  "currentTeam": "Valladolid",
+  "careerHistory": [
+    {
+      "year": "18-19",
+      "team": "Hofstra",
+      "league": "NCAA1"
+    },
+    {
+      "year": "19-20",
+      "team": "Hofstra",
+      "league": "NCAA1"
+    },
+    {
+      "year": "20-21",
+      "team": "Hofstra",
+      "league": "NCAA1"
+    },
+    {
+      "year": "24-25",
+      "team": "Sodertalje",
+      "league": "SWE-1"
+    },
+    {
+      "year": "25-26",
+      "team": "Cordoba CB",
+      "league": "ESP-3"
+    },
+    {
+      "year": "26-27",
+      "team": "Valladolid",
+      "league": "ESP-3"
+    }
+  ],
+  "_lastVerified": "2026-12-20T11:51:05.795Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T11:51:05.795Z"
+}

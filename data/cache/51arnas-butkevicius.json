@@ -184,12 +184,22 @@
       "year": "25-26",
       "team": "Zalgiris",
       "league": "LTU-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Zalgiris",
+      "league": "LTU-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Zalgiris",
+      "league": "EUROL-1"
     }
   ],
-  "_lastVerified": "2026-07-26T08:26:38.206Z",
+  "_lastVerified": "2026-12-20T10:57:36.445Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T08:26:38.206Z"
+  "cachedAt": "2026-12-20T10:57:36.445Z"
 }

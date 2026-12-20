@@ -3,7 +3,7 @@
   "sourceUrl": "https://basketball.eurobasket.com/player/Victor-Quinones/631120",
   "height": "6'7'",
   "college": "College Faulkner",
-  "currentTeam": "Albacete",
+  "currentTeam": "Melilla",
   "careerHistory": [
     {
       "year": "21-22",
@@ -44,12 +44,17 @@
       "year": "25-26",
       "team": "Albacete",
       "league": "ESP-3"
+    },
+    {
+      "year": "26-27",
+      "team": "Melilla",
+      "league": "ESP-3"
     }
   ],
-  "_lastVerified": "2026-07-26T09:40:14.228Z",
+  "_lastVerified": "2026-12-20T11:50:22.165Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T09:40:14.228Z"
+  "cachedAt": "2026-12-20T11:50:22.165Z"
 }

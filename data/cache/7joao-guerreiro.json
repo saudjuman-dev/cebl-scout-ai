@@ -112,18 +112,28 @@
     {
       "year": "25-26",
       "team": "FC Porto",
-      "league": "POR-1"
+      "league": "FEL-1"
     },
     {
       "year": "25-26",
       "team": "FC Porto",
-      "league": "FEL-1"
+      "league": "POR-1"
+    },
+    {
+      "year": "26-27",
+      "team": "FC Porto",
+      "league": "BCL-1"
+    },
+    {
+      "year": "26-27",
+      "team": "FC Porto",
+      "league": "POR-1"
     }
   ],
-  "_lastVerified": "2026-08-02T06:42:32.309Z",
+  "_lastVerified": "2026-12-20T11:13:30.886Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-08-02T06:42:32.309Z"
+  "cachedAt": "2026-12-20T11:13:30.886Z"
 }

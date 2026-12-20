@@ -153,23 +153,23 @@
     {
       "year": "25-26",
       "team": "Weissenfels",
+      "league": "GER-1"
+    },
+    {
+      "year": "25-26",
+      "team": "Weissenfels",
       "league": "GER-20"
     },
     {
       "year": "25-26",
       "team": "Weissenfels",
       "league": "ENBL-1"
-    },
-    {
-      "year": "25-26",
-      "team": "Weissenfels",
-      "league": "GER-1"
     }
   ],
-  "_lastVerified": "2026-07-26T06:21:41.674Z",
+  "_lastVerified": "2026-12-20T09:17:19.729Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T06:21:41.674Z"
+  "cachedAt": "2026-12-20T09:17:19.729Z"
 }

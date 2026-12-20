@@ -1,7 +1,7 @@
 {
   "fullName": "#26Jordan Bayehe",
   "sourceUrl": "https://basketball.eurobasket.com/player/Jordan-Bayehe/388040",
-  "height": "6'8'",
+  "height": "6'9'",
   "college": "University Games European Championships Olympic Games World Cup U17 European Championships U16",
   "currentTeam": "Trento",
   "careerHistory": [
@@ -89,12 +89,22 @@
       "year": "25-26",
       "team": "Trento",
       "league": "ITA-20"
+    },
+    {
+      "year": "26-27",
+      "team": "Trento",
+      "league": "ITA-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Trento",
+      "league": "Eurocup-1"
     }
   ],
-  "_lastVerified": "2026-08-09T04:35:14.808Z",
+  "_lastVerified": "2026-12-20T09:33:39.331Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-08-09T04:35:14.808Z"
+  "cachedAt": "2026-12-20T09:33:39.331Z"
 }

@@ -139,12 +139,17 @@
       "year": "25-26",
       "team": "Del.Fes AV",
       "league": "ITA-2"
+    },
+    {
+      "year": "26-27",
+      "team": "Avellino",
+      "league": "ITA-2"
     }
   ],
-  "_lastVerified": "2026-08-09T05:02:23.107Z",
+  "_lastVerified": "2026-12-20T11:33:18.713Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-08-09T05:02:23.107Z"
+  "cachedAt": "2026-12-20T11:33:18.713Z"
 }

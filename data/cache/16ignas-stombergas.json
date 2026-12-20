@@ -1,0 +1,59 @@
+{
+  "fullName": "#16Ignas Stombergas",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Ignas-Stombergas/714485",
+  "height": "6'6'",
+  "currentTeam": "Zalgiris II",
+  "careerHistory": [
+    {
+      "year": "23-24",
+      "team": "Zalgiris",
+      "league": "EYBL U17-1"
+    },
+    {
+      "year": "23-24",
+      "team": "Zalgiris",
+      "league": "EYBL U16-1"
+    },
+    {
+      "year": "24-25",
+      "team": "Zalgiris",
+      "league": "LTU-1"
+    },
+    {
+      "year": "24-25",
+      "team": "Zalgiris II",
+      "league": "LTU-2"
+    },
+    {
+      "year": "24-25",
+      "team": "Zalgiris",
+      "league": "ANGT-1"
+    },
+    {
+      "year": "25-26",
+      "team": "Zalgiris",
+      "league": "LTU-1"
+    },
+    {
+      "year": "25-26",
+      "team": "Zalgiris II",
+      "league": "LTU-2"
+    },
+    {
+      "year": "25-26",
+      "team": "Zalgiris",
+      "league": "ANGT-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Zalgiris II",
+      "league": "LTU-2"
+    }
+  ],
+  "_lastVerified": "2026-12-20T10:57:11.619Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T10:57:11.619Z"
+}

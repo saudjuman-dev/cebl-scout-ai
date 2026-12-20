@@ -2,7 +2,7 @@
   "fullName": "Lazar Mutic",
   "sourceUrl": "https://basketball.eurobasket.com/player/Lazar-Mutic/299512",
   "height": "6'9'",
-  "currentTeam": "Lietkabelis",
+  "currentTeam": "Andorra",
   "careerHistory": [
     {
       "year": "15-16",
@@ -72,18 +72,23 @@
     {
       "year": "25-26",
       "team": "Lietkabelis",
-      "league": "LTU-1"
+      "league": "Eurocup-1"
     },
     {
       "year": "25-26",
       "team": "Lietkabelis",
-      "league": "Eurocup-1"
+      "league": "LTU-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Andorra",
+      "league": "ESP-1"
     }
   ],
-  "_lastVerified": "2026-07-26T08:28:14.932Z",
+  "_lastVerified": "2026-12-20T10:58:58.842Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T08:28:14.932Z"
+  "cachedAt": "2026-12-20T10:58:58.842Z"
 }

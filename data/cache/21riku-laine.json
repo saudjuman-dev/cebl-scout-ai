@@ -3,7 +3,7 @@
   "sourceUrl": "https://basketball.eurobasket.com/player/Riku-Laine/256967",
   "height": "6'6'",
   "college": "University Games European Championships European Championships U20 European Championships U16",
-  "currentTeam": "Pyrinto",
+  "currentTeam": "Vilpas",
   "careerHistory": [
     {
       "year": "12-13",
@@ -99,12 +99,22 @@
       "year": "25-26",
       "team": "Pyrinto",
       "league": "FIN-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Vilpas",
+      "league": "BCL-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Vilpas",
+      "league": "FIN-1"
     }
   ],
-  "_lastVerified": "2026-07-26T10:18:50.684Z",
+  "_lastVerified": "2026-12-20T12:09:18.575Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T10:18:50.684Z"
+  "cachedAt": "2026-12-20T12:09:18.575Z"
 }

@@ -54,12 +54,22 @@
       "year": "24-25",
       "team": "JL Bourg",
       "league": "FRA-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Bourg",
+      "league": "Eurocup-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Bourg",
+      "league": "FRA-1"
     }
   ],
-  "_lastVerified": "2026-07-26T06:39:23.567Z",
+  "_lastVerified": "2026-12-20T09:27:07.271Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T06:39:23.567Z"
+  "cachedAt": "2026-12-20T09:27:07.271Z"
 }

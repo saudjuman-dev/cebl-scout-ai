@@ -3,7 +3,7 @@
   "sourceUrl": "https://basketball.eurobasket.com/player/Brayden-Carter/612273",
   "height": "6'9'",
   "college": "College MSU Denver",
-  "currentTeam": "Galitos-Barreiro",
+  "currentTeam": "Honved",
   "careerHistory": [
     {
       "year": "21-22",
@@ -44,12 +44,27 @@
       "year": "25-26",
       "team": "Galitos-Barreiro",
       "league": "POR-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Sporting",
+      "league": "FEL-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Sporting",
+      "league": "POR-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Honved",
+      "league": "HUN-1"
     }
   ],
-  "_lastVerified": "2026-07-26T08:38:52.423Z",
+  "_lastVerified": "2026-12-20T11:12:24.430Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T08:38:52.423Z"
+  "cachedAt": "2026-12-20T11:12:24.430Z"
 }

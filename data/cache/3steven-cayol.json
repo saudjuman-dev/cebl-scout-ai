@@ -1,0 +1,39 @@
+{
+  "fullName": "#3Steven Cayol",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Steven-Cayol/413095",
+  "height": "6'4'",
+  "currentTeam": "Le Havre",
+  "careerHistory": [
+    {
+      "year": "16-17",
+      "team": "Lourdes-Tarbes",
+      "league": "FRA-3"
+    },
+    {
+      "year": "23-24",
+      "team": "Avignon",
+      "league": "FRA-3"
+    },
+    {
+      "year": "24-25",
+      "team": "Le Havre",
+      "league": "FRA-3"
+    },
+    {
+      "year": "25-26",
+      "team": "Le Havre",
+      "league": "FRA-3"
+    },
+    {
+      "year": "26-27",
+      "team": "Le Havre",
+      "league": "FRA-2"
+    }
+  ],
+  "_lastVerified": "2026-12-20T11:30:38.375Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T11:30:38.375Z"
+}

@@ -1,0 +1,45 @@
+{
+  "fullName": "#35Caelum Swanton-Rodger",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Caelum-Swanton-Rodger/519005",
+  "height": "7'0'",
+  "college": "College ODU",
+  "currentTeam": "Oliveirense",
+  "careerHistory": [
+    {
+      "year": "22-23",
+      "team": "Maryland",
+      "league": "NCAA1"
+    },
+    {
+      "year": "23-24",
+      "team": "Maryland",
+      "league": "NCAA1"
+    },
+    {
+      "year": "24-25",
+      "team": "ODU",
+      "league": "NCAA1"
+    },
+    {
+      "year": "25-26",
+      "team": "ODU",
+      "league": "NCAA1"
+    },
+    {
+      "year": "2026",
+      "team": "Calgary",
+      "league": "CEBL"
+    },
+    {
+      "year": "26-27",
+      "team": "Oliveirense",
+      "league": "POR-1"
+    }
+  ],
+  "_lastVerified": "2026-12-20T11:07:03.225Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T11:07:03.225Z"
+}

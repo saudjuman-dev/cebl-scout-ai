@@ -3,7 +3,7 @@
   "sourceUrl": "https://basketball.eurobasket.com/player/David-DeJulius/420638",
   "height": "6'0'",
   "college": "College Cincinnati",
-  "currentTeam": "Murcia",
+  "currentTeam": "Besiktas",
   "careerHistory": [
     {
       "year": "18-19",
@@ -82,24 +82,34 @@
     },
     {
       "year": "25-26",
-      "team": "Murcia",
+      "team": "UCAM",
       "league": "BCL-1"
     },
     {
       "year": "25-26",
-      "team": "Murcia",
+      "team": "UCAM",
       "league": "FEL-1"
     },
     {
       "year": "25-26",
-      "team": "Murcia",
+      "team": "UCAM",
       "league": "ESP-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Besiktas",
+      "league": "TUR-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Besiktas",
+      "league": "EUROL-1"
     }
   ],
-  "_lastVerified": "2026-07-26T07:42:46.593Z",
+  "_lastVerified": "2026-12-20T10:15:58.991Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T07:42:46.593Z"
+  "cachedAt": "2026-12-20T10:15:58.991Z"
 }

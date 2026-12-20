@@ -2,7 +2,7 @@
   "fullName": "#45Salvador Victo",
   "sourceUrl": "https://basketball.eurobasket.com/player/Salvador-Victo/598888",
   "height": "6'1'",
-  "currentTeam": "Imortal",
+  "currentTeam": "Oliveirense",
   "careerHistory": [
     {
       "year": "20-21",
@@ -43,12 +43,17 @@
       "year": "25-26",
       "team": "Imortal U23",
       "league": "POR-2"
+    },
+    {
+      "year": "26-27",
+      "team": "Oliveirense",
+      "league": "POR-1"
     }
   ],
-  "_lastVerified": "2026-08-09T04:54:13.449Z",
+  "_lastVerified": "2026-12-20T11:07:23.748Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-08-09T04:54:13.449Z"
+  "cachedAt": "2026-12-20T11:07:23.748Z"
 }

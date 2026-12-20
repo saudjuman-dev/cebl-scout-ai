@@ -1,0 +1,110 @@
+{
+  "fullName": "#10Grant Shephard",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Grant-Shephard/365603",
+  "height": "6'10'",
+  "college": "University of British Columbia",
+  "currentTeam": "Gargzdai",
+  "careerHistory": [
+    {
+      "year": "17-18",
+      "team": "UBC",
+      "league": "USPO"
+    },
+    {
+      "year": "18-19",
+      "team": "UBC",
+      "league": "USPO"
+    },
+    {
+      "year": "2019",
+      "team": "Vancouver",
+      "league": "CEBL"
+    },
+    {
+      "year": "19-20",
+      "team": "UBC",
+      "league": "USPO"
+    },
+    {
+      "year": "2021",
+      "team": "Niagara",
+      "league": "CEBL"
+    },
+    {
+      "year": "21-22",
+      "team": "Carleton",
+      "league": "USPO"
+    },
+    {
+      "year": "22-23",
+      "team": "Carleton",
+      "league": "USPO"
+    },
+    {
+      "year": "2023",
+      "team": "Vancouver",
+      "league": "CEBL"
+    },
+    {
+      "year": "23-24",
+      "team": "Kalev/Cramo",
+      "league": "LAES-1"
+    },
+    {
+      "year": "23-24",
+      "team": "Esgueira",
+      "league": "POR-1"
+    },
+    {
+      "year": "23-24",
+      "team": "Kalev/Cramo",
+      "league": "EST-1"
+    },
+    {
+      "year": "24-25",
+      "team": "Jamtland",
+      "league": "SWE-1"
+    },
+    {
+      "year": "2025",
+      "team": "Vancouver",
+      "league": "CEBL"
+    },
+    {
+      "year": "2025",
+      "team": "Brasov",
+      "league": "FEL-1"
+    },
+    {
+      "year": "25-26",
+      "team": "Brasov",
+      "league": "FEL-1"
+    },
+    {
+      "year": "25-26",
+      "team": "Brasov",
+      "league": "ROM-1"
+    },
+    {
+      "year": "25-26",
+      "team": "Brasov",
+      "league": "ROM-20"
+    },
+    {
+      "year": "2026",
+      "team": "Vancouver",
+      "league": "CEBL"
+    },
+    {
+      "year": "26-27",
+      "team": "Gargzdai",
+      "league": "LTU-1"
+    }
+  ],
+  "_lastVerified": "2026-12-20T10:53:47.518Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T10:53:47.518Z"
+}

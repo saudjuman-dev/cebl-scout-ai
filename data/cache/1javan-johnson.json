@@ -1,9 +1,9 @@
 {
   "fullName": "#1Javan Johnson",
-  "sourceUrl": "https://basketball.usbasket.com/player/Javan-Johnson/431950",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Javan-Johnson/431950",
   "height": "6'6'",
   "college": "College DePaul",
-  "currentTeam": "Scarborough",
+  "currentTeam": "King",
   "careerHistory": [
     {
       "year": "17-18",
@@ -77,24 +77,44 @@
     },
     {
       "year": "25-26",
-      "team": "College Park S.",
-      "league": "G League"
+      "team": "Coviran Granada",
+      "league": "ESP-1"
     },
     {
       "year": "25-26",
-      "team": "Granada",
-      "league": "ESP-1"
+      "team": "College Park S.",
+      "league": "G League"
     },
     {
       "year": "2026",
       "team": "Scarborough",
       "league": "CEBL"
+    },
+    {
+      "year": "26-27",
+      "team": "Pilots",
+      "league": "EASL-1"
+    },
+    {
+      "year": "26-27",
+      "team": "King",
+      "league": "FEL-1"
+    },
+    {
+      "year": "26-27",
+      "team": "King",
+      "league": "POL-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Pilots",
+      "league": "TAI-2"
     }
   ],
-  "_lastVerified": "2026-07-26T07:32:33.339Z",
+  "_lastVerified": "2026-12-20T10:37:25.675Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T07:32:33.339Z"
+  "cachedAt": "2026-12-20T10:37:25.675Z"
 }

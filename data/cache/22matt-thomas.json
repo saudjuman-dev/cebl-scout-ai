@@ -3,7 +3,7 @@
   "sourceUrl": "https://basketball.eurobasket.com/player/Matt-Thomas/299781",
   "height": "6'5'",
   "college": "College Iowa St",
-  "currentTeam": "Granada",
+  "currentTeam": "Unicaja",
   "careerHistory": [
     {
       "year": "13-14",
@@ -112,19 +112,39 @@
     },
     {
       "year": "25-26",
-      "team": "Granada",
+      "team": "Coviran Granada",
       "league": "ESP-1"
     },
     {
       "year": "25-26",
       "team": "Besiktas",
       "league": "TUR-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Rytas",
+      "league": "BCL-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Unicaja",
+      "league": "BCL-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Rytas",
+      "league": "LTU-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Unicaja",
+      "league": "ESP-1"
     }
   ],
-  "_lastVerified": "2026-07-26T08:01:40.657Z",
+  "_lastVerified": "2026-12-20T10:16:44.149Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T08:01:40.657Z"
+  "cachedAt": "2026-12-20T10:16:44.149Z"
 }

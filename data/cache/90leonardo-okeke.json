@@ -1,7 +1,7 @@
 {
   "fullName": "#90Leonardo Okeke",
   "sourceUrl": "https://basketball.eurobasket.com/player/Leonardo-Okeke/544267",
-  "height": "6'9'",
+  "height": "7'0'",
   "college": "University Games European Championships Olympic Games World Cup U17 European Championships U16",
   "currentTeam": "Cantu",
   "careerHistory": [
@@ -49,12 +49,17 @@
       "year": "25-26",
       "team": "Acqua S.Bernardo Cantu",
       "league": "ITA-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Cantu",
+      "league": "ITA-1"
     }
   ],
-  "_lastVerified": "2026-08-09T04:34:11.078Z",
+  "_lastVerified": "2026-12-20T09:37:06.870Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-08-09T04:34:11.078Z"
+  "cachedAt": "2026-12-20T09:37:06.870Z"
 }

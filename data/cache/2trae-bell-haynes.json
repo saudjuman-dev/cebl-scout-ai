@@ -114,12 +114,17 @@
       "year": "25-26",
       "team": "Zaragoza",
       "league": "ESP-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Zaragoza",
+      "league": "ESP-1"
     }
   ],
-  "_lastVerified": "2026-08-09T04:39:27.956Z",
+  "_lastVerified": "2026-12-20T09:40:31.373Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-08-09T04:39:27.956Z"
+  "cachedAt": "2026-12-20T09:40:31.373Z"
 }

@@ -3,7 +3,7 @@
   "sourceUrl": "https://basketball.eurobasket.com/player/Tomas-Zdanavicius/249834",
   "height": "6'9'",
   "college": "University National Team",
-  "currentTeam": "Lietkabelis",
+  "currentTeam": "Jurbarkas",
   "careerHistory": [
     {
       "year": "14-15",
@@ -52,7 +52,7 @@
     },
     {
       "year": "21-22",
-      "team": "IR",
+      "team": "IR Reykjavik",
       "league": "ISL-1"
     },
     {
@@ -92,8 +92,8 @@
     },
     {
       "year": "25-26",
-      "team": "Craiova",
-      "league": "ROM-20"
+      "team": "Lietkabelis",
+      "league": "LTU-1"
     },
     {
       "year": "25-26",
@@ -102,14 +102,19 @@
     },
     {
       "year": "25-26",
-      "team": "Lietkabelis",
-      "league": "LTU-1"
+      "team": "Craiova",
+      "league": "ROM-20"
+    },
+    {
+      "year": "26-27",
+      "team": "Jurbarkas",
+      "league": "LTU-2"
     }
   ],
-  "_lastVerified": "2026-07-26T08:28:22.590Z",
+  "_lastVerified": "2026-12-20T10:59:12.465Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T08:28:22.590Z"
+  "cachedAt": "2026-12-20T10:59:12.465Z"
 }

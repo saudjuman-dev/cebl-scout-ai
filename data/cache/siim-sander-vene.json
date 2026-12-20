@@ -1,7 +1,8 @@
 {
-  "fullName": "SIIM-SANDER VENE",
+  "fullName": "Siim-Sander Vene",
   "sourceUrl": "https://basketball.eurobasket.com/player/Siim-Sander-Vene/78691",
-  "height": "6'7'",
+  "height": "6'8'",
+  "college": "University Games European Championships Olympic Games World Cup U17 European Championships U16 Siim",
   "currentTeam": "Siauliai",
   "careerHistory": [
     {
@@ -210,10 +211,10 @@
       "league": "LTU-1"
     }
   ],
-  "_lastVerified": "2026-05-31T08:21:42.970Z",
+  "_lastVerified": "2026-12-20T11:01:21.485Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-05-31T08:21:42.970Z"
+  "cachedAt": "2026-12-20T11:01:21.485Z"
 }

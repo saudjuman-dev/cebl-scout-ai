@@ -2,7 +2,7 @@
   "fullName": "#8Pau Carreno",
   "sourceUrl": "https://basketball.eurobasket.com/player/Pau-Carreno/442122",
   "height": "6'4'",
-  "currentTeam": "Valladolid",
+  "currentTeam": "Prat",
   "careerHistory": [
     {
       "year": "17-18",
@@ -51,14 +51,19 @@
     },
     {
       "year": "25-26",
-      "team": "Valladolid",
+      "team": "Real Valladolid",
+      "league": "ESP-3"
+    },
+    {
+      "year": "26-27",
+      "team": "Prat",
       "league": "ESP-3"
     }
   ],
-  "_lastVerified": "2026-07-26T09:44:05.791Z",
+  "_lastVerified": "2026-12-20T11:58:53.912Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T09:44:05.791Z"
+  "cachedAt": "2026-12-20T11:58:53.912Z"
 }

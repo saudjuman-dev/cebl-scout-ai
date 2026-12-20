@@ -1,0 +1,84 @@
+{
+  "fullName": "#1Thibault Desseignet",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Thibault-Desseignet/376469",
+  "height": "6'0'",
+  "currentTeam": "Le Havre",
+  "careerHistory": [
+    {
+      "year": "15-16",
+      "team": "JL Bourg",
+      "league": "FRA-2"
+    },
+    {
+      "year": "16-17",
+      "team": "JL Bourg",
+      "league": "FRA-2"
+    },
+    {
+      "year": "17-18",
+      "team": "Bourg U21",
+      "league": "FRA-4"
+    },
+    {
+      "year": "17-18",
+      "team": "JL Bourg",
+      "league": "FRA-1"
+    },
+    {
+      "year": "18-19",
+      "team": "Nantes",
+      "league": "FRA-2"
+    },
+    {
+      "year": "19-20",
+      "team": "Nantes",
+      "league": "FRA-2"
+    },
+    {
+      "year": "20-21",
+      "team": "Nantes",
+      "league": "FRA-2"
+    },
+    {
+      "year": "21-22",
+      "team": "Challans",
+      "league": "FRA-3"
+    },
+    {
+      "year": "21-22",
+      "team": "Nantes",
+      "league": "FRA-2"
+    },
+    {
+      "year": "22-23",
+      "team": "Challans",
+      "league": "FRA-3"
+    },
+    {
+      "year": "23-24",
+      "team": "Lyon",
+      "league": "FRA-3"
+    },
+    {
+      "year": "24-25",
+      "team": "Le Havre",
+      "league": "FRA-3"
+    },
+    {
+      "year": "25-26",
+      "team": "Le Havre",
+      "league": "FRA-3"
+    },
+    {
+      "year": "26-27",
+      "team": "Le Havre",
+      "league": "FRA-2"
+    }
+  ],
+  "_lastVerified": "2026-12-20T11:30:25.128Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T11:30:25.128Z"
+}

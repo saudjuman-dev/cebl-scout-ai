@@ -3,7 +3,7 @@
   "sourceUrl": "https://basketball.eurobasket.com/player/Fabian-Bleck/170352",
   "height": "6'7'",
   "college": "University Games European Championships Olympic Games European Championships U16",
-  "currentTeam": "Phoenix Hagen",
+  "currentTeam": "Hagen",
   "careerHistory": [
     {
       "year": "12-13",
@@ -114,12 +114,22 @@
       "year": "25-26",
       "team": "Phoenix",
       "league": "GER-20"
+    },
+    {
+      "year": "26-27",
+      "team": "Hagen",
+      "league": "GER-20"
+    },
+    {
+      "year": "26-27",
+      "team": "Hagen",
+      "league": "GER-1"
     }
   ],
-  "_lastVerified": "2026-08-09T04:55:29.727Z",
+  "_lastVerified": "2026-12-20T09:20:34.304Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-08-09T04:55:29.727Z"
+  "cachedAt": "2026-12-20T09:20:34.304Z"
 }

@@ -3,7 +3,7 @@
   "sourceUrl": "https://basketball.eurobasket.com/player/Gora-Camara/461947",
   "height": "7'0'",
   "college": "University Games European Championships Olympic Games World Cup U17 European Championships U16",
-  "currentTeam": "Rimini",
+  "currentTeam": "Roma Max.",
   "careerHistory": [
     {
       "year": "17-18",
@@ -62,14 +62,24 @@
     },
     {
       "year": "25-26",
-      "team": "Dole Basket Rimini",
+      "team": "Rivierabanca RIM",
       "league": "ITA-2"
+    },
+    {
+      "year": "26-27",
+      "team": "Roma",
+      "league": "ITA-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Roma",
+      "league": "Eurocup-1"
     }
   ],
-  "_lastVerified": "2026-07-26T09:14:28.231Z",
+  "_lastVerified": "2026-12-20T09:31:46.256Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T09:14:28.231Z"
+  "cachedAt": "2026-12-20T09:31:46.256Z"
 }

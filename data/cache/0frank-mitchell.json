@@ -1,0 +1,45 @@
+{
+  "fullName": "#0Frank Mitchell",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Frank-Mitchell/649662",
+  "height": "6'8'",
+  "college": "College St",
+  "currentTeam": "Hyeres-Toulon",
+  "careerHistory": [
+    {
+      "year": "23-24",
+      "team": "Canisius",
+      "league": "NCAA1"
+    },
+    {
+      "year": "24-25",
+      "team": "Minnesota",
+      "league": "NCAA1"
+    },
+    {
+      "year": "25-26",
+      "team": "St.Bonaventure",
+      "league": "NCAA1"
+    },
+    {
+      "year": "25-26",
+      "team": "St.Bonaventure",
+      "league": "NCAA2"
+    },
+    {
+      "year": "2026",
+      "team": "Scarborough",
+      "league": "CEBL"
+    },
+    {
+      "year": "26-27",
+      "team": "Hyeres-Toulon",
+      "league": "FRA-2"
+    }
+  ],
+  "_lastVerified": "2026-12-20T11:24:11.909Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T11:24:11.909Z"
+}

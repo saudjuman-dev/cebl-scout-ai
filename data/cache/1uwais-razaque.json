@@ -1,8 +1,8 @@
 {
   "fullName": "#1Uwais Razaque",
   "sourceUrl": "https://basketball.eurobasket.com/player/Uwais-Razaque/668635",
-  "height": "6'7'",
-  "currentTeam": "Sporting",
+  "height": "6'8'",
+  "currentTeam": "Badajoz",
   "careerHistory": [
     {
       "year": "22-23",
@@ -26,19 +26,24 @@
     },
     {
       "year": "25-26",
-      "team": "Sporting",
+      "team": "Sporting CP",
       "league": "FEL-1"
     },
     {
       "year": "25-26",
-      "team": "Sporting",
+      "team": "Sporting CP",
       "league": "POR-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Badajoz",
+      "league": "ESP-3"
     }
   ],
-  "_lastVerified": "2026-07-26T08:39:38.937Z",
+  "_lastVerified": "2026-12-20T11:56:14.840Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T08:39:38.937Z"
+  "cachedAt": "2026-12-20T11:56:14.840Z"
 }

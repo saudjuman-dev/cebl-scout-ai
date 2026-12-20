@@ -3,7 +3,7 @@
   "sourceUrl": "https://basketball.eurobasket.com/player/Zack-Rollins/454252",
   "height": "6'7'",
   "college": "College MSUB",
-  "currentTeam": "Cordoba CB",
+  "currentTeam": "Logro Basket",
   "careerHistory": [
     {
       "year": "18-19",
@@ -44,12 +44,17 @@
       "year": "25-26",
       "team": "Cordoba CB",
       "league": "ESP-3"
+    },
+    {
+      "year": "26-27",
+      "team": "Logro Basket",
+      "league": "ESP-3"
     }
   ],
-  "_lastVerified": "2026-07-26T10:04:30.600Z",
+  "_lastVerified": "2026-12-20T12:02:37.188Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T10:04:30.600Z"
+  "cachedAt": "2026-12-20T12:02:37.188Z"
 }

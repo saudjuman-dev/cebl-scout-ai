@@ -3,7 +3,7 @@
   "sourceUrl": "https://basketball.eurobasket.com/player/Bennett-Vander-Plas/431827",
   "height": "6'8'",
   "college": "College Virginia",
-  "currentTeam": "Dziki",
+  "currentTeam": "Arriva P.Cukier",
   "careerHistory": [
     {
       "year": "18-19",
@@ -63,18 +63,23 @@
     {
       "year": "25-26",
       "team": "Dziki",
-      "league": "ENBL-1"
+      "league": "POL-1"
     },
     {
       "year": "25-26",
       "team": "Dziki",
+      "league": "ENBL-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Arriva P.Cukier",
       "league": "POL-1"
     }
   ],
-  "_lastVerified": "2026-07-26T08:21:45.976Z",
+  "_lastVerified": "2026-12-20T10:46:00.401Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T08:21:45.976Z"
+  "cachedAt": "2026-12-20T10:46:00.401Z"
 }

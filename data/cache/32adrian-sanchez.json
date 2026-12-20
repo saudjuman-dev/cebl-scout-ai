@@ -2,7 +2,7 @@
   "fullName": "#32Adrian Sanchez",
   "sourceUrl": "https://basketball.eurobasket.com/player/Adrian-Sanchez/494963",
   "height": "6'9'",
-  "currentTeam": "Benicarlo",
+  "currentTeam": "Huesca",
   "careerHistory": [
     {
       "year": "18-19",
@@ -43,12 +43,17 @@
       "year": "25-26",
       "team": "Benicarlo",
       "league": "ESP-3"
+    },
+    {
+      "year": "26-27",
+      "team": "Huesca",
+      "league": "ESP-3"
     }
   ],
-  "_lastVerified": "2026-07-26T09:59:47.302Z",
+  "_lastVerified": "2026-12-20T11:59:44.312Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T09:59:47.302Z"
+  "cachedAt": "2026-12-20T11:59:44.312Z"
 }

@@ -96,19 +96,29 @@
     },
     {
       "year": "25-26",
-      "team": "Aris",
-      "league": "GRE-1"
+      "team": "Aris Midea",
+      "league": "Eurocup-1"
     },
     {
       "year": "25-26",
+      "team": "Aris Midea",
+      "league": "GRE-1"
+    },
+    {
+      "year": "26-27",
       "team": "Aris",
       "league": "Eurocup-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Aris",
+      "league": "GRE-1"
     }
   ],
-  "_lastVerified": "2026-07-26T07:50:29.725Z",
+  "_lastVerified": "2026-12-20T09:56:13.773Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T07:50:29.725Z"
+  "cachedAt": "2026-12-20T09:56:13.773Z"
 }

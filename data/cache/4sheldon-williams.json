@@ -1,0 +1,40 @@
+{
+  "fullName": "#4Sheldon Williams",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Sheldon-Williams/689259",
+  "height": "6'8'",
+  "college": "University Games European Championships European Championships U20 European Championships U16",
+  "currentTeam": "Kouvot",
+  "careerHistory": [
+    {
+      "year": "22-23",
+      "team": "Co.Alabama",
+      "league": "JUCO"
+    },
+    {
+      "year": "23-24",
+      "team": "Co.Alabama",
+      "league": "JUCO"
+    },
+    {
+      "year": "24-25",
+      "team": "TAMUCC",
+      "league": "NCAA1"
+    },
+    {
+      "year": "25-26",
+      "team": "TAMUCC",
+      "league": "NCAA1"
+    },
+    {
+      "year": "26-27",
+      "team": "Kouvot",
+      "league": "FIN-1"
+    }
+  ],
+  "_lastVerified": "2026-12-20T12:08:07.051Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T12:08:07.051Z"
+}

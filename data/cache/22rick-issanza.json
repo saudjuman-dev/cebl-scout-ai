@@ -1,0 +1,55 @@
+{
+  "fullName": "#22Rick Issanza",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Rick-Issanza/500229",
+  "height": "7'1'",
+  "college": "College LMU",
+  "currentTeam": "Moron",
+  "careerHistory": [
+    {
+      "year": "20-21",
+      "team": "Oklahoma",
+      "league": "NCAA1"
+    },
+    {
+      "year": "21-22",
+      "team": "Oklahoma",
+      "league": "NCAA2"
+    },
+    {
+      "year": "21-22",
+      "team": "Oklahoma",
+      "league": "NCAA1"
+    },
+    {
+      "year": "22-23",
+      "team": "Loyola Marymount University",
+      "league": "NCAA1"
+    },
+    {
+      "year": "23-24",
+      "team": "Loyola Marymount University",
+      "league": "NCAA1"
+    },
+    {
+      "year": "24-25",
+      "team": "Loyola Marymount University",
+      "league": "NCAA1"
+    },
+    {
+      "year": "25-26",
+      "team": "Loyola Marymount University",
+      "league": "NCAA1"
+    },
+    {
+      "year": "26-27",
+      "team": "Moron",
+      "league": "ESP-3"
+    }
+  ],
+  "_lastVerified": "2026-12-20T11:51:45.953Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T11:51:45.953Z"
+}

@@ -1,0 +1,40 @@
+{
+  "fullName": "#2Tyler Coleman",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Tyler-Coleman/500054",
+  "height": "6'7'",
+  "college": "College Towson",
+  "currentTeam": "Portimonense",
+  "careerHistory": [
+    {
+      "year": "21-22",
+      "team": "Towson",
+      "league": "NCAA1"
+    },
+    {
+      "year": "22-23",
+      "team": "Towson",
+      "league": "NCAA1"
+    },
+    {
+      "year": "23-24",
+      "team": "Towson",
+      "league": "NCAA1"
+    },
+    {
+      "year": "25-26",
+      "team": "Towson",
+      "league": "NCAA1"
+    },
+    {
+      "year": "26-27",
+      "team": "Portimonense",
+      "league": "POR-1"
+    }
+  ],
+  "_lastVerified": "2026-12-20T11:10:16.860Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T11:10:16.860Z"
+}

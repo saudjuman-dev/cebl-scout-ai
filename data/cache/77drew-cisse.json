@@ -1,0 +1,80 @@
+{
+  "fullName": "#77Drew Cisse",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Drew-Cisse/550721",
+  "height": "6'11'",
+  "college": "College W",
+  "currentTeam": "Vichy",
+  "careerHistory": [
+    {
+      "year": "19-20",
+      "team": "San Diego CC",
+      "league": "JUCO"
+    },
+    {
+      "year": "21-22",
+      "team": "San Diego CC",
+      "league": "JUCO"
+    },
+    {
+      "year": "22-23",
+      "team": "UMSL",
+      "league": "NCAA2"
+    },
+    {
+      "year": "23-24",
+      "team": "W.Illinois",
+      "league": "NCAA1"
+    },
+    {
+      "year": "2024",
+      "team": "Zoo Crew",
+      "league": "TBT"
+    },
+    {
+      "year": "24-25",
+      "team": "San Diego C.",
+      "league": "G League"
+    },
+    {
+      "year": "2025",
+      "team": "Run DFW",
+      "league": "TBT"
+    },
+    {
+      "year": "25-26",
+      "team": "Delaware Blue",
+      "league": "G League"
+    },
+    {
+      "year": "25-26",
+      "team": "Capitanes M.",
+      "league": "G League"
+    },
+    {
+      "year": "2026",
+      "team": "Club Africain",
+      "league": "theBAL-1"
+    },
+    {
+      "year": "2026",
+      "team": "Ottawa",
+      "league": "CEBL"
+    },
+    {
+      "year": "2026",
+      "team": "Philadelphia 76",
+      "league": "NBA"
+    },
+    {
+      "year": "26-27",
+      "team": "Vichy",
+      "league": "FRA-2"
+    }
+  ],
+  "_lastVerified": "2026-12-20T11:27:01.568Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T11:27:01.568Z"
+}

@@ -1,0 +1,55 @@
+{
+  "fullName": "#21Xander Rice",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Xander-Rice/518796",
+  "height": "6'3'",
+  "college": "College Monmouth",
+  "currentTeam": "Nevezis",
+  "careerHistory": [
+    {
+      "year": "19-20",
+      "team": "Bucknell",
+      "league": "NCAA1"
+    },
+    {
+      "year": "20-21",
+      "team": "Bucknell",
+      "league": "NCAA1"
+    },
+    {
+      "year": "21-22",
+      "team": "Bucknell",
+      "league": "NCAA1"
+    },
+    {
+      "year": "22-23",
+      "team": "Bucknell",
+      "league": "NCAA1"
+    },
+    {
+      "year": "23-24",
+      "team": "Monmouth",
+      "league": "NCAA1"
+    },
+    {
+      "year": "24-25",
+      "team": "Papagou",
+      "league": "GRE-2"
+    },
+    {
+      "year": "25-26",
+      "team": "Randers",
+      "league": "DEN-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Nevezis",
+      "league": "LTU-1"
+    }
+  ],
+  "_lastVerified": "2026-12-20T10:55:49.006Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T10:55:49.006Z"
+}

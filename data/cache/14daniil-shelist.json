@@ -1,7 +1,7 @@
 {
   "fullName": "#14Daniil Shelist",
   "sourceUrl": "https://basketball.eurobasket.com/player/Daniil-Shelist/530174",
-  "height": "6'9'",
+  "height": "6'8'",
   "currentTeam": "Oviedo",
   "careerHistory": [
     {
@@ -58,12 +58,17 @@
       "year": "25-26",
       "team": "Oviedo",
       "league": "ESP-2"
+    },
+    {
+      "year": "26-27",
+      "team": "Oviedo",
+      "league": "ESP-2"
     }
   ],
-  "_lastVerified": "2026-07-26T09:45:46.663Z",
+  "_lastVerified": "2026-12-20T11:45:12.882Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T09:45:46.663Z"
+  "cachedAt": "2026-12-20T11:45:12.882Z"
 }

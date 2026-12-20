@@ -68,12 +68,17 @@
       "year": "25-26",
       "team": "Menorca",
       "league": "ESP-2"
+    },
+    {
+      "year": "26-27",
+      "team": "Menorca",
+      "league": "ESP-2"
     }
   ],
-  "_lastVerified": "2026-08-09T05:05:47.601Z",
+  "_lastVerified": "2026-12-20T11:47:25.452Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-08-09T05:05:47.601Z"
+  "cachedAt": "2026-12-20T11:47:25.452Z"
 }

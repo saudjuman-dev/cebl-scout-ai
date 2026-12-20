@@ -2,7 +2,7 @@
   "fullName": "#6Iosif Koloveros",
   "sourceUrl": "https://basketball.eurobasket.com/player/Iosif-Koloveros/468353",
   "height": "6'1'",
-  "currentTeam": "Kolossos",
+  "currentTeam": "Panionios",
   "careerHistory": [
     {
       "year": "17-18",
@@ -78,12 +78,17 @@
       "year": "25-26",
       "team": "Kolossos",
       "league": "GRE-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Panionios",
+      "league": "GRE-2"
     }
   ],
-  "_lastVerified": "2026-07-26T07:48:37.705Z",
+  "_lastVerified": "2026-12-20T10:00:55.675Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T07:48:37.705Z"
+  "cachedAt": "2026-12-20T10:00:55.675Z"
 }

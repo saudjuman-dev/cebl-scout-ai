@@ -109,12 +109,22 @@
       "year": "25-26",
       "team": "Hapoel TA",
       "league": "ISR-1"
+    },
+    {
+      "year": "26-27",
+      "team": "H.Tel-Aviv",
+      "league": "EUROL-1"
+    },
+    {
+      "year": "26-27",
+      "team": "H.Tel-Aviv",
+      "league": "ISR-1"
     }
   ],
-  "_lastVerified": "2026-08-09T04:46:04.174Z",
+  "_lastVerified": "2026-12-20T10:29:45.033Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-08-09T04:46:04.174Z"
+  "cachedAt": "2026-12-20T10:29:45.033Z"
 }

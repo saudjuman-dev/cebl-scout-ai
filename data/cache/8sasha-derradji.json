@@ -1,0 +1,39 @@
+{
+  "fullName": "#8Sasha Derradji",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Sasha-Derradji/715952",
+  "height": "6'4'",
+  "currentTeam": "La Rochelle",
+  "careerHistory": [
+    {
+      "year": "23-24",
+      "team": "Monaco U18",
+      "league": "ANGT-1"
+    },
+    {
+      "year": "23-24",
+      "team": "Saint Vallier",
+      "league": "FRA-3"
+    },
+    {
+      "year": "24-25",
+      "team": "Saint Vallier",
+      "league": "FRA-3"
+    },
+    {
+      "year": "25-26",
+      "team": "Saint Vallier",
+      "league": "FRA-3"
+    },
+    {
+      "year": "26-27",
+      "team": "La Rochelle",
+      "league": "FRA-2"
+    }
+  ],
+  "_lastVerified": "2026-12-20T11:31:32.115Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T11:31:32.115Z"
+}

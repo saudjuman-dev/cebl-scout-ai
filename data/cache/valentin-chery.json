@@ -3,7 +3,7 @@
   "sourceUrl": "https://basketball.eurobasket.com/player/Valentin-Chery/441468",
   "height": "6'7'",
   "college": "University Games European Championships Olympic Games World Cup U17 European Championships U16 Valentin CheryBasketball Player ProfileHeight200cm",
-  "currentTeam": "Gravelines",
+  "currentTeam": "Treviso",
   "careerHistory": [
     {
       "year": "16-17",
@@ -59,12 +59,17 @@
       "year": "25-26",
       "team": "Gravelines",
       "league": "FRA-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Treviso",
+      "league": "ITA-1"
     }
   ],
-  "_lastVerified": "2026-07-26T06:49:47.695Z",
+  "_lastVerified": "2026-12-20T09:31:59.027Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T06:49:47.695Z"
+  "cachedAt": "2026-12-20T09:31:59.027Z"
 }

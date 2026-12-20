@@ -53,12 +53,17 @@
       "year": "25-26",
       "team": "Sant Antoni",
       "league": "ESP-3"
+    },
+    {
+      "year": "26-27",
+      "team": "Sant Antoni",
+      "league": "ESP-3"
     }
   ],
-  "_lastVerified": "2026-08-09T05:11:19.895Z",
+  "_lastVerified": "2026-12-20T11:57:13.561Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-08-09T05:11:19.895Z"
+  "cachedAt": "2026-12-20T11:57:13.561Z"
 }

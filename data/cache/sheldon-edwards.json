@@ -3,7 +3,7 @@
   "sourceUrl": "https://basketball.eurobasket.com/player/Sheldon-Edwards/576053",
   "height": "6'4'",
   "college": "University Games European Championships Olympic Games European Championships U16 Sheldon EdwardsBasketball Player ProfileHeight193cm",
-  "currentTeam": "Texas L.",
+  "currentTeam": "Braunschweig",
   "careerHistory": [
     {
       "year": "20-21",
@@ -49,12 +49,22 @@
       "year": "25-26",
       "team": "Texas L.",
       "league": "G League"
+    },
+    {
+      "year": "26-27",
+      "team": "Braunschweig",
+      "league": "GER-20"
+    },
+    {
+      "year": "26-27",
+      "team": "Braunschweig",
+      "league": "GER-1"
     }
   ],
-  "_lastVerified": "2026-08-09T04:30:58.958Z",
+  "_lastVerified": "2026-12-20T09:20:55.054Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-08-09T04:30:58.958Z"
+  "cachedAt": "2026-12-20T09:20:55.054Z"
 }

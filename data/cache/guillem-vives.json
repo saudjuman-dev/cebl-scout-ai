@@ -2,7 +2,7 @@
   "fullName": "Guillem Vives",
   "sourceUrl": "https://basketball.eurobasket.com/player/Guillem-Vives/192137",
   "height": "6'4'",
-  "currentTeam": "Joventut",
+  "currentTeam": "Zaragoza",
   "careerHistory": [
     {
       "year": "11-12",
@@ -136,19 +136,24 @@
     },
     {
       "year": "25-26",
-      "team": "Joventut",
+      "team": "Joventut BDL",
       "league": "BCL-1"
     },
     {
       "year": "25-26",
-      "team": "Joventut",
+      "team": "Joventut BDL",
+      "league": "ESP-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Zaragoza",
       "league": "ESP-1"
     }
   ],
-  "_lastVerified": "2026-07-26T07:21:08.044Z",
+  "_lastVerified": "2026-12-20T09:40:28.211Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T07:21:08.044Z"
+  "cachedAt": "2026-12-20T09:40:28.211Z"
 }

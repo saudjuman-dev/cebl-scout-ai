@@ -1,0 +1,59 @@
+{
+  "fullName": "#14Khalil Miller",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Khalil-Miller/434302",
+  "height": "6'8'",
+  "currentTeam": "Antibes",
+  "careerHistory": [
+    {
+      "year": "22-23",
+      "team": "McMaster",
+      "league": "USPO"
+    },
+    {
+      "year": "2023",
+      "team": "Ottawa",
+      "league": "CEBL"
+    },
+    {
+      "year": "23-24",
+      "team": "Schwelm",
+      "league": "GER-3"
+    },
+    {
+      "year": "2024",
+      "team": "Carrib.Storm",
+      "league": "COL-1"
+    },
+    {
+      "year": "24-25",
+      "team": "Gmunden",
+      "league": "AUT-1"
+    },
+    {
+      "year": "2025",
+      "team": "Scarborough",
+      "league": "CEBL"
+    },
+    {
+      "year": "25-26",
+      "team": "Plovdiv",
+      "league": "BUL-1"
+    },
+    {
+      "year": "2026",
+      "team": "Scarborough",
+      "league": "CEBL"
+    },
+    {
+      "year": "26-27",
+      "team": "Antibes",
+      "league": "FRA-2"
+    }
+  ],
+  "_lastVerified": "2026-12-20T11:23:11.350Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T11:23:11.350Z"
+}

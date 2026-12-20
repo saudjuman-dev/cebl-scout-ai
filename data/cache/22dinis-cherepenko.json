@@ -2,7 +2,7 @@
   "fullName": "#22Dinis Cherepenko",
   "sourceUrl": "https://basketball.eurobasket.com/player/Dinis-Cherepenko/660480",
   "height": "6'10'",
-  "currentTeam": "Portugal",
+  "currentTeam": "Galomar",
   "careerHistory": [
     {
       "year": "22-23",
@@ -21,19 +21,24 @@
     },
     {
       "year": "25-26",
-      "team": "Sporting",
+      "team": "Sporting CP",
       "league": "FEL-1"
     },
     {
       "year": "25-26",
-      "team": "Sporting",
+      "team": "Sporting CP",
       "league": "POR-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Galomar",
+      "league": "POR-2"
     }
   ],
-  "_lastVerified": "2026-07-26T08:39:41.195Z",
+  "_lastVerified": "2026-12-20T11:13:02.026Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T08:39:41.195Z"
+  "cachedAt": "2026-12-20T11:13:02.026Z"
 }

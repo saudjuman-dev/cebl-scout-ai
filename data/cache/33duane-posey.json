@@ -1,0 +1,60 @@
+{
+  "fullName": "#33Duane Posey",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Duane-Posey/565427",
+  "height": "6'7'",
+  "college": "University Games European Championships European Championships U20 European Championships U16",
+  "currentTeam": "Pyrinto",
+  "careerHistory": [
+    {
+      "year": "20-21",
+      "team": "Kilgore JC",
+      "league": "JUCO"
+    },
+    {
+      "year": "21-22",
+      "team": "Kilgore JC",
+      "league": "JUCO"
+    },
+    {
+      "year": "22-23",
+      "team": "Alabama St.",
+      "league": "NCAA1"
+    },
+    {
+      "year": "23-24",
+      "team": "NSU",
+      "league": "NCAA1"
+    },
+    {
+      "year": "23-24",
+      "team": "NSU",
+      "league": "NAIA"
+    },
+    {
+      "year": "24-25",
+      "team": "Texas Southern",
+      "league": "NCAA1"
+    },
+    {
+      "year": "24-25",
+      "team": "Texas Southern",
+      "league": "NCAA2"
+    },
+    {
+      "year": "25-26",
+      "team": "Texas Southern",
+      "league": "NCAA1"
+    },
+    {
+      "year": "26-27",
+      "team": "Pyrinto",
+      "league": "FIN-1"
+    }
+  ],
+  "_lastVerified": "2026-12-20T12:07:54.750Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T12:07:54.750Z"
+}

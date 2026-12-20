@@ -1,9 +1,14 @@
 {
   "fullName": "#94Evan Fournier",
   "sourceUrl": "https://basketball.eurobasket.com/player/Evan-Fournier/130723",
-  "height": "6'6'",
+  "height": "6'7'",
   "currentTeam": "Olympiacos",
   "careerHistory": [
+    {
+      "year": "09-10",
+      "team": "Nanterre",
+      "league": "FRA-2"
+    },
     {
       "year": "09-10",
       "team": "Nanterre",
@@ -108,12 +113,22 @@
       "year": "25-26",
       "team": "Olympiacos",
       "league": "GRE-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Olympiacos",
+      "league": "GRE-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Olympiacos",
+      "league": "EUROL-1"
     }
   ],
-  "_lastVerified": "2026-08-09T04:39:40.967Z",
+  "_lastVerified": "2026-12-20T09:53:07.804Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-08-09T04:39:40.967Z"
+  "cachedAt": "2026-12-20T09:53:07.804Z"
 }

@@ -1,7 +1,7 @@
 {
   "fullName": "#3Jordan Loyd",
   "sourceUrl": "https://basketball.eurobasket.com/player/Jordan-Loyd/233463",
-  "height": "6'4'",
+  "height": "6'5'",
   "college": "College Indianapolis",
   "currentTeam": "Anadolu Efes",
   "careerHistory": [
@@ -139,12 +139,22 @@
       "year": "25-26",
       "team": "Anadolu Efes",
       "league": "TUR-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Anadolu Efes",
+      "league": "TUR-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Anadolu Efes",
+      "league": "EUROL-1"
     }
   ],
-  "_lastVerified": "2026-08-09T04:41:51.663Z",
+  "_lastVerified": "2026-12-20T10:15:16.468Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-08-09T04:41:51.663Z"
+  "cachedAt": "2026-12-20T10:15:16.468Z"
 }

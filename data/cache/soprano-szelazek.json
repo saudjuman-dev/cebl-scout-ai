@@ -1,8 +1,8 @@
 {
   "fullName": "Soprano Szelazek",
   "sourceUrl": "https://basketball.eurobasket.com/player/Soprano-Szelazek/643200",
-  "height": "6'6'",
-  "currentTeam": "Poland",
+  "height": "6'7'",
+  "currentTeam": "Gornik",
   "careerHistory": [
     {
       "year": "21-22",
@@ -53,12 +53,17 @@
       "year": "24-25",
       "team": "Slask 3",
       "league": "POL-3"
+    },
+    {
+      "year": "26-27",
+      "team": "Gornik",
+      "league": "POL-1"
     }
   ],
-  "_lastVerified": "2026-08-02T06:38:21.729Z",
+  "_lastVerified": "2026-12-20T10:39:04.092Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-08-02T06:38:21.729Z"
+  "cachedAt": "2026-12-20T10:39:04.092Z"
 }

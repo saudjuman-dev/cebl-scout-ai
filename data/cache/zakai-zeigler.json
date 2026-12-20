@@ -2,8 +2,8 @@
   "fullName": "Zakai Zeigler",
   "sourceUrl": "https://basketball.eurobasket.com/player/Zakai-Zeigler/627516",
   "height": "5'9'",
-  "college": "College Tennessee",
-  "currentTeam": "San Antonio S.",
+  "college": "University Games European Championships Olympic Games European Championships U16 Zakai ZeiglerBasketball Player ProfileHeight175cm",
+  "currentTeam": "Hamburg",
   "careerHistory": [
     {
       "year": "21-22",
@@ -44,12 +44,22 @@
       "year": "2026",
       "team": "San Antonio S.",
       "league": "NBA"
+    },
+    {
+      "year": "26-27",
+      "team": "Hamburg",
+      "league": "GER-20"
+    },
+    {
+      "year": "26-27",
+      "team": "Hamburg",
+      "league": "GER-1"
     }
   ],
-  "_lastVerified": "2026-07-26T06:38:43.515Z",
+  "_lastVerified": "2026-12-20T09:20:13.700Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T06:38:43.515Z"
+  "cachedAt": "2026-12-20T09:20:13.700Z"
 }

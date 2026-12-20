@@ -1,8 +1,8 @@
 {
   "fullName": "#18Grantas Vasiliauskas",
-  "sourceUrl": "https://basketball.asia-basket.com/player/Grantas-Vasiliauskas/334454",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Grantas-Vasiliauskas/334454",
   "height": "6'9'",
-  "currentTeam": "Shinagawa",
+  "currentTeam": "Jonava",
   "careerHistory": [
     {
       "year": "16-17",
@@ -88,12 +88,27 @@
       "year": "25-26",
       "team": "Shinagawa",
       "league": "JPN-3"
+    },
+    {
+      "year": "26-27",
+      "team": "Jonava",
+      "league": "ENBL-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Alytus",
+      "league": "LTU-2"
+    },
+    {
+      "year": "26-27",
+      "team": "Jonava",
+      "league": "LTU-1"
     }
   ],
-  "_lastVerified": "2026-07-26T08:28:51.962Z",
+  "_lastVerified": "2026-12-20T11:04:06.169Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T08:28:51.962Z"
+  "cachedAt": "2026-12-20T11:04:06.169Z"
 }

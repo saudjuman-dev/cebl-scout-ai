@@ -1,0 +1,30 @@
+{
+  "fullName": "#17Melih Tunca",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Melih-Tunca/793186",
+  "height": "6'5'",
+  "college": "College Penn State",
+  "currentTeam": "Erokspor",
+  "careerHistory": [
+    {
+      "year": "25-26",
+      "team": "Penn State",
+      "league": "NCAA1"
+    },
+    {
+      "year": "26-27",
+      "team": "Erokspor",
+      "league": "TUR-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Erokspor",
+      "league": "FEL-1"
+    }
+  ],
+  "_lastVerified": "2026-12-20T10:23:36.138Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T10:23:36.138Z"
+}

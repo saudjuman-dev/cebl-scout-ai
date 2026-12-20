@@ -3,7 +3,7 @@
   "sourceUrl": "https://basketball.eurobasket.com/player/Nicholas-McMullen/555489",
   "height": "6'8'",
   "college": "College Georgia St",
-  "currentTeam": "Melilla",
+  "currentTeam": "Evreux",
   "careerHistory": [
     {
       "year": "20-21",
@@ -42,19 +42,24 @@
     },
     {
       "year": "25-26",
+      "team": "Melilla",
+      "league": "ESP-2"
+    },
+    {
+      "year": "25-26",
       "team": "Muenster",
       "league": "GER-2"
     },
     {
-      "year": "25-26",
-      "team": "Melilla",
-      "league": "ESP-2"
+      "year": "26-27",
+      "team": "Evreux",
+      "league": "FRA-2"
     }
   ],
-  "_lastVerified": "2026-07-26T09:01:36.458Z",
+  "_lastVerified": "2026-12-20T11:28:06.403Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T09:01:36.458Z"
+  "cachedAt": "2026-12-20T11:28:06.403Z"
 }

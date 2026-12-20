@@ -2,7 +2,7 @@
   "fullName": "#9Alonso Reyes",
   "sourceUrl": "https://basketball.eurobasket.com/player/Alonso-Reyes/592607",
   "height": "6'6'",
-  "currentTeam": "Burgos SP",
+  "currentTeam": "Leonesa",
   "careerHistory": [
     {
       "year": "20-21",
@@ -31,19 +31,24 @@
     },
     {
       "year": "25-26",
+      "team": "Longevida SP",
+      "league": "ESP-1"
+    },
+    {
+      "year": "25-26",
       "team": "Burgos U22",
       "league": "ESP-5"
     },
     {
-      "year": "25-26",
-      "team": "Burgos SP",
-      "league": "ESP-1"
+      "year": "26-27",
+      "team": "Leonesa",
+      "league": "ESP-3"
     }
   ],
-  "_lastVerified": "2026-07-26T07:27:38.366Z",
+  "_lastVerified": "2026-12-20T11:53:30.657Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T07:27:38.366Z"
+  "cachedAt": "2026-12-20T11:53:30.657Z"
 }

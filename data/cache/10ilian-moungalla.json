@@ -1,8 +1,8 @@
 {
   "fullName": "#10Ilian Moungalla",
   "sourceUrl": "https://basketball.eurobasket.com/player/Ilian-Moungalla/709411",
-  "height": "6'5'",
-  "currentTeam": "Paris",
+  "height": "6'6'",
+  "currentTeam": "Evreux",
   "careerHistory": [
     {
       "year": "23-24",
@@ -38,12 +38,17 @@
       "year": "25-26",
       "team": "Paris U21",
       "league": "FRA-6"
+    },
+    {
+      "year": "26-27",
+      "team": "Evreux",
+      "league": "FRA-2"
     }
   ],
-  "_lastVerified": "2026-08-09T04:59:55.117Z",
+  "_lastVerified": "2026-12-20T11:28:16.307Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-08-09T04:59:55.117Z"
+  "cachedAt": "2026-12-20T11:28:16.307Z"
 }

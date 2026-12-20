@@ -1,0 +1,59 @@
+{
+  "fullName": "#6Carlos Hurtado",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Carlos-Hurtado/514857",
+  "height": "6'0'",
+  "currentTeam": "Ponferrada",
+  "careerHistory": [
+    {
+      "year": "19-20",
+      "team": "Murcia Juver",
+      "league": "ESP-4"
+    },
+    {
+      "year": "20-21",
+      "team": "Murcia Juver",
+      "league": "ESP-4"
+    },
+    {
+      "year": "20-21",
+      "team": "Murcia",
+      "league": "ESP-5"
+    },
+    {
+      "year": "21-22",
+      "team": "Murcia Juver",
+      "league": "ESP-4"
+    },
+    {
+      "year": "22-23",
+      "team": "Murcia Juver",
+      "league": "ESP-4"
+    },
+    {
+      "year": "23-24",
+      "team": "Archena",
+      "league": "ESP-4"
+    },
+    {
+      "year": "24-25",
+      "team": "Archena",
+      "league": "ESP-3"
+    },
+    {
+      "year": "25-26",
+      "team": "Gandia",
+      "league": "ESP-3"
+    },
+    {
+      "year": "26-27",
+      "team": "Ponferrada",
+      "league": "ESP-3"
+    }
+  ],
+  "_lastVerified": "2026-12-20T11:52:05.359Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T11:52:05.359Z"
+}

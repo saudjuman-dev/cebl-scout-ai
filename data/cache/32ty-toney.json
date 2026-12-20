@@ -1,0 +1,70 @@
+{
+  "fullName": "#32Ty Toney",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Ty-Toney/299557",
+  "height": "6'3'",
+  "college": "College EMU",
+  "currentTeam": "CAB Madeira",
+  "careerHistory": [
+    {
+      "year": "13-14",
+      "team": "App State",
+      "league": "NCAA1"
+    },
+    {
+      "year": "15-16",
+      "team": "EMU",
+      "league": "NCAA1"
+    },
+    {
+      "year": "16-17",
+      "team": "EMU",
+      "league": "NCAA1"
+    },
+    {
+      "year": "18-19",
+      "team": "Esgueira",
+      "league": "POR-1"
+    },
+    {
+      "year": "20-21",
+      "team": "Imortal",
+      "league": "POR-1"
+    },
+    {
+      "year": "21-22",
+      "team": "Imortal",
+      "league": "POR-1"
+    },
+    {
+      "year": "23-24",
+      "team": "Esgueira",
+      "league": "POR-1"
+    },
+    {
+      "year": "24-25",
+      "team": "Esgueira",
+      "league": "POR-1"
+    },
+    {
+      "year": "2025",
+      "team": "J.Guzman",
+      "league": "LSA-1"
+    },
+    {
+      "year": "2026",
+      "team": "Hermosillo",
+      "league": "MEX-1"
+    },
+    {
+      "year": "26-27",
+      "team": "CAB Madeira",
+      "league": "POR-1"
+    }
+  ],
+  "_lastVerified": "2026-12-20T11:10:09.768Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T11:10:09.768Z"
+}

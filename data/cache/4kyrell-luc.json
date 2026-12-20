@@ -1,0 +1,60 @@
+{
+  "fullName": "#4Kyrell Luc",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Kyrell-Luc/563532",
+  "height": "5'11'",
+  "college": "College Longwood",
+  "currentTeam": "Slask",
+  "careerHistory": [
+    {
+      "year": "21-22",
+      "team": "Holy Cross",
+      "league": "NCAA1"
+    },
+    {
+      "year": "22-23",
+      "team": "St.Bonaventure",
+      "league": "NCAA1"
+    },
+    {
+      "year": "23-24",
+      "team": "St.Bonaventure",
+      "league": "NCAA1"
+    },
+    {
+      "year": "24-25",
+      "team": "Longwood",
+      "league": "NCAA1"
+    },
+    {
+      "year": "25-26",
+      "team": "Sloga",
+      "league": "SRB-1"
+    },
+    {
+      "year": "25-26",
+      "team": "Mega MIS",
+      "league": "ADR-1"
+    },
+    {
+      "year": "25-26",
+      "team": "Slask",
+      "league": "POL-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Slask",
+      "league": "Eurocup-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Slask",
+      "league": "POL-1"
+    }
+  ],
+  "_lastVerified": "2026-12-20T10:44:13.094Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T10:44:13.094Z"
+}

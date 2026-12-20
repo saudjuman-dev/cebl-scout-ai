@@ -1,0 +1,55 @@
+{
+  "fullName": "#9Dominic Parolin",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Dominic-Parolin/567634",
+  "height": "6'9'",
+  "college": "University Games European Championships Olympic Games European Championships U16",
+  "currentTeam": "Bremerhaven",
+  "careerHistory": [
+    {
+      "year": "20-21",
+      "team": "Lehigh",
+      "league": "NCAA1"
+    },
+    {
+      "year": "21-22",
+      "team": "Lehigh",
+      "league": "NCAA1"
+    },
+    {
+      "year": "22-23",
+      "team": "Lehigh",
+      "league": "NCAA1"
+    },
+    {
+      "year": "23-24",
+      "team": "Lehigh",
+      "league": "NCAA1"
+    },
+    {
+      "year": "25-26",
+      "team": "Boise St.",
+      "league": "NCAA1"
+    },
+    {
+      "year": "2026",
+      "team": "Vancouver",
+      "league": "CEBL"
+    },
+    {
+      "year": "26-27",
+      "team": "Bremerhaven",
+      "league": "GER-20"
+    },
+    {
+      "year": "26-27",
+      "team": "Bremerhaven",
+      "league": "GER-2"
+    }
+  ],
+  "_lastVerified": "2026-12-20T11:19:03.308Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T11:19:03.308Z"
+}

@@ -3,7 +3,7 @@
   "sourceUrl": "https://basketball.eurobasket.com/player/Ezekiel-Alley/424285",
   "height": "6'1'",
   "college": "College Portland St",
-  "currentTeam": "Benicarlo",
+  "currentTeam": "Caja 87",
   "careerHistory": [
     {
       "year": "17-18",
@@ -59,12 +59,17 @@
       "year": "25-26",
       "team": "Caja 87",
       "league": "ESP-3"
+    },
+    {
+      "year": "26-27",
+      "team": "Caja 87",
+      "league": "ESP-2"
     }
   ],
-  "_lastVerified": "2026-08-09T05:04:41.439Z",
+  "_lastVerified": "2026-12-20T11:46:41.358Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-08-09T05:04:41.439Z"
+  "cachedAt": "2026-12-20T11:46:41.358Z"
 }

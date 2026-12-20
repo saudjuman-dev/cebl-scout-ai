@@ -1,0 +1,84 @@
+{
+  "fullName": "#99Sharif Idris",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Sharif-Idris/482823",
+  "height": "6'9'",
+  "currentTeam": "Badajoz",
+  "careerHistory": [
+    {
+      "year": "18-19",
+      "team": "Palma Air Eur.",
+      "league": "ESP-4"
+    },
+    {
+      "year": "18-19",
+      "team": "Iberostar Palma",
+      "league": "ESP-2"
+    },
+    {
+      "year": "19-20",
+      "team": "Murcia Juver",
+      "league": "ESP-4"
+    },
+    {
+      "year": "20-21",
+      "team": "Universitat Vic",
+      "league": "ESP-4"
+    },
+    {
+      "year": "21-22",
+      "team": "Ibersol Tarrag.",
+      "league": "ESP-4"
+    },
+    {
+      "year": "22-23",
+      "team": "La Solana",
+      "league": "ESP-4"
+    },
+    {
+      "year": "22-23",
+      "team": "Rivas",
+      "league": "ESP-4"
+    },
+    {
+      "year": "23-24",
+      "team": "Bonn 2",
+      "league": "GER-4"
+    },
+    {
+      "year": "23-24",
+      "team": "Gijon Circulo",
+      "league": "ESP-4"
+    },
+    {
+      "year": "23-24",
+      "team": "Jaen FS",
+      "league": "ESP-4"
+    },
+    {
+      "year": "24-25",
+      "team": "Gijon Circulo",
+      "league": "ESP-4"
+    },
+    {
+      "year": "25-26",
+      "team": "Badajoz",
+      "league": "ESP-4"
+    },
+    {
+      "year": "25-26",
+      "team": "Gijon Circulo",
+      "league": "ESP-3"
+    },
+    {
+      "year": "26-27",
+      "team": "Badajoz",
+      "league": "ESP-3"
+    }
+  ],
+  "_lastVerified": "2026-12-20T11:56:17.362Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T11:56:17.362Z"
+}

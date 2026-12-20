@@ -158,12 +158,17 @@
       "year": "25-26",
       "team": "Arriva P.Cukier",
       "league": "POL-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Arriva P.Cukier",
+      "league": "POL-1"
     }
   ],
-  "_lastVerified": "2026-08-09T04:47:59.205Z",
+  "_lastVerified": "2026-12-20T10:41:10.700Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-08-09T04:47:59.205Z"
+  "cachedAt": "2026-12-20T10:41:10.700Z"
 }

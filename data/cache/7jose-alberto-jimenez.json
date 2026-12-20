@@ -78,12 +78,17 @@
       "year": "25-26",
       "team": "Moron",
       "league": "ESP-3"
+    },
+    {
+      "year": "26-27",
+      "team": "Moron",
+      "league": "ESP-3"
     }
   ],
-  "_lastVerified": "2026-07-26T09:50:48.845Z",
+  "_lastVerified": "2026-12-20T11:51:28.350Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T09:50:48.845Z"
+  "cachedAt": "2026-12-20T11:51:28.350Z"
 }

@@ -1,0 +1,44 @@
+{
+  "fullName": "#58Juom Bol",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Juom-Bol/784517",
+  "height": "6'10'",
+  "currentTeam": "OrangeAcad.",
+  "careerHistory": [
+    {
+      "year": "24-25",
+      "team": "Baskonia",
+      "league": "ESP-5"
+    },
+    {
+      "year": "25-26",
+      "team": "Cazoo Bask.",
+      "league": "EUROL-1"
+    },
+    {
+      "year": "25-26",
+      "team": "Baskonia B",
+      "league": "ESP-4"
+    },
+    {
+      "year": "25-26",
+      "team": "Cazoo Bask.",
+      "league": "ESP-1"
+    },
+    {
+      "year": "25-26",
+      "team": "Baskonia",
+      "league": "ANGT-1"
+    },
+    {
+      "year": "26-27",
+      "team": "OrangeAcad.",
+      "league": "GER-2"
+    }
+  ],
+  "_lastVerified": "2026-12-20T11:22:21.324Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T11:22:21.324Z"
+}

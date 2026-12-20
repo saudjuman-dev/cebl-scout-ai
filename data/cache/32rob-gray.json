@@ -1,9 +1,9 @@
 {
   "fullName": "#32Rob Gray",
-  "sourceUrl": "https://basketball.eurobasket.com/player/Rob-Gray/356345",
+  "sourceUrl": "https://basketball.asia-basket.com/player/Rob-Gray/356345",
   "height": "6'1'",
-  "college": "College Houston",
-  "currentTeam": "Promitheas",
+  "college": "University Games",
+  "currentTeam": "Jiangsu YS",
   "careerHistory": [
     {
       "year": "14-15",
@@ -139,12 +139,17 @@
       "year": "25-26",
       "team": "Promitheas",
       "league": "GRE-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Jiangsu YS",
+      "league": "CHN-2"
     }
   ],
-  "_lastVerified": "2026-07-26T09:13:42.076Z",
+  "_lastVerified": "2026-12-20T10:03:01.895Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T09:13:42.076Z"
+  "cachedAt": "2026-12-20T10:03:01.895Z"
 }

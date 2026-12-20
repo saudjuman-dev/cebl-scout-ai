@@ -1,0 +1,60 @@
+{
+  "fullName": "#9Trentyn Flowers",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Trentyn-Flowers/710262",
+  "height": "6'9'",
+  "college": "University Games European Championships Olympic Games World Cup U17 European Championships U16",
+  "currentTeam": "Roma Basket",
+  "careerHistory": [
+    {
+      "year": "23-24",
+      "team": "Adelaide 36ers",
+      "league": "AUS-1"
+    },
+    {
+      "year": "24-25",
+      "team": "San Diego C.",
+      "league": "G League"
+    },
+    {
+      "year": "24-25",
+      "team": "Los Angeles",
+      "league": "NBA"
+    },
+    {
+      "year": "2025",
+      "team": "LA Clippers",
+      "league": "NBA"
+    },
+    {
+      "year": "25-26",
+      "team": "Chicago Bulls",
+      "league": "NBA"
+    },
+    {
+      "year": "25-26",
+      "team": "Windy City B.",
+      "league": "G League"
+    },
+    {
+      "year": "2026",
+      "team": "Brampton",
+      "league": "CEBL"
+    },
+    {
+      "year": "26-27",
+      "team": "Roma Basket",
+      "league": "ITA-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Roma Basket",
+      "league": "Eurocup-1"
+    }
+  ],
+  "_lastVerified": "2026-12-20T09:35:33.071Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T09:35:33.071Z"
+}

@@ -1,0 +1,59 @@
+{
+  "fullName": "#77Stellan Rajaofera",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Stellan-Rajaofera/585330",
+  "height": "6'5'",
+  "currentTeam": "Hyeres-Toulon",
+  "careerHistory": [
+    {
+      "year": "21-22",
+      "team": "NGT Varese",
+      "league": "ANGT-1"
+    },
+    {
+      "year": "21-22",
+      "team": "NGST",
+      "league": "ANGT-1"
+    },
+    {
+      "year": "22-23",
+      "team": "Antibes Sharks",
+      "league": "FRA-2"
+    },
+    {
+      "year": "23-24",
+      "team": "Dubrava",
+      "league": "ALP-1"
+    },
+    {
+      "year": "23-24",
+      "team": "Dubrava",
+      "league": "CRO-1"
+    },
+    {
+      "year": "24-25",
+      "team": "Dubrava",
+      "league": "CRO-1"
+    },
+    {
+      "year": "25-26",
+      "team": "Dubrava",
+      "league": "CRO-1"
+    },
+    {
+      "year": "25-26",
+      "team": "Dubrava",
+      "league": "ENBL-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Hyeres-Toulon",
+      "league": "FRA-2"
+    }
+  ],
+  "_lastVerified": "2026-12-20T11:24:30.482Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T11:24:30.482Z"
+}

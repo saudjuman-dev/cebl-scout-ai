@@ -1,9 +1,9 @@
 {
-  "fullName": "JEREMY ROACH",
+  "fullName": "Jeremy Roach",
   "sourceUrl": "https://basketball.eurobasket.com/player/Jeremy-Roach/422512",
   "height": "6'2'",
-  "college": "University and his sister Chloe played at Eastern Mennonite University Year",
-  "currentTeam": "King",
+  "college": "University Games European Championships Olympic Games European Championships U16 Jeremy RoachBasketball Player ProfileHeight188cm",
+  "currentTeam": "Oldenburg",
   "careerHistory": [
     {
       "year": "20-21",
@@ -34,12 +34,22 @@
       "year": "25-26",
       "team": "King",
       "league": "POL-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Oldenburg",
+      "league": "GER-20"
+    },
+    {
+      "year": "26-27",
+      "team": "Oldenburg",
+      "league": "GER-1"
     }
   ],
-  "_lastVerified": "2026-05-31T08:15:14.247Z",
+  "_lastVerified": "2026-12-20T09:19:32.362Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-05-31T08:15:14.247Z"
+  "cachedAt": "2026-12-20T09:19:32.362Z"
 }

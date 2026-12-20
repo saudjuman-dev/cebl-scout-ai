@@ -1,7 +1,7 @@
 {
   "fullName": "#6Matteo Ghirlanda",
   "sourceUrl": "https://basketball.eurobasket.com/player/Matteo-Ghirlanda/461559",
-  "height": "6'7'",
+  "height": "6'8'",
   "college": "University Games European Championships Olympic Games World Cup U17 European Championships U16",
   "currentTeam": "Torino",
   "careerHistory": [
@@ -49,12 +49,17 @@
       "year": "25-26",
       "team": "Reale Mutua TO",
       "league": "ITA-2"
+    },
+    {
+      "year": "26-27",
+      "team": "Torino",
+      "league": "ITA-2"
     }
   ],
-  "_lastVerified": "2026-08-09T05:03:51.403Z",
+  "_lastVerified": "2026-12-20T11:35:14.749Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-08-09T05:03:51.403Z"
+  "cachedAt": "2026-12-20T11:35:14.749Z"
 }

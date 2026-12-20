@@ -1,0 +1,44 @@
+{
+  "fullName": "#10Chrysostomos Chatzilamprou",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Chrysostomos-Chatzilamprou/744300",
+  "height": "6'7'",
+  "currentTeam": "Aris",
+  "careerHistory": [
+    {
+      "year": "2025",
+      "team": "Aris Midea",
+      "league": "Eurocup-1"
+    },
+    {
+      "year": "25-26",
+      "team": "Aris Midea",
+      "league": "Eurocup-1"
+    },
+    {
+      "year": "25-26",
+      "team": "Aris Midea",
+      "league": "GRE-1"
+    },
+    {
+      "year": "25-26",
+      "team": "Aris Thessaloniki U1",
+      "league": "ANGT-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Aris",
+      "league": "Eurocup-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Aris",
+      "league": "GRE-1"
+    }
+  ],
+  "_lastVerified": "2026-12-20T09:55:53.766Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T09:55:53.766Z"
+}

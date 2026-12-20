@@ -82,19 +82,34 @@
     },
     {
       "year": "25-26",
-      "team": "Benfica",
+      "team": "Benfica Lisboa",
       "league": "BCL-1"
     },
     {
       "year": "25-26",
+      "team": "Benfica Lisboa",
+      "league": "POR-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Benfica",
+      "league": "BCL-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Benfica",
+      "league": "FEL-1"
+    },
+    {
+      "year": "26-27",
       "team": "Benfica",
       "league": "POR-1"
     }
   ],
-  "_lastVerified": "2026-07-26T08:40:30.465Z",
+  "_lastVerified": "2026-12-20T11:11:33.113Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T08:40:30.465Z"
+  "cachedAt": "2026-12-20T11:11:33.113Z"
 }

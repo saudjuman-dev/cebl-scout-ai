@@ -3,7 +3,7 @@
   "sourceUrl": "https://basketball.eurobasket.com/player/Mathias-MMadi/660087",
   "height": "6'5'",
   "college": "College Seward County",
-  "currentTeam": "Orchies",
+  "currentTeam": "Caen",
   "careerHistory": [
     {
       "year": "23-24",
@@ -19,12 +19,22 @@
       "year": "25-26",
       "team": "Orchies",
       "league": "FRA-3"
+    },
+    {
+      "year": "26-27",
+      "team": "Orchies",
+      "league": "FRA-3"
+    },
+    {
+      "year": "26-27",
+      "team": "Caen",
+      "league": "FRA-2"
     }
   ],
-  "_lastVerified": "2026-07-26T09:51:21.871Z",
+  "_lastVerified": "2026-12-20T11:29:34.668Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T09:51:21.871Z"
+  "cachedAt": "2026-12-20T11:29:34.668Z"
 }

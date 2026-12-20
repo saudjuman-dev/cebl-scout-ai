@@ -1,0 +1,50 @@
+{
+  "fullName": "#10Adria Amabilino-Perez",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Adria-Amabilino-Perez/399584",
+  "height": "6'7'",
+  "college": "College Bentley",
+  "currentTeam": "Prat",
+  "careerHistory": [
+    {
+      "year": "15-16",
+      "team": "Derby T.",
+      "league": "ENG-2"
+    },
+    {
+      "year": "16-17",
+      "team": "Derby T.",
+      "league": "ENG-2"
+    },
+    {
+      "year": "18-19",
+      "team": "Bentley",
+      "league": "NCAA2"
+    },
+    {
+      "year": "19-20",
+      "team": "Bentley",
+      "league": "NCAA2"
+    },
+    {
+      "year": "21-22",
+      "team": "Bentley",
+      "league": "NCAA2"
+    },
+    {
+      "year": "25-26",
+      "team": "Sant Cugat",
+      "league": "ESP-4"
+    },
+    {
+      "year": "26-27",
+      "team": "Prat",
+      "league": "ESP-3"
+    }
+  ],
+  "_lastVerified": "2026-12-20T11:58:50.838Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T11:58:50.838Z"
+}

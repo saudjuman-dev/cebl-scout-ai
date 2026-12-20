@@ -2,7 +2,7 @@
   "fullName": "#68Alberto Diaz",
   "sourceUrl": "https://basketball.eurobasket.com/player/Alberto-Diaz/449565",
   "height": "6'10'",
-  "currentTeam": "Gijon Circulo",
+  "currentTeam": "Badajoz",
   "careerHistory": [
     {
       "year": "17-18",
@@ -63,12 +63,17 @@
       "year": "25-26",
       "team": "Gijon Circulo",
       "league": "ESP-3"
+    },
+    {
+      "year": "26-27",
+      "team": "Badajoz",
+      "league": "ESP-3"
     }
   ],
-  "_lastVerified": "2026-08-09T05:07:17.069Z",
+  "_lastVerified": "2026-12-20T11:56:19.939Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-08-09T05:07:17.069Z"
+  "cachedAt": "2026-12-20T11:56:19.939Z"
 }

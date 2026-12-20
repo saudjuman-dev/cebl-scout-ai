@@ -1,0 +1,70 @@
+{
+  "fullName": "#24Jae'Lyn Withers",
+  "sourceUrl": "https://basketball.eurobasket.com/player/JaeLyn-Withers/501442",
+  "height": "6'9'",
+  "college": "College UNC",
+  "currentTeam": "Vichy",
+  "careerHistory": [
+    {
+      "year": "20-21",
+      "team": "Louisville",
+      "league": "NCAA1"
+    },
+    {
+      "year": "21-22",
+      "team": "Louisville",
+      "league": "NCAA2"
+    },
+    {
+      "year": "21-22",
+      "team": "Louisville",
+      "league": "NCAA1"
+    },
+    {
+      "year": "22-23",
+      "team": "Louisville",
+      "league": "NCAA1"
+    },
+    {
+      "year": "23-24",
+      "team": "UNC",
+      "league": "NCAA1"
+    },
+    {
+      "year": "24-25",
+      "team": "UNC",
+      "league": "NCAA1"
+    },
+    {
+      "year": "25-26",
+      "team": "Den Bosch",
+      "league": "BCL-1"
+    },
+    {
+      "year": "25-26",
+      "team": "Den Bosch",
+      "league": "NED-1"
+    },
+    {
+      "year": "25-26",
+      "team": "Den Bosch",
+      "league": "BNXT-1"
+    },
+    {
+      "year": "2026",
+      "team": "The Ville",
+      "league": "TBT"
+    },
+    {
+      "year": "26-27",
+      "team": "Vichy",
+      "league": "FRA-2"
+    }
+  ],
+  "_lastVerified": "2026-12-20T11:27:12.048Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T11:27:12.048Z"
+}

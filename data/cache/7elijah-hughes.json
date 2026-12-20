@@ -1,9 +1,9 @@
 {
   "fullName": "#7Elijah Hughes",
-  "sourceUrl": "https://basketball.usbasket.com/player/Elijah-Hughes/412946",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Elijah-Hughes/412946",
   "height": "6'6'",
-  "college": "College Tracker Rookies in Pro Foreigners in America College Transfers Ex Pro Leagues Canadians Overseas Ex College Tracker U Sports CCAA BSL NBLCanada CEBL More Senior U22 U20",
-  "currentTeam": "Carolina",
+  "college": "University Games European Championships Olympic Games European Championships U16",
+  "currentTeam": "Ludwigsburg",
   "careerHistory": [
     {
       "year": "16-17",
@@ -88,28 +88,38 @@
     {
       "year": "25-26",
       "team": "Ludwigsburg",
-      "league": "GER-20"
+      "league": "GER-1"
     },
     {
       "year": "25-26",
       "team": "Ludwigsburg",
-      "league": "GER-1"
+      "league": "GER-20"
     },
     {
       "year": "2026",
-      "team": "Carolina",
+      "team": "Gigantes",
       "league": "PUR-1"
     },
     {
       "year": "2026",
       "team": "Boeheim's Army",
       "league": "TBT"
+    },
+    {
+      "year": "26-27",
+      "team": "Ludwigsburg",
+      "league": "GER-20"
+    },
+    {
+      "year": "26-27",
+      "team": "Ludwigsburg",
+      "league": "GER-1"
     }
   ],
-  "_lastVerified": "2026-07-26T07:52:09.769Z",
+  "_lastVerified": "2026-12-20T09:14:46.729Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T07:52:09.769Z"
+  "cachedAt": "2026-12-20T09:14:46.729Z"
 }

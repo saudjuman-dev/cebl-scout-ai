@@ -1,9 +1,9 @@
 {
-  "fullName": "LONDON PERRANTES",
+  "fullName": "London Perrantes",
   "sourceUrl": "https://basketball.eurobasket.com/player/London-Perrantes/300564",
   "height": "6'2'",
-  "college": "University of Virginia",
-  "currentTeam": "Maroussi",
+  "college": "University Games European Championships Olympic Games European Championships U16 London PerrantesBasketball Player ProfileHeight187cm",
+  "currentTeam": "Jena",
   "careerHistory": [
     {
       "year": "13-14",
@@ -119,12 +119,17 @@
       "year": "25-26",
       "team": "Maroussi",
       "league": "GRE-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Jena",
+      "league": "GER-1"
     }
   ],
-  "_lastVerified": "2026-05-31T07:50:51.287Z",
+  "_lastVerified": "2026-12-20T09:21:27.998Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-05-31T07:50:51.287Z"
+  "cachedAt": "2026-12-20T09:21:27.998Z"
 }

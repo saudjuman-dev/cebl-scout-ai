@@ -1,0 +1,40 @@
+{
+  "fullName": "#1Milos Nenadic",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Milos-Nenadic/608477",
+  "height": "6'10'",
+  "college": "College Lindenwood",
+  "currentTeam": "Palmer BM",
+  "careerHistory": [
+    {
+      "year": "21-22",
+      "team": "Maine",
+      "league": "NCAA1"
+    },
+    {
+      "year": "22-23",
+      "team": "Maine",
+      "league": "NCAA1"
+    },
+    {
+      "year": "23-24",
+      "team": "Maine",
+      "league": "NCAA1"
+    },
+    {
+      "year": "25-26",
+      "team": "Lindenwood",
+      "league": "NCAA1"
+    },
+    {
+      "year": "26-27",
+      "team": "Palmer BM",
+      "league": "ESP-2"
+    }
+  ],
+  "_lastVerified": "2026-12-20T11:44:45.867Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T11:44:45.867Z"
+}

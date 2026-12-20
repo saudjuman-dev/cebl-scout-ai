@@ -1,0 +1,110 @@
+{
+  "fullName": "#33Olivier Sarr",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Olivier-Sarr/349585",
+  "height": "7'0'",
+  "college": "College Kentucky",
+  "currentTeam": "Real Madrid",
+  "careerHistory": [
+    {
+      "year": "15-16",
+      "team": "Pole France",
+      "league": "FRA-3"
+    },
+    {
+      "year": "17-18",
+      "team": "Wake Forest",
+      "league": "NCAA1"
+    },
+    {
+      "year": "18-19",
+      "team": "Wake Forest",
+      "league": "NCAA1"
+    },
+    {
+      "year": "19-20",
+      "team": "Wake Forest",
+      "league": "NCAA1"
+    },
+    {
+      "year": "20-21",
+      "team": "Kentucky",
+      "league": "NCAA1"
+    },
+    {
+      "year": "2021",
+      "team": "Memphis G.",
+      "league": "NBA"
+    },
+    {
+      "year": "2021",
+      "team": "Memphis G.",
+      "league": "NBA"
+    },
+    {
+      "year": "21-22",
+      "team": "Oklahoma City",
+      "league": "G League"
+    },
+    {
+      "year": "21-22",
+      "team": "Oklahoma City T.",
+      "league": "NBA"
+    },
+    {
+      "year": "2022",
+      "team": "Phoenix Suns",
+      "league": "NBA"
+    },
+    {
+      "year": "22-23",
+      "team": "Oklahoma City",
+      "league": "G League"
+    },
+    {
+      "year": "22-23",
+      "team": "Oklahoma City T.",
+      "league": "NBA"
+    },
+    {
+      "year": "23-24",
+      "team": "Oklahoma City",
+      "league": "G League"
+    },
+    {
+      "year": "23-24",
+      "team": "Oklahoma City T.",
+      "league": "NBA"
+    },
+    {
+      "year": "25-26",
+      "team": "Cleveland C.",
+      "league": "NBA"
+    },
+    {
+      "year": "25-26",
+      "team": "Raptors 905",
+      "league": "G League"
+    },
+    {
+      "year": "25-26",
+      "team": "Cleveland C.",
+      "league": "G League"
+    },
+    {
+      "year": "26-27",
+      "team": "Real Madrid",
+      "league": "ESP-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Real Madrid",
+      "league": "EUROL-1"
+    }
+  ],
+  "_lastVerified": "2026-12-20T09:37:37.270Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T09:37:37.270Z"
+}

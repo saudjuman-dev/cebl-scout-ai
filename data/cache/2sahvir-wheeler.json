@@ -1,0 +1,70 @@
+{
+  "fullName": "#2Sahvir Wheeler",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Sahvir-Wheeler/501444",
+  "height": "5'9'",
+  "college": "University Games European Championships Olympic Games European Championships U16",
+  "currentTeam": "ETB Miners",
+  "careerHistory": [
+    {
+      "year": "19-20",
+      "team": "Georgia",
+      "league": "NCAA1"
+    },
+    {
+      "year": "19-20",
+      "team": "Georgia",
+      "league": "NCAA2"
+    },
+    {
+      "year": "20-21",
+      "team": "Georgia",
+      "league": "NCAA2"
+    },
+    {
+      "year": "20-21",
+      "team": "Georgia",
+      "league": "NCAA1"
+    },
+    {
+      "year": "21-22",
+      "team": "Kentucky",
+      "league": "NCAA2"
+    },
+    {
+      "year": "21-22",
+      "team": "Kentucky",
+      "league": "NCAA1"
+    },
+    {
+      "year": "22-23",
+      "team": "Kentucky",
+      "league": "NCAA1"
+    },
+    {
+      "year": "23-24",
+      "team": "Washington",
+      "league": "NCAA1"
+    },
+    {
+      "year": "24-25",
+      "team": "Wisconsin H.",
+      "league": "G League"
+    },
+    {
+      "year": "2025",
+      "team": "Leones",
+      "league": "DOM-1"
+    },
+    {
+      "year": "26-27",
+      "team": "ETB Miners",
+      "league": "GER-2"
+    }
+  ],
+  "_lastVerified": "2026-12-20T11:21:15.973Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T11:21:15.973Z"
+}

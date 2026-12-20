@@ -27,14 +27,19 @@
     },
     {
       "year": "25-26",
-      "team": "Oviedo Baloncesto",
+      "team": "Oviedo",
+      "league": "ESP-2"
+    },
+    {
+      "year": "26-27",
+      "team": "Oviedo",
       "league": "ESP-2"
     }
   ],
-  "_lastVerified": "2026-08-09T05:06:07.258Z",
+  "_lastVerified": "2026-12-20T11:44:55.242Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-08-09T05:06:07.258Z"
+  "cachedAt": "2026-12-20T11:44:55.242Z"
 }

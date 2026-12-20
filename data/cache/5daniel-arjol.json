@@ -48,12 +48,17 @@
       "year": "25-26",
       "team": "CB Zaragoza",
       "league": "ESP-3"
+    },
+    {
+      "year": "26-27",
+      "team": "Azulejos",
+      "league": "ESP-3"
     }
   ],
-  "_lastVerified": "2026-08-09T05:09:25.856Z",
+  "_lastVerified": "2026-12-20T11:57:58.810Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-08-09T05:09:25.856Z"
+  "cachedAt": "2026-12-20T11:57:58.810Z"
 }

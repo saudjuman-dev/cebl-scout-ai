@@ -1,0 +1,60 @@
+{
+  "fullName": "#0Cam Hayes",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Cam-Hayes/498698",
+  "height": "6'3'",
+  "college": "College ECU",
+  "currentTeam": "Taurages",
+  "careerHistory": [
+    {
+      "year": "20-21",
+      "team": "NC State",
+      "league": "NCAA1"
+    },
+    {
+      "year": "21-22",
+      "team": "NC State",
+      "league": "NCAA2"
+    },
+    {
+      "year": "21-22",
+      "team": "NC State",
+      "league": "NCAA1"
+    },
+    {
+      "year": "22-23",
+      "team": "LSU",
+      "league": "NCAA1"
+    },
+    {
+      "year": "23-24",
+      "team": "ECU",
+      "league": "NCAA1"
+    },
+    {
+      "year": "24-25",
+      "team": "ECU",
+      "league": "NCAA1"
+    },
+    {
+      "year": "24-25",
+      "team": "ECU",
+      "league": "NCAA2"
+    },
+    {
+      "year": "25-26",
+      "team": "Massagno",
+      "league": "SUI-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Taurages",
+      "league": "LTU-1"
+    }
+  ],
+  "_lastVerified": "2026-12-20T10:55:23.580Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T10:55:23.580Z"
+}

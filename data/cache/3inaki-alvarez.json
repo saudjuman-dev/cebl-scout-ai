@@ -3,7 +3,7 @@
   "sourceUrl": "https://basketball.eurobasket.com/player/Inaki-Alvarez/489353",
   "height": "6'2'",
   "college": "University of Toronto",
-  "currentTeam": "Toledo",
+  "currentTeam": "Cartagena",
   "careerHistory": [
     {
       "year": "18-19",
@@ -39,12 +39,17 @@
       "year": "25-26",
       "team": "Toledo",
       "league": "ESP-3"
+    },
+    {
+      "year": "26-27",
+      "team": "Cartagena",
+      "league": "ESP-3"
     }
   ],
-  "_lastVerified": "2026-07-26T10:05:46.018Z",
+  "_lastVerified": "2026-12-20T12:01:22.402Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T10:05:46.018Z"
+  "cachedAt": "2026-12-20T12:01:22.402Z"
 }

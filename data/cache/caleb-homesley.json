@@ -3,7 +3,7 @@
   "sourceUrl": "https://basketball.eurobasket.com/player/Caleb-Homesley/369562",
   "height": "6'6'",
   "college": "College Liberty",
-  "currentTeam": "Bahcesehir",
+  "currentTeam": "Zaragoza",
   "careerHistory": [
     {
       "year": "15-16",
@@ -98,18 +98,23 @@
     {
       "year": "25-26",
       "team": "Bahcesehir",
-      "league": "TUR-1"
+      "league": "Eurocup-1"
     },
     {
       "year": "25-26",
       "team": "Bahcesehir",
-      "league": "Eurocup-1"
+      "league": "TUR-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Zaragoza",
+      "league": "ESP-1"
     }
   ],
-  "_lastVerified": "2026-07-26T07:30:31.319Z",
+  "_lastVerified": "2026-12-20T09:40:34.273Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T07:30:31.319Z"
+  "cachedAt": "2026-12-20T09:40:34.273Z"
 }

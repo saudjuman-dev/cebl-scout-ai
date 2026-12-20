@@ -5,18 +5,13 @@
   "currentTeam": "Palencia",
   "careerHistory": [
     {
-      "year": "10-11",
-      "team": "LU/BS Riga",
-      "league": "LAT-2"
-    },
-    {
       "year": "11-12",
       "team": "Liepajas",
       "league": "BAL-1"
     },
     {
       "year": "11-12",
-      "team": "Liepaja",
+      "team": "LSSS",
       "league": "LAT-2"
     },
     {
@@ -193,12 +188,17 @@
       "year": "25-26",
       "team": "Palencia",
       "league": "ESP-2"
+    },
+    {
+      "year": "26-27",
+      "team": "Palencia",
+      "league": "ESP-2"
     }
   ],
-  "_lastVerified": "2026-08-09T05:06:16.926Z",
+  "_lastVerified": "2026-12-20T11:41:46.295Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-08-09T05:06:16.926Z"
+  "cachedAt": "2026-12-20T11:41:46.295Z"
 }

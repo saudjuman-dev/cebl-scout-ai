@@ -1,5 +1,5 @@
 {
-  "fullName": "KOSTAS KAMPOURIDIS",
+  "fullName": "Kostas Kampouridis",
   "sourceUrl": "https://basketball.eurobasket.com/player/Kostas-Kampouridis/334226",
   "height": "6'9'",
   "currentTeam": "Iraklis",
@@ -42,18 +42,18 @@
     {
       "year": "25-26",
       "team": "Iraklis KAE",
-      "league": "ENBL-1"
+      "league": "GRE-1"
     },
     {
       "year": "25-26",
       "team": "Iraklis KAE",
-      "league": "GRE-1"
+      "league": "ENBL-1"
     }
   ],
-  "_lastVerified": "2026-05-31T07:49:45.770Z",
+  "_lastVerified": "2026-12-20T09:59:37.260Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-05-31T07:49:45.770Z"
+  "cachedAt": "2026-12-20T09:59:37.260Z"
 }

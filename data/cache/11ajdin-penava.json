@@ -3,7 +3,7 @@
   "sourceUrl": "https://basketball.eurobasket.com/player/Ajdin-Penava/314214",
   "height": "6'9'",
   "college": "College Marshall",
-  "currentTeam": "Slask",
+  "currentTeam": "Sagesse",
   "careerHistory": [
     {
       "year": "15-16",
@@ -108,18 +108,23 @@
     {
       "year": "25-26",
       "team": "Slask",
-      "league": "POL-1"
+      "league": "Eurocup-1"
     },
     {
       "year": "25-26",
       "team": "Slask",
-      "league": "Eurocup-1"
+      "league": "POL-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Sagesse",
+      "league": "LEB-1"
     }
   ],
-  "_lastVerified": "2026-07-26T08:18:53.545Z",
+  "_lastVerified": "2026-12-20T10:44:55.789Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T08:18:53.545Z"
+  "cachedAt": "2026-12-20T10:44:55.789Z"
 }

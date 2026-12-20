@@ -3,7 +3,7 @@
   "sourceUrl": "https://basketball.eurobasket.com/player/Ousman-Krubally/115491",
   "height": "6'8'",
   "college": "College Georgia St",
-  "currentTeam": "Boulazac",
+  "currentTeam": "Saint Quentin",
   "careerHistory": [
     {
       "year": "10-11",
@@ -134,12 +134,17 @@
       "year": "25-26",
       "team": "Boulazac",
       "league": "FRA-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Saint Quentin",
+      "league": "FRA-1"
     }
   ],
-  "_lastVerified": "2026-07-26T06:47:17.398Z",
+  "_lastVerified": "2026-12-20T09:29:03.413Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T06:47:17.398Z"
+  "cachedAt": "2026-12-20T09:29:03.413Z"
 }

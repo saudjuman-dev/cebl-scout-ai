@@ -1,0 +1,35 @@
+{
+  "fullName": "#11Fiete Nimmich",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Fiete-Nimmich/710739",
+  "height": "6'10'",
+  "college": "University Games European Championships Olympic Games European Championships U16",
+  "currentTeam": "Rostock Acad.",
+  "careerHistory": [
+    {
+      "year": "23-24",
+      "team": "Rostock",
+      "league": "GER-5"
+    },
+    {
+      "year": "24-25",
+      "team": "Rostock",
+      "league": "GER-8"
+    },
+    {
+      "year": "25-26",
+      "team": "Rostock",
+      "league": "GER-8"
+    },
+    {
+      "year": "26-27",
+      "team": "Rostock Acad.",
+      "league": "GER-3"
+    }
+  ],
+  "_lastVerified": "2026-12-20T09:14:17.890Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T09:14:17.890Z"
+}

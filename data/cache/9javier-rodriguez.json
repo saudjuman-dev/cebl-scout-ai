@@ -3,7 +3,7 @@
   "sourceUrl": "https://basketball.eurobasket.com/player/Javier-Rodriguez/461945",
   "height": "6'3'",
   "college": "College Daytona St",
-  "currentTeam": "Sant Antoni",
+  "currentTeam": "Jaen FS",
   "careerHistory": [
     {
       "year": "17-18",
@@ -64,12 +64,17 @@
       "year": "25-26",
       "team": "Sant Antoni",
       "league": "ESP-3"
+    },
+    {
+      "year": "26-27",
+      "team": "Jaen FS",
+      "league": "ESP-3"
     }
   ],
-  "_lastVerified": "2026-07-26T09:50:21.655Z",
+  "_lastVerified": "2026-12-20T11:52:57.848Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T09:50:21.655Z"
+  "cachedAt": "2026-12-20T11:52:57.848Z"
 }

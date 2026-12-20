@@ -2,7 +2,7 @@
   "fullName": "#2Christopher Ebunangombe",
   "sourceUrl": "https://basketball.eurobasket.com/player/Christopher-Ebunangombe/643198",
   "height": "6'6'",
-  "currentTeam": "Le Portel",
+  "currentTeam": "Aix-Maurienne",
   "careerHistory": [
     {
       "year": "21-22",
@@ -53,12 +53,17 @@
       "year": "25-26",
       "team": "Le Portel",
       "league": "FRA-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Aix-Maurienne",
+      "league": "FRA-2"
     }
   ],
-  "_lastVerified": "2026-07-26T06:51:03.892Z",
+  "_lastVerified": "2026-12-20T11:30:07.780Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T06:51:03.892Z"
+  "cachedAt": "2026-12-20T11:30:07.780Z"
 }

@@ -3,7 +3,7 @@
   "sourceUrl": "https://basketball.eurobasket.com/player/Cedric-Russell/431006",
   "height": "6'2'",
   "college": "University Games European Championships Olympic Games European Championships U16",
-  "currentTeam": "Trepca",
+  "currentTeam": "Koeln",
   "careerHistory": [
     {
       "year": "17-18",
@@ -77,19 +77,24 @@
     },
     {
       "year": "25-26",
+      "team": "Trepca",
+      "league": "KOS-1"
+    },
+    {
+      "year": "25-26",
       "team": "Koeln",
       "league": "GER-2"
     },
     {
-      "year": "25-26",
-      "team": "Trepca",
-      "league": "KOS-1"
+      "year": "26-27",
+      "team": "Koeln",
+      "league": "GER-2"
     }
   ],
-  "_lastVerified": "2026-07-26T08:54:34.772Z",
+  "_lastVerified": "2026-12-20T11:20:02.485Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T08:54:34.772Z"
+  "cachedAt": "2026-12-20T11:20:02.485Z"
 }

@@ -3,7 +3,7 @@
   "sourceUrl": "https://basketball.eurobasket.com/player/Joe-Pleasant/491752",
   "height": "6'7'",
   "college": "College ACU",
-  "currentTeam": "Gandia",
+  "currentTeam": "Moron",
   "careerHistory": [
     {
       "year": "18-19",
@@ -44,12 +44,17 @@
       "year": "24-25",
       "team": "Gandia",
       "league": "ESP-3"
+    },
+    {
+      "year": "26-27",
+      "team": "Moron",
+      "league": "ESP-3"
     }
   ],
-  "_lastVerified": "2026-07-26T09:53:14.092Z",
+  "_lastVerified": "2026-12-20T11:51:40.972Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T09:53:14.092Z"
+  "cachedAt": "2026-12-20T11:51:40.972Z"
 }

@@ -99,12 +99,17 @@
       "year": "25-26",
       "team": "Kataja",
       "league": "FIN-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Kataja",
+      "league": "FIN-1"
     }
   ],
-  "_lastVerified": "2026-08-09T05:12:19.691Z",
+  "_lastVerified": "2026-12-20T12:04:59.160Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-08-09T05:12:19.691Z"
+  "cachedAt": "2026-12-20T12:04:59.160Z"
 }

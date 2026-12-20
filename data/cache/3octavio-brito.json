@@ -1,0 +1,55 @@
+{
+  "fullName": "#3Octavio Brito",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Octavio-Brito/635904",
+  "height": "6'4'",
+  "college": "College Keene St",
+  "currentTeam": "Palmer BM",
+  "careerHistory": [
+    {
+      "year": "21-22",
+      "team": "Keene St.",
+      "league": "NCAA1"
+    },
+    {
+      "year": "21-22",
+      "team": "Keene St.",
+      "league": "NCAA3"
+    },
+    {
+      "year": "22-23",
+      "team": "Keene St.",
+      "league": "NCAA3"
+    },
+    {
+      "year": "23-24",
+      "team": "Keene St.",
+      "league": "NCAA3"
+    },
+    {
+      "year": "24-25",
+      "team": "Keene St.",
+      "league": "NCAA3"
+    },
+    {
+      "year": "2025",
+      "team": "BvsC",
+      "league": "TBT"
+    },
+    {
+      "year": "2026",
+      "team": "Frayles",
+      "league": "MEX-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Palmer BM",
+      "league": "ESP-2"
+    }
+  ],
+  "_lastVerified": "2026-12-20T11:44:35.679Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T11:44:35.679Z"
+}

@@ -1,8 +1,8 @@
 {
   "fullName": "#10Inaki Ordonez",
   "sourceUrl": "https://basketball.eurobasket.com/player/Inaki-Ordonez/507829",
-  "height": "6'10'",
-  "currentTeam": "Valladolid",
+  "height": "6'8'",
+  "currentTeam": "Menorca",
   "careerHistory": [
     {
       "year": "20-21",
@@ -41,14 +41,19 @@
     },
     {
       "year": "25-26",
-      "team": "Valladolid",
+      "team": "Real Valladolid",
       "league": "ESP-3"
+    },
+    {
+      "year": "26-27",
+      "team": "Menorca",
+      "league": "ESP-2"
     }
   ],
-  "_lastVerified": "2026-07-26T09:43:45.738Z",
+  "_lastVerified": "2026-12-20T11:47:31.409Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T09:43:45.738Z"
+  "cachedAt": "2026-12-20T11:47:31.409Z"
 }

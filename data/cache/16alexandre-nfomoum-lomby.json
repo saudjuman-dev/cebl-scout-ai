@@ -1,0 +1,39 @@
+{
+  "fullName": "#16Alexandre Nfomoum-Lomby",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Alexandre-Nfomoum-Lomby/708532",
+  "height": "6'5'",
+  "currentTeam": "Antibes",
+  "careerHistory": [
+    {
+      "year": "23-24",
+      "team": "Nancy U21",
+      "league": "FRA-4"
+    },
+    {
+      "year": "24-25",
+      "team": "Nancy U21",
+      "league": "FRA-6"
+    },
+    {
+      "year": "25-26",
+      "team": "Sluc Nancy",
+      "league": "FRA-1"
+    },
+    {
+      "year": "25-26",
+      "team": "Nancy U21",
+      "league": "FRA-6"
+    },
+    {
+      "year": "26-27",
+      "team": "Antibes",
+      "league": "FRA-2"
+    }
+  ],
+  "_lastVerified": "2026-12-20T11:23:26.973Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T11:23:26.973Z"
+}

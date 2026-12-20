@@ -2,7 +2,7 @@
   "fullName": "#33Axel Toupane",
   "sourceUrl": "https://basketball.afrobasket.com/player/Axel-Toupane/172024",
   "height": "6'7'",
-  "currentTeam": "ASCVD",
+  "currentTeam": "Saint Quentin",
   "careerHistory": [
     {
       "year": "11-12",
@@ -163,12 +163,17 @@
       "year": "2026",
       "team": "ASCVD",
       "league": "theBAL-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Saint Quentin",
+      "league": "FRA-1"
     }
   ],
-  "_lastVerified": "2026-07-26T08:41:42.077Z",
+  "_lastVerified": "2026-12-20T11:13:54.166Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T08:41:42.077Z"
+  "cachedAt": "2026-12-20T11:13:54.166Z"
 }

@@ -83,12 +83,17 @@
       "year": "25-26",
       "team": "Blois",
       "league": "FRA-2"
+    },
+    {
+      "year": "26-27",
+      "team": "Blois",
+      "league": "FRA-2"
     }
   ],
-  "_lastVerified": "2026-07-26T06:42:37.962Z",
+  "_lastVerified": "2026-12-20T11:24:48.715Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T06:42:37.962Z"
+  "cachedAt": "2026-12-20T11:24:48.715Z"
 }

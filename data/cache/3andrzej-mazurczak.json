@@ -1,7 +1,7 @@
 {
   "fullName": "#3Andrzej Mazurczak",
   "sourceUrl": "https://basketball.eurobasket.com/player/Andrzej-Mazurczak/275500",
-  "height": "6'2'",
+  "height": "6'1'",
   "college": "College Parkside",
   "currentTeam": "Zastal",
   "careerHistory": [
@@ -99,12 +99,22 @@
       "year": "25-26",
       "team": "Enea Zastal",
       "league": "POL-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Zastal",
+      "league": "POL-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Zastal",
+      "league": "FEL-1"
     }
   ],
-  "_lastVerified": "2026-08-09T04:50:50.185Z",
+  "_lastVerified": "2026-12-20T10:47:09.029Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-08-09T04:50:50.185Z"
+  "cachedAt": "2026-12-20T10:47:09.029Z"
 }

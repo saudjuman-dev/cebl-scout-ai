@@ -3,7 +3,7 @@
   "sourceUrl": "https://basketball.eurobasket.com/player/Trenton-Gibson/488434",
   "height": "6'4'",
   "college": "University Games European Championships Olympic Games European Championships U16 Trenton GibsonBasketball Player ProfileHeight193cm",
-  "currentTeam": "Stal",
+  "currentTeam": "Hagen",
   "careerHistory": [
     {
       "year": "18-19",
@@ -62,14 +62,24 @@
     },
     {
       "year": "25-26",
-      "team": "Stal",
+      "team": "Arged Stal",
       "league": "POL-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Hagen",
+      "league": "GER-20"
+    },
+    {
+      "year": "26-27",
+      "team": "Hagen",
+      "league": "GER-1"
     }
   ],
-  "_lastVerified": "2026-07-26T09:02:41.257Z",
+  "_lastVerified": "2026-12-20T09:20:26.452Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T09:02:41.257Z"
+  "cachedAt": "2026-12-20T09:20:26.452Z"
 }

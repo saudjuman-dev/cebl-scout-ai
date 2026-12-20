@@ -74,12 +74,22 @@
       "year": "25-26",
       "team": "Tortona",
       "league": "ITA-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Tortona",
+      "league": "ITA-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Tortona",
+      "league": "Eurocup-1"
     }
   ],
-  "_lastVerified": "2026-08-09T04:35:07.732Z",
+  "_lastVerified": "2026-12-20T09:34:36.710Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-08-09T04:35:07.732Z"
+  "cachedAt": "2026-12-20T09:34:36.710Z"
 }

@@ -3,7 +3,7 @@
   "sourceUrl": "https://basketball.eurobasket.com/player/Till-Isemann/333263",
   "height": "6'10'",
   "college": "University Games European Championships Olympic Games European Championships U16",
-  "currentTeam": "Bremerhaven",
+  "currentTeam": "Crailsheim",
   "careerHistory": [
     {
       "year": "15-16",
@@ -94,12 +94,22 @@
       "year": "25-26",
       "team": "Bremerhaven",
       "league": "GER-20"
+    },
+    {
+      "year": "26-27",
+      "team": "Crailsheim",
+      "league": "GER-20"
+    },
+    {
+      "year": "26-27",
+      "team": "Crailsheim",
+      "league": "GER-2"
     }
   ],
-  "_lastVerified": "2026-08-09T04:56:32.808Z",
+  "_lastVerified": "2026-12-20T11:15:02.944Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-08-09T04:56:32.808Z"
+  "cachedAt": "2026-12-20T11:15:02.944Z"
 }

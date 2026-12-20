@@ -39,12 +39,17 @@
       "year": "25-26",
       "team": "Essen",
       "league": "GER-3"
+    },
+    {
+      "year": "26-27",
+      "team": "ETB Miners",
+      "league": "GER-2"
     }
   ],
-  "_lastVerified": "2026-08-09T04:57:04.874Z",
+  "_lastVerified": "2026-12-20T11:21:00.637Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-08-09T04:57:04.874Z"
+  "cachedAt": "2026-12-20T11:21:00.637Z"
 }

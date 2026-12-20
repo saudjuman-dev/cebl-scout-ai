@@ -3,7 +3,7 @@
   "sourceUrl": "https://basketball.eurobasket.com/player/Mathieu-Kamba/344650",
   "height": "6'5'",
   "college": "College Cent Arkansas",
-  "currentTeam": "Calgary",
+  "currentTeam": "Granada",
   "careerHistory": [
     {
       "year": "14-15",
@@ -99,12 +99,17 @@
       "year": "2026",
       "team": "Calgary",
       "league": "CEBL"
+    },
+    {
+      "year": "26-27",
+      "team": "Granada",
+      "league": "ESP-2"
     }
   ],
-  "_lastVerified": "2026-07-26T09:03:31.371Z",
+  "_lastVerified": "2026-12-20T11:45:45.894Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T09:03:31.371Z"
+  "cachedAt": "2026-12-20T11:45:45.894Z"
 }

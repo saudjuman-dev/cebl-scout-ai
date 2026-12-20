@@ -1,7 +1,7 @@
 {
   "fullName": "#17Hubert Lipinski",
   "sourceUrl": "https://basketball.eurobasket.com/player/Hubert-Lipinski/623570",
-  "height": "6'9'",
+  "height": "6'10'",
   "currentTeam": "Arriva P.Cukier",
   "careerHistory": [
     {
@@ -53,12 +53,17 @@
       "year": "25-26",
       "team": "AZS UMK",
       "league": "POL-3"
+    },
+    {
+      "year": "26-27",
+      "team": "Arriva P.Cukier",
+      "league": "POL-1"
     }
   ],
-  "_lastVerified": "2026-08-09T04:48:01.661Z",
+  "_lastVerified": "2026-12-20T10:41:24.240Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-08-09T04:48:01.661Z"
+  "cachedAt": "2026-12-20T10:41:24.240Z"
 }

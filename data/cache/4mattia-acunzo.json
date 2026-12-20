@@ -1,0 +1,45 @@
+{
+  "fullName": "#4Mattia Acunzo",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Mattia-Acunzo/368851",
+  "height": "6'8'",
+  "college": "University Games European Championships Olympic Games World Cup U17 European Championships U16",
+  "currentTeam": "Montecatini",
+  "careerHistory": [
+    {
+      "year": "20-21",
+      "team": "Toledo",
+      "league": "NCAA1"
+    },
+    {
+      "year": "21-22",
+      "team": "RMU",
+      "league": "NCAA1"
+    },
+    {
+      "year": "23-24",
+      "team": "Salerno",
+      "league": "ITA-3"
+    },
+    {
+      "year": "24-25",
+      "team": "Montecatini",
+      "league": "ITA-3"
+    },
+    {
+      "year": "25-26",
+      "team": "Montecatini",
+      "league": "ITA-3"
+    },
+    {
+      "year": "26-27",
+      "team": "Montecatini",
+      "league": "ITA-2"
+    }
+  ],
+  "_lastVerified": "2026-12-20T11:40:12.420Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T11:40:12.420Z"
+}

@@ -1,0 +1,75 @@
+{
+  "fullName": "#0Aaron Johnson-Cash",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Aaron-Johnson-Cash/598571",
+  "height": "6'6'",
+  "college": "University Games European Championships European Championships U20 European Championships U16",
+  "currentTeam": "Kouvot",
+  "careerHistory": [
+    {
+      "year": "18-19",
+      "team": "St.Augustine",
+      "league": "NCAA2"
+    },
+    {
+      "year": "19-20",
+      "team": "St.Augustine",
+      "league": "NCAA2"
+    },
+    {
+      "year": "20-21",
+      "team": "Grayson County",
+      "league": "JUCO"
+    },
+    {
+      "year": "21-22",
+      "team": "Texas A&M",
+      "league": "NCAA2"
+    },
+    {
+      "year": "21-22",
+      "team": "Texas A&M",
+      "league": "NCAA1"
+    },
+    {
+      "year": "22-23",
+      "team": "UT Arlington",
+      "league": "NCAA1"
+    },
+    {
+      "year": "23-24",
+      "team": "UT Arlington",
+      "league": "NCAA1"
+    },
+    {
+      "year": "24-25",
+      "team": "Kotor",
+      "league": "MNT-1"
+    },
+    {
+      "year": "25-26",
+      "team": "BK Ventspils",
+      "league": "LAT-1"
+    },
+    {
+      "year": "25-26",
+      "team": "BK Ventspils",
+      "league": "LAES-1"
+    },
+    {
+      "year": "25-26",
+      "team": "Kotor",
+      "league": "MNT-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Kouvot",
+      "league": "FIN-1"
+    }
+  ],
+  "_lastVerified": "2026-12-20T12:08:09.746Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T12:08:09.746Z"
+}

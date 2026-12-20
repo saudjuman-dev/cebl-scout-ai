@@ -1,0 +1,35 @@
+{
+  "fullName": "#6Alvan Laavainen",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Alvan-Laavainen/676623",
+  "height": "6'6'",
+  "college": "University Games European Championships European Championships U20 European Championships U16",
+  "currentTeam": "Honka",
+  "careerHistory": [
+    {
+      "year": "24-25",
+      "team": "Honka",
+      "league": "FIN-3"
+    },
+    {
+      "year": "25-26",
+      "team": "Honka",
+      "league": "FIN-1"
+    },
+    {
+      "year": "25-26",
+      "team": "Honka",
+      "league": "FIN-3"
+    },
+    {
+      "year": "26-27",
+      "team": "Honka",
+      "league": "FIN-1"
+    }
+  ],
+  "_lastVerified": "2026-12-20T12:06:52.935Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T12:06:52.935Z"
+}

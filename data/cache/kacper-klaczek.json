@@ -1,9 +1,9 @@
 {
   "fullName": "Kacper Klaczek",
   "sourceUrl": "https://basketball.eurobasket.com/player/Kacper-Klaczek/427661",
-  "height": "6'8'",
+  "height": "6'9'",
   "college": "College Elon",
-  "currentTeam": "Elon",
+  "currentTeam": "Astoria",
   "careerHistory": [
     {
       "year": "17-18",
@@ -48,18 +48,23 @@
     {
       "year": "25-26",
       "team": "Elon",
-      "league": "NCAA2"
+      "league": "NCAA1"
     },
     {
       "year": "25-26",
       "team": "Elon",
-      "league": "NCAA1"
+      "league": "NCAA2"
+    },
+    {
+      "year": "26-27",
+      "team": "Astoria",
+      "league": "POL-1"
     }
   ],
-  "_lastVerified": "2026-08-02T06:37:41.248Z",
+  "_lastVerified": "2026-12-20T10:39:52.735Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-08-02T06:37:41.248Z"
+  "cachedAt": "2026-12-20T10:39:52.735Z"
 }

@@ -1,0 +1,55 @@
+{
+  "fullName": "#55Simon Hildebrandt",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Simon-Hildebrandt/671366",
+  "height": "6'9'",
+  "college": "University Games European Championships Olympic Games European Championships U16",
+  "currentTeam": "Bayreuth",
+  "careerHistory": [
+    {
+      "year": "22-23",
+      "team": "Manitoba",
+      "league": "USPO"
+    },
+    {
+      "year": "2023",
+      "team": "Winnipeg",
+      "league": "CEBL"
+    },
+    {
+      "year": "23-24",
+      "team": "Manitoba",
+      "league": "USPO"
+    },
+    {
+      "year": "2024",
+      "team": "Winnipeg",
+      "league": "CEBL"
+    },
+    {
+      "year": "24-25",
+      "team": "High Point",
+      "league": "NCAA1"
+    },
+    {
+      "year": "25-26",
+      "team": "WSU",
+      "league": "NCAA1"
+    },
+    {
+      "year": "2026",
+      "team": "Winnipeg",
+      "league": "CEBL"
+    },
+    {
+      "year": "26-27",
+      "team": "Bayreuth",
+      "league": "GER-2"
+    }
+  ],
+  "_lastVerified": "2026-12-20T11:22:04.141Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T11:22:04.141Z"
+}

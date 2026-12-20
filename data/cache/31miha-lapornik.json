@@ -163,12 +163,17 @@
       "year": "25-26",
       "team": "Arriva P.Cukier",
       "league": "POL-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Cantabria",
+      "league": "ESP-2"
     }
   ],
-  "_lastVerified": "2026-08-09T05:05:01.381Z",
+  "_lastVerified": "2026-12-20T11:43:31.566Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-08-09T05:05:01.381Z"
+  "cachedAt": "2026-12-20T11:43:31.566Z"
 }

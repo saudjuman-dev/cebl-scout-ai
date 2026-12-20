@@ -3,7 +3,7 @@
   "sourceUrl": "https://basketball.eurobasket.com/player/Kur-Kuath/439992",
   "height": "6'10'",
   "college": "College Marquette",
-  "currentTeam": "Gran Canaria",
+  "currentTeam": "Lleida",
   "careerHistory": [
     {
       "year": "16-17",
@@ -77,19 +77,24 @@
     },
     {
       "year": "25-26",
-      "team": "Gran Canaria",
+      "team": "Dreamland GC",
       "league": "BCL-1"
     },
     {
       "year": "25-26",
-      "team": "Gran Canaria",
+      "team": "Dreamland GC",
+      "league": "ESP-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Lleida",
       "league": "ESP-1"
     }
   ],
-  "_lastVerified": "2026-07-26T07:30:02.959Z",
+  "_lastVerified": "2026-12-20T09:45:21.553Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T07:30:02.959Z"
+  "cachedAt": "2026-12-20T09:45:21.553Z"
 }

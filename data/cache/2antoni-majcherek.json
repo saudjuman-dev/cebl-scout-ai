@@ -1,0 +1,44 @@
+{
+  "fullName": "#2Antoni Majcherek",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Antoni-Majcherek/749405",
+  "height": "6'2'",
+  "currentTeam": "King",
+  "careerHistory": [
+    {
+      "year": "24-25",
+      "team": "King",
+      "league": "BCL-1"
+    },
+    {
+      "year": "24-25",
+      "team": "King",
+      "league": "POL-1"
+    },
+    {
+      "year": "24-25",
+      "team": "King 2",
+      "league": "POL-3"
+    },
+    {
+      "year": "25-26",
+      "team": "King",
+      "league": "POL-1"
+    },
+    {
+      "year": "26-27",
+      "team": "King",
+      "league": "FEL-1"
+    },
+    {
+      "year": "26-27",
+      "team": "King",
+      "league": "POL-1"
+    }
+  ],
+  "_lastVerified": "2026-12-20T10:46:48.120Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T10:46:48.120Z"
+}

@@ -1,0 +1,29 @@
+{
+  "fullName": "#1Francisco Faria",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Francisco-Faria/791668",
+  "height": "6'1'",
+  "currentTeam": "FC Porto",
+  "careerHistory": [
+    {
+      "year": "25-26",
+      "team": "FC Porto",
+      "league": "FEL-1"
+    },
+    {
+      "year": "26-27",
+      "team": "FC Porto",
+      "league": "BCL-1"
+    },
+    {
+      "year": "26-27",
+      "team": "FC Porto",
+      "league": "POR-1"
+    }
+  ],
+  "_lastVerified": "2026-12-20T11:13:25.487Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T11:13:25.487Z"
+}

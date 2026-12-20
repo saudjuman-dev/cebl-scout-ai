@@ -1,8 +1,8 @@
 {
   "fullName": "#99Mohamed Ochi",
-  "sourceUrl": "https://basketball.asia-basket.com/player/Mohamed-Ochi/443344",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Mohamed-Ochi/443344",
   "height": "6'11'",
-  "currentTeam": "Valladolid",
+  "currentTeam": "Logro Basket",
   "careerHistory": [
     {
       "year": "2023",
@@ -16,19 +16,24 @@
     },
     {
       "year": "25-26",
-      "team": "Valladolid",
+      "team": "Real Valladolid",
       "league": "ESP-3"
     },
     {
       "year": "25-26",
       "team": "NSA",
       "league": "LEB-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Logro Basket",
+      "league": "ESP-3"
     }
   ],
-  "_lastVerified": "2026-07-26T09:44:23.400Z",
+  "_lastVerified": "2026-12-20T12:02:29.594Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T09:44:23.400Z"
+  "cachedAt": "2026-12-20T12:02:29.594Z"
 }

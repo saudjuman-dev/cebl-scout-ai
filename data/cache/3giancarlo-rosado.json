@@ -1,0 +1,70 @@
+{
+  "fullName": "#3Giancarlo Rosado",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Giancarlo-Rosado/558447",
+  "height": "6'8'",
+  "college": "College Charlotte",
+  "currentTeam": "Portimonense",
+  "careerHistory": [
+    {
+      "year": "20-21",
+      "team": "FAU",
+      "league": "NCAA1"
+    },
+    {
+      "year": "21-22",
+      "team": "FAU",
+      "league": "NCAA2"
+    },
+    {
+      "year": "21-22",
+      "team": "FAU",
+      "league": "NCAA1"
+    },
+    {
+      "year": "22-23",
+      "team": "FAU",
+      "league": "NCAA2"
+    },
+    {
+      "year": "22-23",
+      "team": "FAU",
+      "league": "NCAA1"
+    },
+    {
+      "year": "23-24",
+      "team": "FAU",
+      "league": "NCAA1"
+    },
+    {
+      "year": "24-25",
+      "team": "Charlotte",
+      "league": "NCAA1"
+    },
+    {
+      "year": "2025",
+      "team": "Aguada",
+      "league": "PUR-1"
+    },
+    {
+      "year": "25-26",
+      "team": "Z*Montreal T.",
+      "league": "BSL"
+    },
+    {
+      "year": "2026",
+      "team": "Aguada",
+      "league": "PUR-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Portimonense",
+      "league": "POR-1"
+    }
+  ],
+  "_lastVerified": "2026-12-20T11:10:19.471Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T11:10:19.471Z"
+}

@@ -1,0 +1,60 @@
+{
+  "fullName": "#2Kyle Greeley",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Kyle-Greeley/487328",
+  "height": "6'4'",
+  "college": "College St",
+  "currentTeam": "Menorca",
+  "careerHistory": [
+    {
+      "year": "19-20",
+      "team": "Portland St.",
+      "league": "NCAA1"
+    },
+    {
+      "year": "20-21",
+      "team": "Portland St.",
+      "league": "NCAA1"
+    },
+    {
+      "year": "21-22",
+      "team": "St.Martin's",
+      "league": "NCAA2"
+    },
+    {
+      "year": "22-23",
+      "team": "St.Martin's",
+      "league": "NCAA2"
+    },
+    {
+      "year": "22-23",
+      "team": "St.Martin's",
+      "league": "NCAA1"
+    },
+    {
+      "year": "23-24",
+      "team": "St.Martin's",
+      "league": "NCAA2"
+    },
+    {
+      "year": "24-25",
+      "team": "CD Leonesa",
+      "league": "ESP-3"
+    },
+    {
+      "year": "25-26",
+      "team": "Gandia",
+      "league": "ESP-3"
+    },
+    {
+      "year": "26-27",
+      "team": "Menorca",
+      "league": "ESP-2"
+    }
+  ],
+  "_lastVerified": "2026-12-20T11:47:17.873Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T11:47:17.873Z"
+}

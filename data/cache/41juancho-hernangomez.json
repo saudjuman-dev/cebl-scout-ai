@@ -109,12 +109,22 @@
       "year": "25-26",
       "team": "Panathinaikos",
       "league": "GRE-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Panathinaikos",
+      "league": "GRE-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Panathinaikos",
+      "league": "EUROL-1"
     }
   ],
-  "_lastVerified": "2026-07-26T07:41:44.824Z",
+  "_lastVerified": "2026-12-20T09:54:57.959Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T07:41:44.824Z"
+  "cachedAt": "2026-12-20T09:54:57.959Z"
 }

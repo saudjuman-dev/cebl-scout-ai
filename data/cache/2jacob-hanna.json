@@ -3,7 +3,7 @@
   "sourceUrl": "https://basketball.eurobasket.com/player/Jacob-Hanna/627235",
   "height": "6'3'",
   "college": "College Washburn",
-  "currentTeam": "JHX Hoops",
+  "currentTeam": "Valladolid",
   "careerHistory": [
     {
       "year": "21-22",
@@ -37,19 +37,24 @@
     },
     {
       "year": "25-26",
-      "team": "Valladolid",
+      "team": "Real Valladolid",
       "league": "ESP-3"
     },
     {
       "year": "2026",
       "team": "JHX Hoops",
       "league": "TBT"
+    },
+    {
+      "year": "26-27",
+      "team": "Valladolid",
+      "league": "ESP-3"
     }
   ],
-  "_lastVerified": "2026-07-26T09:43:50.698Z",
+  "_lastVerified": "2026-12-20T11:51:23.530Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T09:43:50.698Z"
+  "cachedAt": "2026-12-20T11:51:23.530Z"
 }

@@ -3,7 +3,7 @@
   "sourceUrl": "https://basketball.eurobasket.com/player/CJ-Harris/183017",
   "height": "6'3'",
   "college": "College Wake Forest",
-  "currentTeam": "Peristeri",
+  "currentTeam": "Kolossos",
   "careerHistory": [
     {
       "year": "10-11",
@@ -144,12 +144,27 @@
       "year": "25-26",
       "team": "Peristeri",
       "league": "GRE-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Kolossos",
+      "league": "BCL-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Kolossos",
+      "league": "FEL-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Kolossos",
+      "league": "GRE-1"
     }
   ],
-  "_lastVerified": "2026-07-26T07:49:33.335Z",
+  "_lastVerified": "2026-12-20T10:05:48.387Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T07:49:33.335Z"
+  "cachedAt": "2026-12-20T10:05:48.387Z"
 }

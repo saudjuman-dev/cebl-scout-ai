@@ -3,7 +3,7 @@
   "sourceUrl": "https://basketball.eurobasket.com/player/Malique-Jacobs/498215",
   "height": "6'3'",
   "college": "College Kent St",
-  "currentTeam": "Vitoria SC",
+  "currentTeam": "Trefl",
   "careerHistory": [
     {
       "year": "18-19",
@@ -59,12 +59,22 @@
       "year": "25-26",
       "team": "Vitoria",
       "league": "POR-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Trefl",
+      "league": "POL-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Strumica",
+      "league": "MKD-1"
     }
   ],
-  "_lastVerified": "2026-08-09T04:55:00.276Z",
+  "_lastVerified": "2026-12-20T10:43:13.497Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-08-09T04:55:00.276Z"
+  "cachedAt": "2026-12-20T10:43:13.497Z"
 }

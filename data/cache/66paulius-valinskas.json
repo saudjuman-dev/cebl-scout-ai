@@ -114,12 +114,22 @@
       "year": "25-26",
       "team": "Juventus",
       "league": "LTU-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Juventus",
+      "league": "BCL-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Juventus",
+      "league": "LTU-1"
     }
   ],
-  "_lastVerified": "2026-08-09T04:51:45.837Z",
+  "_lastVerified": "2026-12-20T11:01:51.247Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-08-09T04:51:45.837Z"
+  "cachedAt": "2026-12-20T11:01:51.247Z"
 }

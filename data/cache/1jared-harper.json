@@ -52,7 +52,7 @@
     },
     {
       "year": "21-22",
-      "team": "Birmingham S.",
+      "team": "Laketown S.",
       "league": "G League"
     },
     {
@@ -109,12 +109,22 @@
       "year": "25-26",
       "team": "H.Jerusalem",
       "league": "ISR-1"
+    },
+    {
+      "year": "26-27",
+      "team": "H.Jerusalem",
+      "league": "ISR-1"
+    },
+    {
+      "year": "26-27",
+      "team": "H.Jerusalem",
+      "league": "Eurocup-1"
     }
   ],
-  "_lastVerified": "2026-08-09T04:46:16.785Z",
+  "_lastVerified": "2026-12-20T10:29:23.468Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-08-09T04:46:16.785Z"
+  "cachedAt": "2026-12-20T10:29:23.468Z"
 }

@@ -63,12 +63,17 @@
       "year": "25-26",
       "team": "Cordoba CB",
       "league": "ESP-3"
+    },
+    {
+      "year": "26-27",
+      "team": "Cordoba CB",
+      "league": "ESP-2"
     }
   ],
-  "_lastVerified": "2026-07-26T10:04:16.193Z",
+  "_lastVerified": "2026-12-20T11:48:31.054Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T10:04:16.193Z"
+  "cachedAt": "2026-12-20T11:48:31.054Z"
 }

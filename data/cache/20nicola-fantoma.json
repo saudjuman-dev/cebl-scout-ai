@@ -1,0 +1,35 @@
+{
+  "fullName": "#20Nicola Fantoma",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Nicola-Fantoma/765888",
+  "height": "6'5'",
+  "college": "University Games European Championships Olympic Games World Cup U17 European Championships U16",
+  "currentTeam": "Vigevano",
+  "careerHistory": [
+    {
+      "year": "24-25",
+      "team": "Vanoli Cremona",
+      "league": "ITA-1"
+    },
+    {
+      "year": "24-25",
+      "team": "Cremona",
+      "league": "ITA-7"
+    },
+    {
+      "year": "25-26",
+      "team": "Elachem VG",
+      "league": "ITA-3"
+    },
+    {
+      "year": "26-27",
+      "team": "Vigevano",
+      "league": "ITA-2"
+    }
+  ],
+  "_lastVerified": "2026-12-20T11:38:00.929Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T11:38:00.929Z"
+}

@@ -1,0 +1,40 @@
+{
+  "fullName": "#4Dylan Andrews",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Dylan-Andrews/505871",
+  "height": "6'3'",
+  "college": "College Boise St",
+  "currentTeam": "Nevezis",
+  "careerHistory": [
+    {
+      "year": "22-23",
+      "team": "UCLA",
+      "league": "NCAA1"
+    },
+    {
+      "year": "23-24",
+      "team": "UCLA",
+      "league": "NCAA1"
+    },
+    {
+      "year": "24-25",
+      "team": "UCLA",
+      "league": "NCAA1"
+    },
+    {
+      "year": "25-26",
+      "team": "Boise St.",
+      "league": "NCAA1"
+    },
+    {
+      "year": "26-27",
+      "team": "Nevezis",
+      "league": "LTU-1"
+    }
+  ],
+  "_lastVerified": "2026-12-20T10:55:38.507Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T10:55:38.507Z"
+}

@@ -1,0 +1,50 @@
+{
+  "fullName": "#24Creighton Morisch",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Creighton-Morisch/628494",
+  "height": "6'10'",
+  "college": "University Games European Championships Olympic Games European Championships U16",
+  "currentTeam": "Tuebingen",
+  "careerHistory": [
+    {
+      "year": "21-22",
+      "team": "Morningside",
+      "league": "NAIA"
+    },
+    {
+      "year": "22-23",
+      "team": "Iowa Lakes",
+      "league": "JUCO"
+    },
+    {
+      "year": "23-24",
+      "team": "Sioux Falls",
+      "league": "NCAA2"
+    },
+    {
+      "year": "24-25",
+      "team": "Sioux Falls",
+      "league": "NCAA2"
+    },
+    {
+      "year": "25-26",
+      "team": "Austin Peay",
+      "league": "NCAA1"
+    },
+    {
+      "year": "25-26",
+      "team": "Austin Peay",
+      "league": "NAIA"
+    },
+    {
+      "year": "26-27",
+      "team": "Tuebingen",
+      "league": "GER-2"
+    }
+  ],
+  "_lastVerified": "2026-12-20T11:18:05.903Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T11:18:05.903Z"
+}

@@ -1,0 +1,29 @@
+{
+  "fullName": "#44Christian Nelson",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Christian-Nelson/521795",
+  "height": "6'7'",
+  "currentTeam": "Denain-Voltaire",
+  "careerHistory": [
+    {
+      "year": "24-25",
+      "team": "Levallois",
+      "league": "FRA-3"
+    },
+    {
+      "year": "25-26",
+      "team": "Denain",
+      "league": "FRA-2"
+    },
+    {
+      "year": "26-27",
+      "team": "Denain-Voltaire",
+      "league": "FRA-2"
+    }
+  ],
+  "_lastVerified": "2026-12-20T11:25:19.899Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T11:25:19.899Z"
+}

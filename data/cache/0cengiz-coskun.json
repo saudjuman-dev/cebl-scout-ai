@@ -1,0 +1,59 @@
+{
+  "fullName": "#0Cengiz Coskun",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Cengiz-Coskun/705952",
+  "height": "6'5'",
+  "currentTeam": "Gaziantep",
+  "careerHistory": [
+    {
+      "year": "23-24",
+      "team": "Bahcesehir",
+      "league": "TUR-4"
+    },
+    {
+      "year": "23-24",
+      "team": "Bahcesehir",
+      "league": "FEL-1"
+    },
+    {
+      "year": "23-24",
+      "team": "Bahcesehir",
+      "league": "TUR-1"
+    },
+    {
+      "year": "24-25",
+      "team": "Bahcesehir",
+      "league": "TUR-4"
+    },
+    {
+      "year": "2025",
+      "team": "Bahcesehir",
+      "league": "Eurocup-1"
+    },
+    {
+      "year": "25-26",
+      "team": "Bahcesehir",
+      "league": "Eurocup-1"
+    },
+    {
+      "year": "25-26",
+      "team": "Hercegovac",
+      "league": "SRB-1"
+    },
+    {
+      "year": "25-26",
+      "team": "Bahcesehir",
+      "league": "TUR-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Gaziantep",
+      "league": "TUR-2"
+    }
+  ],
+  "_lastVerified": "2026-12-20T10:19:13.696Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T10:19:13.696Z"
+}

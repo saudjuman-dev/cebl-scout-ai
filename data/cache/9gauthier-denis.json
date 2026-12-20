@@ -1,8 +1,8 @@
 {
   "fullName": "#9Gauthier Denis",
   "sourceUrl": "https://basketball.eurobasket.com/player/Gauthier-Denis/266900",
-  "height": "6'7'",
-  "currentTeam": "Gravelines",
+  "height": "6'6'",
+  "currentTeam": "Zastal",
   "careerHistory": [
     {
       "year": "12-13",
@@ -83,12 +83,22 @@
       "year": "25-26",
       "team": "Gravelines",
       "league": "FRA-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Zastal",
+      "league": "POL-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Zastal",
+      "league": "FEL-1"
     }
   ],
-  "_lastVerified": "2026-07-26T06:50:08.744Z",
+  "_lastVerified": "2026-12-20T10:47:24.648Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T06:50:08.744Z"
+  "cachedAt": "2026-12-20T10:47:24.648Z"
 }

@@ -3,7 +3,7 @@
   "sourceUrl": "https://basketball.eurobasket.com/player/Mahir-Agva/252425",
   "height": "6'9'",
   "college": "University National Team",
-  "currentTeam": "Merkezefendi",
+  "currentTeam": "Denizli",
   "careerHistory": [
     {
       "year": "12-13",
@@ -114,12 +114,27 @@
       "year": "25-26",
       "team": "Merkezefendi",
       "league": "TUR-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Denizli",
+      "league": "BCL-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Denizli",
+      "league": "FEL-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Denizli",
+      "league": "TUR-1"
     }
   ],
-  "_lastVerified": "2026-08-09T04:43:25.213Z",
+  "_lastVerified": "2026-12-20T10:21:53.359Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-08-09T04:43:25.213Z"
+  "cachedAt": "2026-12-20T10:21:53.359Z"
 }

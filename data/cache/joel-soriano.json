@@ -1,9 +1,9 @@
 {
-  "fullName": "#-Joel Soriano",
-  "sourceUrl": "https://basketball.latinbasket.com/player/Joel-Soriano/475326",
-  "height": "6'11'",
+  "fullName": "Joel Soriano",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Joel-Soriano/475326",
+  "height": "6'10'",
   "college": "College St",
-  "currentTeam": "Aguada",
+  "currentTeam": "Obradoiro",
   "careerHistory": [
     {
       "year": "19-20",
@@ -57,24 +57,29 @@
     },
     {
       "year": "25-26",
-      "team": "Ulm",
-      "league": "GER-1"
+      "team": "Zaragoza",
+      "league": "ESP-1"
     },
     {
       "year": "25-26",
-      "team": "Zaragoza",
-      "league": "ESP-1"
+      "team": "Ulm",
+      "league": "GER-1"
     },
     {
       "year": "2026",
       "team": "Aguada",
       "league": "PUR-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Obradoiro",
+      "league": "ESP-1"
     }
   ],
-  "_lastVerified": "2026-07-26T07:15:05.751Z",
+  "_lastVerified": "2026-12-20T09:43:23.185Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T07:15:05.751Z"
+  "cachedAt": "2026-12-20T09:43:23.185Z"
 }

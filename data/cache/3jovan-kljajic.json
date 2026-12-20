@@ -1,7 +1,7 @@
 {
   "fullName": "#3Jovan Kljajic",
   "sourceUrl": "https://basketball.eurobasket.com/player/Jovan-Kljajic/401960",
-  "height": "6'5'",
+  "height": "6'6'",
   "currentTeam": "Granada",
   "careerHistory": [
     {
@@ -98,12 +98,17 @@
       "year": "25-26",
       "team": "Coviran Granada",
       "league": "ESP-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Granada",
+      "league": "ESP-2"
     }
   ],
-  "_lastVerified": "2026-08-09T05:05:40.823Z",
+  "_lastVerified": "2026-12-20T11:45:24.203Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-08-09T05:05:40.823Z"
+  "cachedAt": "2026-12-20T11:45:24.203Z"
 }

@@ -1,8 +1,9 @@
 {
-  "fullName": "NEMANJA POPOVIC",
-  "sourceUrl": "https://basketball.eurobasket.com/player/Nemanja-Popovic/442645",
+  "fullName": "Nemanja Popovic",
+  "sourceUrl": "https://basketball.usbasket.com/player/Nemanja-Popovic/442645",
   "height": "6'9'",
-  "currentTeam": "King",
+  "college": "University of Memphis",
+  "currentTeam": "Memphis",
   "careerHistory": [
     {
       "year": "17-18",
@@ -93,12 +94,17 @@
       "year": "25-26",
       "team": "King",
       "league": "POL-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Memphis",
+      "league": "NCAA1"
     }
   ],
-  "_lastVerified": "2026-05-31T08:15:07.181Z",
+  "_lastVerified": "2026-12-20T10:46:51.061Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-05-31T08:15:07.181Z"
+  "cachedAt": "2026-12-20T10:46:51.061Z"
 }

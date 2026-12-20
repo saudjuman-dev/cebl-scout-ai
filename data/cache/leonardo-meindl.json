@@ -3,7 +3,7 @@
   "sourceUrl": "https://basketball.eurobasket.com/player/Leonardo-Meindl/155176",
   "height": "6'7'",
   "college": "University National Team",
-  "currentTeam": "Burgos SP",
+  "currentTeam": "Obradoiro",
   "careerHistory": [
     {
       "year": "2011",
@@ -127,14 +127,19 @@
     },
     {
       "year": "25-26",
-      "team": "Burgos SP",
+      "team": "Longevida SP",
+      "league": "ESP-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Obradoiro",
       "league": "ESP-1"
     }
   ],
-  "_lastVerified": "2026-07-26T07:27:11.633Z",
+  "_lastVerified": "2026-12-20T09:43:20.483Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T07:27:11.633Z"
+  "cachedAt": "2026-12-20T09:43:20.483Z"
 }

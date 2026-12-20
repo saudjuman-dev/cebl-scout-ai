@@ -1,8 +1,8 @@
 {
   "fullName": "#12Arturas Vilutis",
   "sourceUrl": "https://basketball.eurobasket.com/player/Arturas-Vilutis/624234",
-  "height": "6'9'",
-  "currentTeam": "Rytas",
+  "height": "6'10'",
+  "currentTeam": "Vytis",
   "careerHistory": [
     {
       "year": "21-22",
@@ -31,19 +31,24 @@
     },
     {
       "year": "25-26",
+      "team": "Rytas",
+      "league": "LTU-1"
+    },
+    {
+      "year": "25-26",
       "team": "Rytas 2",
       "league": "LTU-2"
     },
     {
-      "year": "25-26",
-      "team": "Rytas",
-      "league": "LTU-1"
+      "year": "26-27",
+      "team": "Vytis",
+      "league": "LTU-2"
     }
   ],
-  "_lastVerified": "2026-07-26T08:32:50.101Z",
+  "_lastVerified": "2026-12-20T11:03:47.450Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T08:32:50.101Z"
+  "cachedAt": "2026-12-20T11:03:47.450Z"
 }

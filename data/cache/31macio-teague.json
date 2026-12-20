@@ -2,8 +2,8 @@
   "fullName": "#31Macio Teague",
   "sourceUrl": "https://basketball.eurobasket.com/player/Macio-Teague/402837",
   "height": "6'4'",
-  "college": "University Games European Championships Olympic Games World Cup U17 European Championships U16",
-  "currentTeam": "Torino",
+  "college": "College Baylor",
+  "currentTeam": "Alicante",
   "careerHistory": [
     {
       "year": "16-17",
@@ -77,14 +77,19 @@
     },
     {
       "year": "25-26",
-      "team": "Torino",
+      "team": "Reale Mutua TO",
       "league": "ITA-2"
+    },
+    {
+      "year": "26-27",
+      "team": "Alicante",
+      "league": "ESP-2"
     }
   ],
-  "_lastVerified": "2026-07-26T09:24:59.586Z",
+  "_lastVerified": "2026-12-20T11:42:33.455Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T09:24:59.586Z"
+  "cachedAt": "2026-12-20T11:42:33.455Z"
 }

@@ -1,7 +1,7 @@
 {
   "fullName": "#32Charles Thompson",
   "sourceUrl": "https://basketball.eurobasket.com/player/Charles-Thompson/501511",
-  "height": "6'7'",
+  "height": "6'8'",
   "college": "University Games European Championships Olympic Games European Championships U16",
   "currentTeam": "Wuerzburg",
   "careerHistory": [
@@ -32,12 +32,12 @@
     },
     {
       "year": "24-25",
-      "team": "Leicester",
+      "team": "Leicester R.",
       "league": "ENG-1"
     },
     {
       "year": "24-25",
-      "team": "Leicester",
+      "team": "Leicester R.",
       "league": "ENG-20"
     },
     {
@@ -48,18 +48,38 @@
     {
       "year": "25-26",
       "team": "Wuerzburg",
-      "league": "GER-20"
+      "league": "GER-1"
     },
     {
       "year": "25-26",
       "team": "Wuerzburg",
+      "league": "GER-20"
+    },
+    {
+      "year": "26-27",
+      "team": "Wuerzburg",
+      "league": "BCL-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Wuerzburg",
       "league": "GER-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Wuerzburg",
+      "league": "GER-20"
+    },
+    {
+      "year": "26-27",
+      "team": "Wuerzburg",
+      "league": "FEL-1"
     }
   ],
-  "_lastVerified": "2026-07-26T09:02:05.326Z",
+  "_lastVerified": "2026-12-20T09:18:29.555Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T09:02:05.326Z"
+  "cachedAt": "2026-12-20T09:18:29.555Z"
 }

@@ -2,8 +2,8 @@
   "fullName": "#2Ben Shungu",
   "sourceUrl": "https://basketball.eurobasket.com/player/Ben-Shungu/402736",
   "height": "6'2'",
-  "college": "College Vermont",
-  "currentTeam": "Krosno",
+  "college": "University Games European Championships World Cup U19 European Championships U16",
+  "currentTeam": "Rigas Z.",
   "careerHistory": [
     {
       "year": "17-18",
@@ -97,19 +97,29 @@
     },
     {
       "year": "25-26",
-      "team": "Krosno",
+      "team": "Miasto Szkla",
       "league": "POL-1"
     },
     {
       "year": "25-26",
       "team": "Legia",
       "league": "POL-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Rigas Z.",
+      "league": "Eurocup-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Rigas Z.",
+      "league": "LAES-1"
     }
   ],
-  "_lastVerified": "2026-07-26T08:23:21.219Z",
+  "_lastVerified": "2026-12-20T10:50:21.971Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T08:23:21.219Z"
+  "cachedAt": "2026-12-20T10:50:21.971Z"
 }

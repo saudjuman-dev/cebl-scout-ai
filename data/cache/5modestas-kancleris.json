@@ -1,0 +1,90 @@
+{
+  "fullName": "#5Modestas Kancleris",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Modestas-Kancleris/428835",
+  "height": "6'9'",
+  "college": "College UIC",
+  "currentTeam": "Nevezis",
+  "careerHistory": [
+    {
+      "year": "17-18",
+      "team": "Zalgiris",
+      "league": "ANGT-1"
+    },
+    {
+      "year": "17-18",
+      "team": "Zalgiris II",
+      "league": "LTU-2"
+    },
+    {
+      "year": "18-19",
+      "team": "Zalgiris II",
+      "league": "LTU-2"
+    },
+    {
+      "year": "18-19",
+      "team": "Zalgiris",
+      "league": "EYBL U20-1"
+    },
+    {
+      "year": "18-19",
+      "team": "Zalgiris III",
+      "league": "ANGT-1"
+    },
+    {
+      "year": "19-20",
+      "team": "Zalgiris II",
+      "league": "LTU-2"
+    },
+    {
+      "year": "21-22",
+      "team": "Creighton",
+      "league": "NCAA2"
+    },
+    {
+      "year": "21-22",
+      "team": "Creighton",
+      "league": "NCAA1"
+    },
+    {
+      "year": "22-23",
+      "team": "CSUB",
+      "league": "NAIA"
+    },
+    {
+      "year": "22-23",
+      "team": "CSUB",
+      "league": "NCAA1"
+    },
+    {
+      "year": "23-24",
+      "team": "CSUB",
+      "league": "NCAA1"
+    },
+    {
+      "year": "23-24",
+      "team": "CSUB",
+      "league": "NAIA"
+    },
+    {
+      "year": "24-25",
+      "team": "UIC",
+      "league": "NCAA1"
+    },
+    {
+      "year": "25-26",
+      "team": "Elachem VG",
+      "league": "ITA-3"
+    },
+    {
+      "year": "26-27",
+      "team": "Nevezis",
+      "league": "LTU-1"
+    }
+  ],
+  "_lastVerified": "2026-12-20T10:55:43.660Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T10:55:43.660Z"
+}

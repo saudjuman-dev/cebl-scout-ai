@@ -1,0 +1,55 @@
+{
+  "fullName": "#52Carter Gilmore",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Carter-Gilmore/444566",
+  "height": "6'7'",
+  "college": "College Wisconsin",
+  "currentTeam": "Trefl",
+  "careerHistory": [
+    {
+      "year": "20-21",
+      "team": "Wisconsin",
+      "league": "NCAA1"
+    },
+    {
+      "year": "21-22",
+      "team": "Wisconsin",
+      "league": "NCAA1"
+    },
+    {
+      "year": "22-23",
+      "team": "Wisconsin",
+      "league": "NCAA1"
+    },
+    {
+      "year": "23-24",
+      "team": "Wisconsin",
+      "league": "NCAA1"
+    },
+    {
+      "year": "24-25",
+      "team": "Wisconsin",
+      "league": "NCAA1"
+    },
+    {
+      "year": "25-26",
+      "team": "Den Helder",
+      "league": "NED-1"
+    },
+    {
+      "year": "25-26",
+      "team": "Den Helder",
+      "league": "BNXT-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Trefl",
+      "league": "POL-1"
+    }
+  ],
+  "_lastVerified": "2026-12-20T10:43:03.206Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T10:43:03.206Z"
+}

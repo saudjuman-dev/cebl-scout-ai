@@ -111,19 +111,24 @@
     },
     {
       "year": "25-26",
+      "team": "Palencia",
+      "league": "ESP-2"
+    },
+    {
+      "year": "25-26",
       "team": "Naft Abadan",
       "league": "IRI-1"
     },
     {
-      "year": "25-26",
+      "year": "26-27",
       "team": "Palencia",
       "league": "ESP-2"
     }
   ],
-  "_lastVerified": "2026-07-26T09:44:38.888Z",
+  "_lastVerified": "2026-12-20T11:41:38.182Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T09:44:38.888Z"
+  "cachedAt": "2026-12-20T11:41:38.182Z"
 }

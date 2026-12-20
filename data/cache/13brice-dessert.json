@@ -2,7 +2,7 @@
   "fullName": "#13Brice Dessert",
   "sourceUrl": "https://basketball.eurobasket.com/player/Brice-Dessert/505366",
   "height": "7'0'",
-  "currentTeam": "Anadolu Efes",
+  "currentTeam": "LSU",
   "careerHistory": [
     {
       "year": "19-20",
@@ -11,7 +11,7 @@
     },
     {
       "year": "19-20",
-      "team": "CFBB Paris",
+      "team": "CFBB Paris U18",
       "league": "ANGT-1"
     },
     {
@@ -48,12 +48,17 @@
       "year": "25-26",
       "team": "Anadolu Efes",
       "league": "TUR-1"
+    },
+    {
+      "year": "26-27",
+      "team": "LSU",
+      "league": "NCAA1"
     }
   ],
-  "_lastVerified": "2026-07-26T08:00:27.257Z",
+  "_lastVerified": "2026-12-20T10:14:35.724Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T08:00:27.257Z"
+  "cachedAt": "2026-12-20T10:14:35.724Z"
 }

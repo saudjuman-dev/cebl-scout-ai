@@ -1,0 +1,65 @@
+{
+  "fullName": "#4Teo Milicic",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Teo-Milicic/710719",
+  "height": "6'5'",
+  "college": "University Games European Championships Olympic Games European Championships U16",
+  "currentTeam": "Ulm",
+  "careerHistory": [
+    {
+      "year": "24-25",
+      "team": "01 Ulm",
+      "league": "GER-4"
+    },
+    {
+      "year": "24-25",
+      "team": "OrangeAcademy",
+      "league": "GER-8"
+    },
+    {
+      "year": "24-25",
+      "team": "ratiopharm Ulm U18 t",
+      "league": "ANGT-1"
+    },
+    {
+      "year": "25-26",
+      "team": "Ulm",
+      "league": "Eurocup-1"
+    },
+    {
+      "year": "25-26",
+      "team": "Ulm",
+      "league": "GER-1"
+    },
+    {
+      "year": "25-26",
+      "team": "OrangeAcad.",
+      "league": "GER-3"
+    },
+    {
+      "year": "25-26",
+      "team": "Ulm",
+      "league": "GER-8"
+    },
+    {
+      "year": "25-26",
+      "team": "ratiopharm Ulm U18 t",
+      "league": "ANGT-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Ulm",
+      "league": "GER-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Ulm",
+      "league": "Eurocup-1"
+    }
+  ],
+  "_lastVerified": "2026-12-20T11:22:38.427Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T11:22:38.427Z"
+}

@@ -3,7 +3,7 @@
   "sourceUrl": "https://basketball.eurobasket.com/player/Paul-Viefhues/622154",
   "height": "6'5'",
   "college": "University Games European Championships Olympic Games European Championships U16",
-  "currentTeam": "Muenster",
+  "currentTeam": "Kirchheim",
   "careerHistory": [
     {
       "year": "21-22",
@@ -54,12 +54,17 @@
       "year": "25-26",
       "team": "Muenster",
       "league": "GER-2"
+    },
+    {
+      "year": "26-27",
+      "team": "Kirchheim",
+      "league": "GER-2"
     }
   ],
-  "_lastVerified": "2026-07-26T09:01:05.407Z",
+  "_lastVerified": "2026-12-20T11:14:36.902Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T09:01:05.407Z"
+  "cachedAt": "2026-12-20T11:14:36.902Z"
 }

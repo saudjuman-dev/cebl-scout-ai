@@ -2,7 +2,7 @@
   "fullName": "#1Keye Van Der Vuurst",
   "sourceUrl": "https://basketball.eurobasket.com/player/Keye-Van-Der-Vuurst/401831",
   "height": "6'3'",
-  "currentTeam": "Buyukcekmece",
+  "currentTeam": "Erokspor",
   "careerHistory": [
     {
       "year": "17-18",
@@ -93,12 +93,22 @@
       "year": "25-26",
       "team": "Buyukcekmece",
       "league": "TUR-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Erokspor",
+      "league": "TUR-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Erokspor",
+      "league": "FEL-1"
     }
   ],
-  "_lastVerified": "2026-07-26T07:59:49.825Z",
+  "_lastVerified": "2026-12-20T10:23:19.013Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T07:59:49.825Z"
+  "cachedAt": "2026-12-20T10:23:19.013Z"
 }

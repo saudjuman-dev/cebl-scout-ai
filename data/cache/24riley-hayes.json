@@ -3,7 +3,7 @@
   "sourceUrl": "https://basketball.eurobasket.com/player/Riley-Hayes/417016",
   "height": "6'8'",
   "college": "College Catholic",
-  "currentTeam": "Ponferrada",
+  "currentTeam": "Toledo",
   "careerHistory": [
     {
       "year": "16-17",
@@ -69,12 +69,17 @@
       "year": "25-26",
       "team": "Ponferrada",
       "league": "ESP-3"
+    },
+    {
+      "year": "26-27",
+      "team": "Toledo",
+      "league": "ESP-3"
     }
   ],
-  "_lastVerified": "2026-07-26T09:50:36.673Z",
+  "_lastVerified": "2026-12-20T11:52:27.663Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T09:50:36.673Z"
+  "cachedAt": "2026-12-20T11:52:27.663Z"
 }

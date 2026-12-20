@@ -3,7 +3,7 @@
   "sourceUrl": "https://basketball.eurobasket.com/player/Robby-Robinson-III/515424",
   "height": "6'8'",
   "college": "College CSUSB",
-  "currentTeam": "Sporting",
+  "currentTeam": "Steaua",
   "careerHistory": [
     {
       "year": "18-19",
@@ -22,12 +22,12 @@
     },
     {
       "year": "21-22",
-      "team": "New Orleans",
+      "team": "UNO",
       "league": "NCAA2"
     },
     {
       "year": "21-22",
-      "team": "New Orleans",
+      "team": "UNO",
       "league": "NCAA1"
     },
     {
@@ -57,19 +57,29 @@
     },
     {
       "year": "25-26",
-      "team": "Sporting",
+      "team": "Sporting CP",
       "league": "FEL-1"
     },
     {
       "year": "25-26",
-      "team": "Sporting",
+      "team": "Sporting CP",
       "league": "POR-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Steaua",
+      "league": "ROM-20"
+    },
+    {
+      "year": "26-27",
+      "team": "Steaua",
+      "league": "ROM-1"
     }
   ],
-  "_lastVerified": "2026-07-26T08:39:29.215Z",
+  "_lastVerified": "2026-12-20T11:12:54.765Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T08:39:29.215Z"
+  "cachedAt": "2026-12-20T11:12:54.765Z"
 }

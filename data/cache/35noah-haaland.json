@@ -1,0 +1,40 @@
+{
+  "fullName": "#35Noah Haaland",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Noah-Haaland/650077",
+  "height": "6'9'",
+  "college": "College Gonzaga",
+  "currentTeam": "Menorca",
+  "careerHistory": [
+    {
+      "year": "21-22",
+      "team": "Allan Hancock",
+      "league": "JUCO"
+    },
+    {
+      "year": "23-24",
+      "team": "Allan Hancock",
+      "league": "JUCO"
+    },
+    {
+      "year": "24-25",
+      "team": "Gonzaga",
+      "league": "NCAA1"
+    },
+    {
+      "year": "25-26",
+      "team": "Gonzaga",
+      "league": "NCAA1"
+    },
+    {
+      "year": "26-27",
+      "team": "Menorca",
+      "league": "ESP-2"
+    }
+  ],
+  "_lastVerified": "2026-12-20T11:47:33.937Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T11:47:33.937Z"
+}

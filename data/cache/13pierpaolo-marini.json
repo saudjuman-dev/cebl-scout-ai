@@ -74,12 +74,17 @@
       "year": "25-26",
       "team": "Rivierabanca RIM",
       "league": "ITA-2"
+    },
+    {
+      "year": "26-27",
+      "team": "Rimini",
+      "league": "ITA-2"
     }
   ],
-  "_lastVerified": "2026-08-09T05:01:22.245Z",
+  "_lastVerified": "2026-12-20T11:33:34.077Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-08-09T05:01:22.245Z"
+  "cachedAt": "2026-12-20T11:33:34.077Z"
 }

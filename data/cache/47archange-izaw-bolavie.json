@@ -2,7 +2,7 @@
   "fullName": "#47Archange Izaw-Bolavie",
   "sourceUrl": "https://basketball.eurobasket.com/player/Archange-Izaw-Bolavie/528935",
   "height": "6'11'",
-  "currentTeam": "Manresa",
+  "currentTeam": "Caja 87",
   "careerHistory": [
     {
       "year": "19-20",
@@ -56,7 +56,12 @@
     },
     {
       "year": "25-26",
-      "team": "Palma BM",
+      "team": "Manresa",
+      "league": "Eurocup-1"
+    },
+    {
+      "year": "25-26",
+      "team": "Palmer BM",
       "league": "ESP-2"
     },
     {
@@ -65,15 +70,15 @@
       "league": "ESP-1"
     },
     {
-      "year": "25-26",
-      "team": "Manresa",
-      "league": "Eurocup-1"
+      "year": "26-27",
+      "team": "Caja 87",
+      "league": "ESP-2"
     }
   ],
-  "_lastVerified": "2026-07-26T07:24:49.800Z",
+  "_lastVerified": "2026-12-20T11:46:26.189Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T07:24:49.800Z"
+  "cachedAt": "2026-12-20T11:46:26.189Z"
 }

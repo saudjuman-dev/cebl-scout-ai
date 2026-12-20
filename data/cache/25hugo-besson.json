@@ -2,7 +2,7 @@
   "fullName": "#25Hugo Besson",
   "sourceUrl": "https://basketball.eurobasket.com/player/Hugo-Besson/441430",
   "height": "6'3'",
-  "currentTeam": "Tofas",
+  "currentTeam": "ASVEL",
   "careerHistory": [
     {
       "year": "17-18",
@@ -88,12 +88,22 @@
       "year": "25-26",
       "team": "Tofas",
       "league": "TUR-1"
+    },
+    {
+      "year": "26-27",
+      "team": "ASVEL",
+      "league": "FRA-1"
+    },
+    {
+      "year": "26-27",
+      "team": "ASVEL",
+      "league": "EUROL-1"
     }
   ],
-  "_lastVerified": "2026-07-26T08:04:00.936Z",
+  "_lastVerified": "2026-12-20T10:20:03.248Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T08:04:00.936Z"
+  "cachedAt": "2026-12-20T10:20:03.248Z"
 }

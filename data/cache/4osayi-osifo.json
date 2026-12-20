@@ -1,0 +1,100 @@
+{
+  "fullName": "#4Osayi Osifo",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Osayi-Osifo/502604",
+  "height": "6'8'",
+  "college": "College Jacksonville",
+  "currentTeam": "Arriva P.Cukier",
+  "careerHistory": [
+    {
+      "year": "18-19",
+      "team": "E.Florida St.",
+      "league": "JUCO"
+    },
+    {
+      "year": "19-20",
+      "team": "E.Florida St.",
+      "league": "JUCO"
+    },
+    {
+      "year": "20-21",
+      "team": "Florida",
+      "league": "NCAA1"
+    },
+    {
+      "year": "21-22",
+      "team": "Jacksonville",
+      "league": "NCAA1"
+    },
+    {
+      "year": "22-23",
+      "team": "Jacksonville",
+      "league": "NCAA1"
+    },
+    {
+      "year": "2023",
+      "team": "Z*JUCOproducts",
+      "league": "TBT"
+    },
+    {
+      "year": "2024",
+      "team": "Jacksonville",
+      "league": "TBL"
+    },
+    {
+      "year": "2024",
+      "team": "All Good Dawgs",
+      "league": "TBT"
+    },
+    {
+      "year": "24-25",
+      "team": "Austin Spurs",
+      "league": "G League"
+    },
+    {
+      "year": "2025",
+      "team": "Calgary",
+      "league": "CEBL"
+    },
+    {
+      "year": "2025",
+      "team": "San Antonio S.",
+      "league": "NBA"
+    },
+    {
+      "year": "25-26",
+      "team": "Austin Spurs",
+      "league": "G League"
+    },
+    {
+      "year": "2026",
+      "team": "Al Ahly C.",
+      "league": "theBAL-1"
+    },
+    {
+      "year": "2026",
+      "team": "Denver N.",
+      "league": "NBA"
+    },
+    {
+      "year": "26-27",
+      "team": "Cedevita Ol.",
+      "league": "Eurocup-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Arriva P.Cukier",
+      "league": "POL-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Cedevita Ol.",
+      "league": "ADR-1"
+    }
+  ],
+  "_lastVerified": "2026-12-20T10:41:21.647Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T10:41:21.647Z"
+}

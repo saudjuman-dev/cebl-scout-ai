@@ -3,7 +3,7 @@
   "sourceUrl": "https://basketball.eurobasket.com/player/Idan-Zalmanson/227999",
   "height": "6'9'",
   "college": "University Games European Championships World Championships U21 European Championships U18 European Championships U16 Youth Olympic Games",
-  "currentTeam": "H.Holon",
+  "currentTeam": "M.Rishon",
   "careerHistory": [
     {
       "year": "11-12",
@@ -137,19 +137,24 @@
     },
     {
       "year": "25-26",
-      "team": "H.Holon",
+      "team": "Hapoel Holon",
       "league": "BCL-1"
     },
     {
       "year": "25-26",
-      "team": "H.Holon",
+      "team": "Hapoel Holon",
+      "league": "ISR-1"
+    },
+    {
+      "year": "26-27",
+      "team": "M.Rishon",
       "league": "ISR-1"
     }
   ],
-  "_lastVerified": "2026-07-26T08:10:56.760Z",
+  "_lastVerified": "2026-12-20T10:30:20.990Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T08:10:56.760Z"
+  "cachedAt": "2026-12-20T10:30:20.990Z"
 }

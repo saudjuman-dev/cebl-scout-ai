@@ -2,7 +2,7 @@
   "fullName": "#25Francisco Hernandez",
   "sourceUrl": "https://basketball.eurobasket.com/player/Francisco-Hernandez/514860",
   "height": "6'1'",
-  "currentTeam": "Archena",
+  "currentTeam": "Molina",
   "careerHistory": [
     {
       "year": "21-22",
@@ -28,12 +28,22 @@
       "year": "24-25",
       "team": "Molina",
       "league": "ESP-4"
+    },
+    {
+      "year": "25-26",
+      "team": "Molina",
+      "league": "ESP-3"
+    },
+    {
+      "year": "26-27",
+      "team": "Molina",
+      "league": "ESP-3"
     }
   ],
-  "_lastVerified": "2026-07-26T10:01:35.748Z",
+  "_lastVerified": "2026-12-20T12:03:02.535Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T10:01:35.748Z"
+  "cachedAt": "2026-12-20T12:03:02.535Z"
 }

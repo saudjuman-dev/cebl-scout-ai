@@ -1,9 +1,9 @@
 {
   "fullName": "#5Stefano Trucchetti",
   "sourceUrl": "https://basketball.eurobasket.com/player/Stefano-Trucchetti/649640",
-  "height": "5'9'",
+  "height": "5'11'",
   "college": "University Games European Championships Olympic Games World Cup U17 European Championships U16",
-  "currentTeam": "Italy",
+  "currentTeam": "Pesaro",
   "careerHistory": [
     {
       "year": "21-22",
@@ -32,14 +32,19 @@
     },
     {
       "year": "25-26",
+      "team": "Carpegna Prosc.",
+      "league": "ITA-2"
+    },
+    {
+      "year": "26-27",
       "team": "Pesaro",
       "league": "ITA-2"
     }
   ],
-  "_lastVerified": "2026-07-26T09:17:14.248Z",
+  "_lastVerified": "2026-12-20T11:38:39.542Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T09:17:14.248Z"
+  "cachedAt": "2026-12-20T11:38:39.542Z"
 }

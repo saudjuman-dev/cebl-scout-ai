@@ -3,7 +3,7 @@
   "sourceUrl": "https://basketball.eurobasket.com/player/Tavin-Pierre-Philippe/534938",
   "height": "6'3'",
   "college": "College Adelphi",
-  "currentTeam": "Gijon Circulo",
+  "currentTeam": "Castello",
   "careerHistory": [
     {
       "year": "19-20",
@@ -39,12 +39,17 @@
       "year": "25-26",
       "team": "Gijon Circulo",
       "league": "ESP-3"
+    },
+    {
+      "year": "26-27",
+      "team": "Castello",
+      "league": "ESP-3"
     }
   ],
-  "_lastVerified": "2026-07-26T10:08:41.781Z",
+  "_lastVerified": "2026-12-20T12:01:52.071Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T10:08:41.781Z"
+  "cachedAt": "2026-12-20T12:01:52.071Z"
 }

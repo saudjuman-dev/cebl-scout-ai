@@ -1,7 +1,7 @@
 {
   "fullName": "#15Jesus Bartolome",
   "sourceUrl": "https://basketball.eurobasket.com/player/Jesus-Bartolome/667138",
-  "height": "6'5'",
+  "height": "6'6'",
   "currentTeam": "SBA",
   "careerHistory": [
     {
@@ -38,12 +38,17 @@
       "year": "25-26",
       "team": "SBA",
       "league": "ESP-3"
+    },
+    {
+      "year": "26-27",
+      "team": "SBA",
+      "league": "ESP-3"
     }
   ],
-  "_lastVerified": "2026-08-09T05:08:41.705Z",
+  "_lastVerified": "2026-12-20T11:54:48.404Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-08-09T05:08:41.705Z"
+  "cachedAt": "2026-12-20T11:54:48.404Z"
 }

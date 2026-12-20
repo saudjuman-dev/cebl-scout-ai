@@ -1,9 +1,9 @@
 {
   "fullName": "#24Nojus Kuliesa",
   "sourceUrl": "https://basketball.eurobasket.com/player/Nojus-Kuliesa/617730",
-  "height": "6'1'",
+  "height": "6'3'",
   "college": "University National Team",
-  "currentTeam": "Lietkabelis",
+  "currentTeam": "Jonava",
   "careerHistory": [
     {
       "year": "22-23",
@@ -43,18 +43,28 @@
     {
       "year": "25-26",
       "team": "Lietkabelis",
-      "league": "LTU-1"
+      "league": "Eurocup-1"
     },
     {
       "year": "25-26",
       "team": "Lietkabelis",
-      "league": "Eurocup-1"
+      "league": "LTU-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Jonava",
+      "league": "ENBL-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Jonava",
+      "league": "LTU-1"
     }
   ],
-  "_lastVerified": "2026-07-26T08:28:20.029Z",
+  "_lastVerified": "2026-12-20T11:04:03.303Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T08:28:20.029Z"
+  "cachedAt": "2026-12-20T11:04:03.303Z"
 }

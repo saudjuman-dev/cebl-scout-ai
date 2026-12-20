@@ -2,8 +2,8 @@
   "fullName": "Elijah Childs",
   "sourceUrl": "https://basketball.eurobasket.com/player/Elijah-Childs/421340",
   "height": "6'8'",
-  "college": "College Bradley",
-  "currentTeam": "H.Gilboa Galil",
+  "college": "University Games European Championships World Championships U21 European Championships U18 European Championships U16 Youth Olympic Games Elijah ChildsBasketball Player ProfileHeight203cm",
+  "currentTeam": "Mykonos",
   "careerHistory": [
     {
       "year": "17-18",
@@ -77,14 +77,24 @@
     },
     {
       "year": "25-26",
-      "team": "H.Gilboa Galil",
+      "team": "H.HaEmek",
       "league": "ISR-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Mykonos",
+      "league": "FEL-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Mykonos",
+      "league": "GRE-1"
     }
   ],
-  "_lastVerified": "2026-07-26T07:38:29.245Z",
+  "_lastVerified": "2026-12-20T10:01:32.112Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T07:38:29.245Z"
+  "cachedAt": "2026-12-20T10:01:32.112Z"
 }

@@ -2,7 +2,7 @@
   "fullName": "#88Filip Barna",
   "sourceUrl": "https://basketball.eurobasket.com/player/Filip-Barna/450394",
   "height": "6'7'",
-  "currentTeam": "FMP BG",
+  "currentTeam": "Korfez",
   "careerHistory": [
     {
       "year": "17-18",
@@ -73,12 +73,27 @@
       "year": "25-26",
       "team": "FMP BG",
       "league": "ADR-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Korfez",
+      "league": "BCL-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Korfez",
+      "league": "FEL-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Korfez",
+      "league": "TUR-1"
     }
   ],
-  "_lastVerified": "2026-08-09T04:43:44.373Z",
+  "_lastVerified": "2026-12-20T10:24:39.994Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-08-09T04:43:44.373Z"
+  "cachedAt": "2026-12-20T10:24:39.994Z"
 }

@@ -138,12 +138,17 @@
       "year": "25-26",
       "team": "Gornik",
       "league": "POL-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Gornik",
+      "league": "POL-1"
     }
   ],
-  "_lastVerified": "2026-08-09T04:48:45.248Z",
+  "_lastVerified": "2026-12-20T10:38:59.059Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-08-09T04:48:45.248Z"
+  "cachedAt": "2026-12-20T10:38:59.059Z"
 }

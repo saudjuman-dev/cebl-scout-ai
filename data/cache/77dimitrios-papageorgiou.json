@@ -1,8 +1,8 @@
 {
   "fullName": "#77Dimitrios Papageorgiou",
   "sourceUrl": "https://basketball.eurobasket.com/player/Dimitrios-Papageorgiou/734261",
-  "height": "6'3'",
-  "currentTeam": "Peristeri",
+  "height": "6'2'",
+  "currentTeam": "Papagou",
   "careerHistory": [
     {
       "year": "23-24",
@@ -28,12 +28,17 @@
       "year": "25-26",
       "team": "Peristeri",
       "league": "GRE-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Papagou",
+      "league": "GRE-2"
     }
   ],
-  "_lastVerified": "2026-07-26T07:49:56.417Z",
+  "_lastVerified": "2026-12-20T10:05:58.961Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T07:49:56.417Z"
+  "cachedAt": "2026-12-20T10:05:58.961Z"
 }

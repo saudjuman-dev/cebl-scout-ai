@@ -3,7 +3,7 @@
   "sourceUrl": "https://basketball.eurobasket.com/player/Andrew-Andrews/233108",
   "height": "6'2'",
   "college": "University Games European Championships Olympic Games World Cup U17 European Championships U16 Andrew AndrewsBasketball Player ProfileHeight188cm",
-  "currentTeam": "Zhejiang GB.",
+  "currentTeam": "Verona",
   "careerHistory": [
     {
       "year": "12-13",
@@ -119,12 +119,17 @@
       "year": "25-26",
       "team": "Zhejiang",
       "league": "CHN-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Verona",
+      "league": "ITA-1"
     }
   ],
-  "_lastVerified": "2026-08-02T06:21:07.807Z",
+  "_lastVerified": "2026-12-20T09:33:04.780Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-08-02T06:21:07.807Z"
+  "cachedAt": "2026-12-20T09:33:04.780Z"
 }

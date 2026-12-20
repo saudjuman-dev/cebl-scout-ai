@@ -178,12 +178,17 @@
       "year": "25-26",
       "team": "Roanne",
       "league": "FRA-2"
+    },
+    {
+      "year": "26-27",
+      "team": "Roanne",
+      "league": "FRA-1"
     }
   ],
-  "_lastVerified": "2026-08-09T04:34:03.467Z",
+  "_lastVerified": "2026-12-20T09:23:55.327Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-08-09T04:34:03.467Z"
+  "cachedAt": "2026-12-20T09:23:55.327Z"
 }

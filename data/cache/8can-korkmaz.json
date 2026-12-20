@@ -148,12 +148,22 @@
       "year": "25-26",
       "team": "Galatasaray",
       "league": "TUR-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Galatasaray",
+      "league": "BCL-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Galatasaray",
+      "league": "TUR-1"
     }
   ],
-  "_lastVerified": "2026-08-09T04:43:11.400Z",
+  "_lastVerified": "2026-12-20T10:26:23.780Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-08-09T04:43:11.400Z"
+  "cachedAt": "2026-12-20T10:26:23.780Z"
 }

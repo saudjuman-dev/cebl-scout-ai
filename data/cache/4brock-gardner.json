@@ -3,7 +3,7 @@
   "sourceUrl": "https://basketball.eurobasket.com/player/Brock-Gardner/402642",
   "height": "6'7'",
   "college": "University Games European Championships Olympic Games European Championships U16",
-  "currentTeam": "Crailsheim",
+  "currentTeam": "Wolmirstedt",
   "careerHistory": [
     {
       "year": "16-17",
@@ -78,18 +78,23 @@
     {
       "year": "25-26",
       "team": "Crailsheim",
-      "league": "GER-20"
+      "league": "GER-2"
     },
     {
       "year": "25-26",
       "team": "Crailsheim",
+      "league": "GER-20"
+    },
+    {
+      "year": "26-27",
+      "team": "Wolmirstedt",
       "league": "GER-2"
     }
   ],
-  "_lastVerified": "2026-07-26T08:49:24.766Z",
+  "_lastVerified": "2026-12-20T11:15:15.878Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T08:49:24.766Z"
+  "cachedAt": "2026-12-20T11:15:15.878Z"
 }

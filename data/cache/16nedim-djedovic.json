@@ -31,7 +31,7 @@
     },
     {
       "year": "17-18",
-      "team": "Barca 2",
+      "team": "Barcelona 2",
       "league": "ESP-2"
     },
     {
@@ -78,12 +78,17 @@
       "year": "25-26",
       "team": "Caja 87",
       "league": "ESP-3"
+    },
+    {
+      "year": "26-27",
+      "team": "Caja 87",
+      "league": "ESP-2"
     }
   ],
-  "_lastVerified": "2026-08-09T05:04:43.921Z",
+  "_lastVerified": "2026-12-20T11:46:21.109Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-08-09T05:04:43.921Z"
+  "cachedAt": "2026-12-20T11:46:21.109Z"
 }

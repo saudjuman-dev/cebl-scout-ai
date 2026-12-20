@@ -1,0 +1,115 @@
+{
+  "fullName": "#22Elijah Lufile",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Elijah-Lufile/504295",
+  "height": "6'7'",
+  "college": "College ORU",
+  "currentTeam": "Evreux",
+  "careerHistory": [
+    {
+      "year": "18-19",
+      "team": "Midland CC",
+      "league": "JUCO"
+    },
+    {
+      "year": "19-20",
+      "team": "ORU",
+      "league": "NCAA1"
+    },
+    {
+      "year": "21-22",
+      "team": "ORU",
+      "league": "NCAA2"
+    },
+    {
+      "year": "21-22",
+      "team": "ORU",
+      "league": "NAIA"
+    },
+    {
+      "year": "21-22",
+      "team": "ORU",
+      "league": "NCAA1"
+    },
+    {
+      "year": "22-23",
+      "team": "Brampton",
+      "league": "LAM-1"
+    },
+    {
+      "year": "22-23",
+      "team": "SLC Stars",
+      "league": "G League"
+    },
+    {
+      "year": "22-23",
+      "team": "Z*London L.",
+      "league": "NBLC"
+    },
+    {
+      "year": "2023",
+      "team": "Calgary",
+      "league": "CEBL"
+    },
+    {
+      "year": "2023",
+      "team": "Scarborough",
+      "league": "CEBL"
+    },
+    {
+      "year": "23-24",
+      "team": "Kataja",
+      "league": "FEL-1"
+    },
+    {
+      "year": "23-24",
+      "team": "Kataja",
+      "league": "FIN-1"
+    },
+    {
+      "year": "2024",
+      "team": "Niagara",
+      "league": "CEBL"
+    },
+    {
+      "year": "24-25",
+      "team": "Balikesir BBS",
+      "league": "TUR-2"
+    },
+    {
+      "year": "24-25",
+      "team": "Denain",
+      "league": "FRA-2"
+    },
+    {
+      "year": "2025",
+      "team": "Niagara",
+      "league": "CEBL"
+    },
+    {
+      "year": "25-26",
+      "team": "Ermis S.",
+      "league": "GRE-2"
+    },
+    {
+      "year": "25-26",
+      "team": "NSA",
+      "league": "LEB-1"
+    },
+    {
+      "year": "2026",
+      "team": "Niagara",
+      "league": "CEBL"
+    },
+    {
+      "year": "26-27",
+      "team": "Evreux",
+      "league": "FRA-2"
+    }
+  ],
+  "_lastVerified": "2026-12-20T11:27:58.718Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T11:27:58.718Z"
+}

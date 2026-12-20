@@ -99,12 +99,22 @@
       "year": "25-26",
       "team": "Rio Breogan",
       "league": "ESP-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Rio Breogan",
+      "league": "BCL-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Rio Breogan",
+      "league": "ESP-1"
     }
   ],
-  "_lastVerified": "2026-08-09T04:39:06.396Z",
+  "_lastVerified": "2026-12-20T09:42:22.197Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-08-09T04:39:06.396Z"
+  "cachedAt": "2026-12-20T09:42:22.197Z"
 }

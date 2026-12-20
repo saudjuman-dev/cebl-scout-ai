@@ -3,7 +3,7 @@
   "sourceUrl": "https://basketball.eurobasket.com/player/Marcin-Woroniecki/401995",
   "height": "6'3'",
   "college": "University National Team",
-  "currentTeam": "Zastal",
+  "currentTeam": "MKS DG",
   "careerHistory": [
     {
       "year": "16-17",
@@ -77,14 +77,19 @@
     },
     {
       "year": "25-26",
-      "team": "Orlen Zastal",
+      "team": "Enea Zastal",
+      "league": "POL-1"
+    },
+    {
+      "year": "26-27",
+      "team": "MKS DG",
       "league": "POL-1"
     }
   ],
-  "_lastVerified": "2026-07-26T08:20:44.083Z",
+  "_lastVerified": "2026-12-20T10:48:26.054Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T08:20:44.083Z"
+  "cachedAt": "2026-12-20T10:48:26.054Z"
 }

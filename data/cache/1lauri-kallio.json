@@ -34,12 +34,17 @@
       "year": "25-26",
       "team": "Honka",
       "league": "FIN-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Honka",
+      "league": "FIN-1"
     }
   ],
-  "_lastVerified": "2026-08-09T05:12:05.079Z",
+  "_lastVerified": "2026-12-20T12:06:48.045Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-08-09T05:12:05.079Z"
+  "cachedAt": "2026-12-20T12:06:48.045Z"
 }

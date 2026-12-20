@@ -1,0 +1,75 @@
+{
+  "fullName": "#0Lovell Cabbil",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Lovell-Cabbil/369560",
+  "height": "6'2'",
+  "college": "University Games European Championships World Championships U21 European Championships U18 European Championships U16 Youth Olympic Games",
+  "currentTeam": "H.Be'er Sheva",
+  "careerHistory": [
+    {
+      "year": "15-16",
+      "team": "Liberty",
+      "league": "NCAA1"
+    },
+    {
+      "year": "16-17",
+      "team": "Liberty",
+      "league": "NCAA1"
+    },
+    {
+      "year": "17-18",
+      "team": "Liberty",
+      "league": "NCAA1"
+    },
+    {
+      "year": "18-19",
+      "team": "Liberty",
+      "league": "NCAA1"
+    },
+    {
+      "year": "19-20",
+      "team": "Mgzavrebi",
+      "league": "GEO-1"
+    },
+    {
+      "year": "21-22",
+      "team": "TSU",
+      "league": "GEO-1"
+    },
+    {
+      "year": "22-23",
+      "team": "Karlsruhe PS",
+      "league": "GER-2"
+    },
+    {
+      "year": "23-24",
+      "team": "MKS DG",
+      "league": "ALP-1"
+    },
+    {
+      "year": "23-24",
+      "team": "MKS DG",
+      "league": "POL-1"
+    },
+    {
+      "year": "24-25",
+      "team": "Denain",
+      "league": "FRA-2"
+    },
+    {
+      "year": "25-26",
+      "team": "Gornik",
+      "league": "POL-1"
+    },
+    {
+      "year": "26-27",
+      "team": "H.Be'er Sheva",
+      "league": "ISR-1"
+    }
+  ],
+  "_lastVerified": "2026-12-20T10:34:32.586Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T10:34:32.586Z"
+}

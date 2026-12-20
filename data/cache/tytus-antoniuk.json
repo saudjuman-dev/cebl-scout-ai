@@ -1,5 +1,5 @@
 {
-  "fullName": "TYTUS ANTONIUK",
+  "fullName": "Tytus Antoniuk",
   "sourceUrl": "https://basketball.eurobasket.com/player/Tytus-Antoniuk/710283",
   "height": "6'1'",
   "currentTeam": "Legia 2",
@@ -21,14 +21,14 @@
     },
     {
       "year": "25-26",
-      "team": "Legia 2",
+      "team": "Legia II",
       "league": "POL-3"
     }
   ],
-  "_lastVerified": "2026-06-07T07:48:02.331Z",
+  "_lastVerified": "2026-12-20T10:50:37.718Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-06-07T07:48:02.331Z"
+  "cachedAt": "2026-12-20T10:50:37.718Z"
 }

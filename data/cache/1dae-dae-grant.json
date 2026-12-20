@@ -1,6 +1,6 @@
 {
   "fullName": "#1Dae Dae Grant",
-  "sourceUrl": "https://basketball.eurobasket.com/player/Dae-Dae-Grant/522395",
+  "sourceUrl": "https://basketball.asia-basket.com/player/Dae-Dae-Grant/522395",
   "height": "6'2'",
   "college": "College Duquesne",
   "currentTeam": "Promitheas",
@@ -59,12 +59,17 @@
       "year": "25-26",
       "team": "Trabzonspor",
       "league": "TUR-1"
+    },
+    {
+      "year": "25-26",
+      "team": "Al Kuwait",
+      "league": "WASL-1"
     }
   ],
-  "_lastVerified": "2026-07-26T10:16:12.934Z",
+  "_lastVerified": "2026-12-20T10:28:29.199Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T10:16:12.934Z"
+  "cachedAt": "2026-12-20T10:28:29.199Z"
 }

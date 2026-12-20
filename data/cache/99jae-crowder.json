@@ -1,0 +1,125 @@
+{
+  "fullName": "#99Jae Crowder",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Jae-Crowder/198597",
+  "height": "6'6'",
+  "college": "College Marquette",
+  "currentTeam": "ASVEL",
+  "careerHistory": [
+    {
+      "year": "10-11",
+      "team": "Marquette",
+      "league": "NCAA1"
+    },
+    {
+      "year": "11-12",
+      "team": "Marquette",
+      "league": "NCAA1"
+    },
+    {
+      "year": "12-13",
+      "team": "Dallas M.",
+      "league": "NBA"
+    },
+    {
+      "year": "13-14",
+      "team": "Texas L.",
+      "league": "G League"
+    },
+    {
+      "year": "13-14",
+      "team": "Dallas M.",
+      "league": "NBA"
+    },
+    {
+      "year": "14-15",
+      "team": "Boston Celtics",
+      "league": "NBA"
+    },
+    {
+      "year": "14-15",
+      "team": "Dallas M.",
+      "league": "NBA"
+    },
+    {
+      "year": "15-16",
+      "team": "Boston Celtics",
+      "league": "NBA"
+    },
+    {
+      "year": "16-17",
+      "team": "Boston Celtics",
+      "league": "NBA"
+    },
+    {
+      "year": "17-18",
+      "team": "Utah Jazz",
+      "league": "NBA"
+    },
+    {
+      "year": "17-18",
+      "team": "Cleveland C.",
+      "league": "NBA"
+    },
+    {
+      "year": "18-19",
+      "team": "Utah Jazz",
+      "league": "NBA"
+    },
+    {
+      "year": "19-20",
+      "team": "Memphis G.",
+      "league": "NBA"
+    },
+    {
+      "year": "19-20",
+      "team": "Miami Heat",
+      "league": "NBA"
+    },
+    {
+      "year": "20-21",
+      "team": "Phoenix Suns",
+      "league": "NBA"
+    },
+    {
+      "year": "21-22",
+      "team": "Phoenix Suns",
+      "league": "NBA"
+    },
+    {
+      "year": "22-23",
+      "team": "Milwaukee B.",
+      "league": "NBA"
+    },
+    {
+      "year": "23-24",
+      "team": "Milwaukee B.",
+      "league": "NBA"
+    },
+    {
+      "year": "24-25",
+      "team": "Sacramento K.",
+      "league": "NBA"
+    },
+    {
+      "year": "2026",
+      "team": "Bayamon",
+      "league": "PUR-1"
+    },
+    {
+      "year": "26-27",
+      "team": "ASVEL",
+      "league": "FRA-1"
+    },
+    {
+      "year": "26-27",
+      "team": "ASVEL",
+      "league": "EUROL-1"
+    }
+  ],
+  "_lastVerified": "2026-12-20T09:24:10.699Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T09:24:10.699Z"
+}

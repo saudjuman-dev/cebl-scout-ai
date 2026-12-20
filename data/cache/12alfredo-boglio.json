@@ -47,14 +47,19 @@
     },
     {
       "year": "25-26",
-      "team": "Vigevano",
+      "team": "Elachem VG",
       "league": "ITA-3"
+    },
+    {
+      "year": "26-27",
+      "team": "Vigevano",
+      "league": "ITA-2"
     }
   ],
-  "_lastVerified": "2026-07-26T09:30:38.520Z",
+  "_lastVerified": "2026-12-20T11:37:58.574Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T09:30:38.520Z"
+  "cachedAt": "2026-12-20T11:37:58.574Z"
 }

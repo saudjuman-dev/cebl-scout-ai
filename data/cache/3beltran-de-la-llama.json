@@ -1,0 +1,34 @@
+{
+  "fullName": "#3Beltran De La Llama",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Beltran-De-La-Llama/712146",
+  "height": "6'5'",
+  "currentTeam": "Pas Pielagos",
+  "careerHistory": [
+    {
+      "year": "23-24",
+      "team": "BT Madrid",
+      "league": "ESP-4"
+    },
+    {
+      "year": "25-26",
+      "team": "Pas Pielagos",
+      "league": "ESP-4"
+    },
+    {
+      "year": "25-26",
+      "team": "Cantabria",
+      "league": "ESP-2"
+    },
+    {
+      "year": "26-27",
+      "team": "Pas Pielagos",
+      "league": "ESP-4"
+    }
+  ],
+  "_lastVerified": "2026-12-20T11:43:52.491Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T11:43:52.491Z"
+}

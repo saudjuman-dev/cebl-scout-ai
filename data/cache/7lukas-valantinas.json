@@ -2,7 +2,7 @@
   "fullName": "#7Lukas Valantinas",
   "sourceUrl": "https://basketball.eurobasket.com/player/Lukas-Valantinas/485666",
   "height": "6'9'",
-  "currentTeam": "Nevezis",
+  "currentTeam": "Jonava",
   "careerHistory": [
     {
       "year": "18-19",
@@ -53,12 +53,22 @@
       "year": "25-26",
       "team": "Nevezis",
       "league": "LTU-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Jonava",
+      "league": "ENBL-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Jonava",
+      "league": "LTU-1"
     }
   ],
-  "_lastVerified": "2026-07-26T08:26:25.278Z",
+  "_lastVerified": "2026-12-20T11:04:32.377Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T08:26:25.278Z"
+  "cachedAt": "2026-12-20T11:04:32.377Z"
 }

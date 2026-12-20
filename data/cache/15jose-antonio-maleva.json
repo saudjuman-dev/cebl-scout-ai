@@ -1,0 +1,39 @@
+{
+  "fullName": "#15Jose Antonio Maleva",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Jose-Antonio-Maleva/686116",
+  "height": "6'7'",
+  "currentTeam": "Caceres",
+  "careerHistory": [
+    {
+      "year": "22-23",
+      "team": "La Matanza",
+      "league": "ESP-4"
+    },
+    {
+      "year": "24-25",
+      "team": "Talavera",
+      "league": "ESP-4"
+    },
+    {
+      "year": "24-25",
+      "team": "Tobarra",
+      "league": "ESP-4"
+    },
+    {
+      "year": "25-26",
+      "team": "Getafe",
+      "league": "ESP-3"
+    },
+    {
+      "year": "26-27",
+      "team": "Caceres",
+      "league": "ESP-3"
+    }
+  ],
+  "_lastVerified": "2026-12-20T11:50:51.527Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T11:50:51.527Z"
+}

@@ -1,7 +1,7 @@
 {
   "fullName": "#11Miguel Queiroz",
   "sourceUrl": "https://basketball.eurobasket.com/player/Miguel-Queiroz/130905",
-  "height": "6'8'",
+  "height": "6'9'",
   "currentTeam": "FC Porto",
   "careerHistory": [
     {
@@ -143,12 +143,22 @@
       "year": "25-26",
       "team": "FC Porto",
       "league": "POR-1"
+    },
+    {
+      "year": "26-27",
+      "team": "FC Porto",
+      "league": "BCL-1"
+    },
+    {
+      "year": "26-27",
+      "team": "FC Porto",
+      "league": "POR-1"
     }
   ],
-  "_lastVerified": "2026-08-09T04:53:35.508Z",
+  "_lastVerified": "2026-12-20T11:13:12.496Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-08-09T04:53:35.508Z"
+  "cachedAt": "2026-12-20T11:13:12.496Z"
 }

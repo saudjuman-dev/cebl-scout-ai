@@ -188,18 +188,28 @@
     {
       "year": "25-26",
       "team": "Ludwigsburg",
-      "league": "GER-20"
+      "league": "GER-1"
     },
     {
       "year": "25-26",
       "team": "Ludwigsburg",
+      "league": "GER-20"
+    },
+    {
+      "year": "26-27",
+      "team": "Ludwigsburg",
+      "league": "GER-20"
+    },
+    {
+      "year": "26-27",
+      "team": "Ludwigsburg",
       "league": "GER-1"
     }
   ],
-  "_lastVerified": "2026-07-26T06:24:09.841Z",
+  "_lastVerified": "2026-12-20T09:14:49.692Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T06:24:09.841Z"
+  "cachedAt": "2026-12-20T09:14:49.692Z"
 }

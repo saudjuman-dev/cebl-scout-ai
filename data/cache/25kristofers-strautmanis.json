@@ -1,0 +1,60 @@
+{
+  "fullName": "#25Kristofers Strautmanis",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Kristofers-Strautmanis/408468",
+  "height": "6'7'",
+  "college": "University Games European Championships Olympic Games World Cup U17 European Championships U16",
+  "currentTeam": "Montecatini",
+  "careerHistory": [
+    {
+      "year": "16-17",
+      "team": "Saldus",
+      "league": "LAT-2"
+    },
+    {
+      "year": "19-20",
+      "team": "Cremona",
+      "league": "ITA-5"
+    },
+    {
+      "year": "20-21",
+      "team": "Piadena",
+      "league": "ITA-3"
+    },
+    {
+      "year": "21-22",
+      "team": "Lumezzane",
+      "league": "ITA-3"
+    },
+    {
+      "year": "22-23",
+      "team": "Vigevano",
+      "league": "ITA-3"
+    },
+    {
+      "year": "23-24",
+      "team": "Elachem VG",
+      "league": "ITA-2"
+    },
+    {
+      "year": "24-25",
+      "team": "Elachem VG",
+      "league": "ITA-2"
+    },
+    {
+      "year": "25-26",
+      "team": "Montecatini",
+      "league": "ITA-3"
+    },
+    {
+      "year": "26-27",
+      "team": "Montecatini",
+      "league": "ITA-2"
+    }
+  ],
+  "_lastVerified": "2026-12-20T11:40:25.741Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T11:40:25.741Z"
+}

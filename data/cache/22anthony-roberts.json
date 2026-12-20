@@ -3,7 +3,7 @@
   "sourceUrl": "https://basketball.eurobasket.com/player/Anthony-Roberts/533935",
   "height": "6'5'",
   "college": "College PFW",
-  "currentTeam": "King",
+  "currentTeam": "Dinamo",
   "careerHistory": [
     {
       "year": "19-20",
@@ -49,12 +49,22 @@
       "year": "25-26",
       "team": "King",
       "league": "POL-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Dinamo",
+      "league": "FEL-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Dinamo",
+      "league": "ROM-1"
     }
   ],
-  "_lastVerified": "2026-07-26T08:19:52.523Z",
+  "_lastVerified": "2026-12-20T10:46:53.499Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T08:19:52.523Z"
+  "cachedAt": "2026-12-20T10:46:53.499Z"
 }

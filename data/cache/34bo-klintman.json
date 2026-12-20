@@ -3,7 +3,7 @@
   "sourceUrl": "https://basketball.eurobasket.com/player/Bo-Klintman/502029",
   "height": "6'9'",
   "college": "University Games European Championships Olympic Games World Cup U17 European Championships U16",
-  "currentTeam": "Detroit P.",
+  "currentTeam": "Virtus BO",
   "careerHistory": [
     {
       "year": "19-20",
@@ -54,12 +54,22 @@
       "year": "25-26",
       "team": "Motor City C.",
       "league": "G League"
+    },
+    {
+      "year": "26-27",
+      "team": "Virtus BO",
+      "league": "ITA-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Virtus BO",
+      "league": "EUROL-1"
     }
   ],
-  "_lastVerified": "2026-08-09T04:36:11.501Z",
+  "_lastVerified": "2026-12-20T09:29:31.837Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-08-09T04:36:11.501Z"
+  "cachedAt": "2026-12-20T09:29:31.837Z"
 }

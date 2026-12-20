@@ -1,8 +1,8 @@
 {
   "fullName": "#21Abdoulaye Loum",
   "sourceUrl": "https://basketball.eurobasket.com/player/Abdoulaye-Loum/171999",
-  "height": "7'0'",
-  "currentTeam": "Antibes",
+  "height": "6'10'",
+  "currentTeam": "SCABB",
   "careerHistory": [
     {
       "year": "10-11",
@@ -133,12 +133,17 @@
       "year": "25-26",
       "team": "Antibes Sharks",
       "league": "FRA-2"
+    },
+    {
+      "year": "26-27",
+      "team": "SCABB",
+      "league": "FRA-2"
     }
   ],
-  "_lastVerified": "2026-08-09T04:59:24.791Z",
+  "_lastVerified": "2026-12-20T11:28:55.471Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-08-09T04:59:24.791Z"
+  "cachedAt": "2026-12-20T11:28:55.471Z"
 }

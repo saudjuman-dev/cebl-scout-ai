@@ -1,0 +1,85 @@
+{
+  "fullName": "#1Reggie Mesidor",
+  "sourceUrl": "https://basketball.eurobasket.com/player/Reggie-Mesidor/527134",
+  "height": "6'0'",
+  "college": "College Southeastern",
+  "currentTeam": "Jonava",
+  "careerHistory": [
+    {
+      "year": "19-20",
+      "team": "Southeastern",
+      "league": "NAIA"
+    },
+    {
+      "year": "19-20",
+      "team": "Southeastern",
+      "league": "NCAA2"
+    },
+    {
+      "year": "20-21",
+      "team": "Southeastern",
+      "league": "NAIA"
+    },
+    {
+      "year": "21-22",
+      "team": "Southeastern",
+      "league": "NCAA2"
+    },
+    {
+      "year": "21-22",
+      "team": "Southeastern",
+      "league": "NAIA"
+    },
+    {
+      "year": "22-23",
+      "team": "Southeastern",
+      "league": "NAIA"
+    },
+    {
+      "year": "22-23",
+      "team": "Southeastern",
+      "league": "NCAA2"
+    },
+    {
+      "year": "23-24",
+      "team": "Southeastern",
+      "league": "NCAA2"
+    },
+    {
+      "year": "23-24",
+      "team": "Southeastern",
+      "league": "NAIA"
+    },
+    {
+      "year": "24-25",
+      "team": "Iverioni",
+      "league": "GEO-1"
+    },
+    {
+      "year": "25-26",
+      "team": "Den Helder",
+      "league": "NED-1"
+    },
+    {
+      "year": "25-26",
+      "team": "Den Helder",
+      "league": "BNXT-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Jonava",
+      "league": "ENBL-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Jonava",
+      "league": "LTU-1"
+    }
+  ],
+  "_lastVerified": "2026-12-20T11:04:14.032Z",
+  "_sources": [
+    "eurobasket.com"
+  ],
+  "_dataConfidence": "high",
+  "cachedAt": "2026-12-20T11:04:14.032Z"
+}

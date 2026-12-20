@@ -2,7 +2,7 @@
   "fullName": "Dragan Apic",
   "sourceUrl": "https://basketball.eurobasket.com/player/Dragan-Apic/258592",
   "height": "6'9'",
-  "currentTeam": "Rio Breogan",
+  "currentTeam": "Lleida",
   "careerHistory": [
     {
       "year": "12-13",
@@ -138,12 +138,22 @@
       "year": "25-26",
       "team": "Rio Breogan",
       "league": "ESP-1"
+    },
+    {
+      "year": "2026",
+      "team": "Soles",
+      "league": "MEX-2"
+    },
+    {
+      "year": "26-27",
+      "team": "Lleida",
+      "league": "ESP-1"
     }
   ],
-  "_lastVerified": "2026-07-26T07:25:37.010Z",
+  "_lastVerified": "2026-12-20T09:45:35.278Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-07-26T07:25:37.010Z"
+  "cachedAt": "2026-12-20T09:45:35.278Z"
 }

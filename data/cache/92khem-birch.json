@@ -3,7 +3,7 @@
   "sourceUrl": "https://basketball.eurobasket.com/player/Khem-Birch/201463",
   "height": "6'10'",
   "college": "College UNLV",
-  "currentTeam": "Fenerbahce",
+  "currentTeam": "Aris",
   "careerHistory": [
     {
       "year": "11-12",
@@ -104,12 +104,22 @@
       "year": "25-26",
       "team": "Fenerbahce",
       "league": "TUR-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Aris",
+      "league": "Eurocup-1"
+    },
+    {
+      "year": "26-27",
+      "team": "Aris",
+      "league": "GRE-1"
     }
   ],
-  "_lastVerified": "2026-08-09T04:40:08.517Z",
+  "_lastVerified": "2026-12-20T10:18:10.386Z",
   "_sources": [
     "eurobasket.com"
   ],
   "_dataConfidence": "high",
-  "cachedAt": "2026-08-09T04:40:08.517Z"
+  "cachedAt": "2026-12-20T10:18:10.386Z"
 }
